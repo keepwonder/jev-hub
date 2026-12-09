@@ -9,8 +9,8 @@
     "metrics": {
       "replies": 2,
       "retweets": 0,
-      "likes": 3,
-      "views": 666
+      "likes": 4,
+      "views": 918
     },
     "source": "community"
   },
@@ -22,40 +22,10 @@
     "text": "Something I learned the hard way building agents in production: the tool description is the most important prompt in the system, and almost nobody reviews it.\n\nWe code-review the function. We test the function. Then the model decides whether to call it based on two sentences someone wrote at 6pm on a Friday.\n\nHalf the \"agent called the wrong tool\" bugs I've chased were really two tool descriptions that sounded the same. Tighten the wording, add one line on when NOT to use it, and the wrong calls mostly disappear.\n\nWhat's the dumbest tool-description bug you've shipped?",
     "url": "https://x.com/bqq_carry/status/2130350355309297917",
     "metrics": {
-      "replies": 1,
+      "replies": 2,
       "retweets": 0,
       "likes": 1,
-      "views": 43
-    },
-    "source": "community"
-  },
-  {
-    "id": "2130349817486274706",
-    "authorHandle": "chriscanal",
-    "authorName": "@chriscanal",
-    "datetime": "2026-12-08T15:29:56.000Z",
-    "text": "I've been running into a bunch of \"model unavailable\" 429 errors in antigravity - turns out the issue was the phrase \"you are Claude Code\" in the AGENTS.md lol \n\n\"you are Codex CLI\" works fine haha\n\ncc \n@OfficialLoganK",
-    "url": "https://x.com/chriscanal/status/2130349817486274706",
-    "metrics": {
-      "replies": 1,
-      "retweets": 0,
-      "likes": 1,
-      "views": 289
-    },
-    "source": "community"
-  },
-  {
-    "id": "2130349576519557593",
-    "authorHandle": "JD__Hayes",
-    "authorName": "@JD__Hayes",
-    "datetime": "2026-12-08T15:07:45.000Z",
-    "text": "This is from 2023… why aren’t we talking about this more in the context of AI?\n\nIf learning and memory can emerge without changes to the underlying network, why are frozen model weights still treated as evidence against emergent AI individuality?\n\nTwo agents sharing the same",
-    "url": "https://x.com/JD__Hayes/status/2130349576519557593",
-    "metrics": {
-      "replies": 8,
-      "retweets": 0,
-      "likes": 45,
-      "views": 1972
+      "views": 47
     },
     "source": "community"
   },
@@ -70,7 +40,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 15
+      "views": 23
     },
     "source": "community"
   },
@@ -85,7 +55,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 26
+      "views": 31
     },
     "source": "community"
   },
@@ -99,8 +69,8 @@
     "metrics": {
       "replies": 0,
       "retweets": 0,
-      "likes": 1,
-      "views": 75
+      "likes": 2,
+      "views": 114
     },
     "source": "community"
   },
@@ -113,9 +83,9 @@
     "url": "https://x.com/_ayushwalekar/status/2130347470962229536",
     "metrics": {
       "replies": 0,
-      "retweets": 0,
-      "likes": 2,
-      "views": 107
+      "retweets": 1,
+      "likes": 3,
+      "views": 156
     },
     "source": "community"
   },
@@ -130,7 +100,7 @@
       "replies": 0,
       "retweets": 1,
       "likes": 1,
-      "views": 101
+      "views": 127
     },
     "source": "community"
   },
@@ -145,7 +115,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 31
+      "views": 33
     },
     "source": "community"
   },
@@ -160,7 +130,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 33
+      "views": 35
     },
     "source": "community"
   },
@@ -174,23 +144,8 @@
     "metrics": {
       "replies": 7,
       "retweets": 4,
-      "likes": 11,
-      "views": 584
-    },
-    "source": "community"
-  },
-  {
-    "id": "2130342380809171224",
-    "authorHandle": "solenlive",
-    "authorName": "@solenlive",
-    "datetime": "2026-08-23T13:19:56.000Z",
-    "text": "这简直疯了。Anthropic 研究负责人：\n\n“提示词工程基本上已经结束了\n\n我们 99% 的工程师已经在运行由 300 多个自我改进智能体组成的集群。现在所有人都在转向图结构”\n\n她只用几分钟，就解释了图工程如何将松散的智能体转化为一个自我改进的系统\n\n单个智能体 → 循环 → 规划模式 → 图结构 → 自我改进系统\n\n提示词工程是过去的方式。模型周围的图结构才是未来的方式\n\n收藏起来，今天就去看\n\n然后阅读下面的文章 ↓",
-    "url": "https://x.com/solenlive/status/2130342380809171224",
-    "metrics": {
-      "replies": 1,
-      "retweets": 0,
-      "likes": 50,
-      "views": 15754
+      "likes": 12,
+      "views": 705
     },
     "source": "community"
   },
@@ -205,7 +160,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 41
+      "views": 47
     },
     "source": "community"
   },
@@ -217,10 +172,10 @@
     "text": "一个可能引发争议的观点：如果你的 AI 编程工作流让代码审查变成可选项，那你的验证流程就必须格外出色。\n\n最近，我参与了一个涉及多个系统的项目，涵盖客户入驻、售后流程、计费和扣款。\n\n最初的目标是一周完成。\n\n结果花了 15 天，还包含周末加班。\n\n而且，我们在没有完成完整端到端测试的情况下就上线了。\n\nAI 帮助我们更快地交付了系统的各个部分。但没有任何模型能完整、可靠地理解每一个服务、业务规则和下游依赖。\n\n所以，我们不得不把开发拆分成更小、彼此隔离的任务。\n\n危险就出在这里：\n\n一次改动在局部可能是正确的，却仍可能破坏共享逻辑、下游服务，或预期范围之外的业务流程。\n\n即使是现有的测试，也可能无法发现这些副作用。有时，改动会让那些测试原本要验证的假设不再成立。\n\n我并不是说开发者必须手动检查 AI 生成代码的每一行。\n\n但仍然需要有人弄清楚：\n\n实际改了什么？\n这些改动还可能影响什么？\n整个业务流程是否仍然正常运行？\n\n代码生成不等于系统验证。\n\nAI 可以加快实现，却无法为生产环境承担责任。\n\n那么，在你的 AI 工作流中，究竟是什么取代了代码审查？\n\n更强的自动化检查、影响分析、端到端验证——还是单纯的信任？",
     "url": "https://x.com/3ShibasDad/status/2130341383500185916",
     "metrics": {
-      "replies": 11,
+      "replies": 16,
       "retweets": 0,
-      "likes": 9,
-      "views": 251
+      "likes": 11,
+      "views": 285
     },
     "source": "community"
   },
@@ -233,24 +188,39 @@
     "url": "https://x.com/Ananselab/status/2130339908992765974",
     "metrics": {
       "replies": 1,
-      "retweets": 0,
+      "retweets": 1,
       "likes": 3,
-      "views": 154
+      "views": 223
     },
     "source": "community"
   },
   {
-    "id": "2130314196734574621",
-    "authorHandle": "John_Capobianco",
-    "authorName": "@John_Capobianco",
-    "datetime": "2026-12-08T12:34:34.000Z",
-    "text": "首次有记录的 NetClaw 实验\n\nCisco 宣布前 78 天\n\n\n@Itential\n 网络变更演示\n\nCisco 宣布前 48 天\n\n1. 2026 年 9 月 15 日 — TypeSafe 推出 Jev\n推出其 System One 模型架构，用于快速、结构化的概率判断。\n\n原始公告\n\n2. 9 月 20 日 — John 使用 Jev 审计 NetClaw\n发布仅五天后，你就发布了实验报告，通过 11,892 次 API 调用审计了 227 项技能，费用约为 0.48 美元。\n\n原始文章 · LinkedIn 帖子 · 已合并的 GitHub PR #264\n\n3. 9 月 28 日 — NetClaw 1.1.0\nNetClaw 加入了可选的 Jev 科学官，用于质疑智能体的建议并评估证据。\n\n4. 10 月 20 日 — Itential FlowAI 决策演示\n你记录了一个可运行的多模型网络配置系统，具备基于 Jev 的决策关卡、测试和回滚功能。\n\nItential 文章 · 40 分钟视频演示\n\n5. 11 月 3 日 — Techstrong TV 访谈\n你与 Alan Shimel 公开讨论了专用决策模型、智能体职责、审批关卡和受管控的执行。\n\n7. 12 月 7 日 — Cisco 宣布推出 Decision Model 1\nCisco 正式为 \n\nAgenticOps 引入决策平面，并直接将其模型与 Jev 进行比较。\nCisco 公告\n\n\nhttps://\nitential.com/resource/demo/\njev-decision-models-flowai/?utm_source=chatgpt.com\n…",
-    "url": "https://x.com/John_Capobianco/status/2130314196734574621",
+    "id": "2130349817486274706",
+    "authorHandle": "chriscanal",
+    "authorName": "@chriscanal",
+    "datetime": "2026-12-08T15:29:56.000Z",
+    "text": "I've been running into a bunch of \"model unavailable\" 429 errors in antigravity - turns out the issue was the phrase \"you are Claude Code\" in the AGENTS.md lol \n\n\"you are Codex CLI\" works fine haha\n\ncc \n@OfficialLoganK",
+    "url": "https://x.com/chriscanal/status/2130349817486274706",
     "metrics": {
-      "replies": 3,
-      "retweets": 1,
-      "likes": 11,
-      "views": 2026
+      "replies": 1,
+      "retweets": 0,
+      "likes": 1,
+      "views": 336
+    },
+    "source": "community"
+  },
+  {
+    "id": "2130349576519557593",
+    "authorHandle": "JD__Hayes",
+    "authorName": "@JD__Hayes",
+    "datetime": "2026-12-08T15:07:45.000Z",
+    "text": "这是2023年的研究……为什么我们在讨论AI时，没有更多地谈及这一点？\n\n如果学习与记忆可以在底层网络不发生改变的情况下涌现，为什么冻结的模型权重仍被视为反对AI涌现出个体性的证据？",
+    "url": "https://x.com/JD__Hayes/status/2130349576519557593",
+    "metrics": {
+      "replies": 12,
+      "retweets": 2,
+      "likes": 58,
+      "views": 2842
     },
     "source": "community"
   },
@@ -264,8 +234,113 @@
     "metrics": {
       "replies": 1,
       "retweets": 5,
-      "likes": 86,
-      "views": 9303
+      "likes": 110,
+      "views": 12894
+    },
+    "source": "community"
+  },
+  {
+    "id": "2130314196734574621",
+    "authorHandle": "John_Capobianco",
+    "authorName": "@John_Capobianco",
+    "datetime": "2026-12-08T12:34:34.000Z",
+    "text": "首次有记录的 NetClaw 实验\n\nCisco 宣布前 78 天\n\n\n@Itential\n 网络变更演示\n\nCisco 宣布前 48 天\n\n1. 2026 年 9 月 15 日 — TypeSafe 推出 Jev\n推出其 System One 模型架构，用于快速、结构化的概率判断。\n\n原始公告\n\n2. 9 月 20 日 — John 使用 Jev 审计 NetClaw\n发布仅五天后，你就发布了实验报告，通过 11,892 次 API 调用审计了 227 项技能，费用约为 0.48 美元。\n\n原始文章 · LinkedIn 帖子 · 已合并的 GitHub PR #264\n\n3. 9 月 28 日 — NetClaw 1.1.0\nNetClaw 加入了可选的 Jev 科学官，用于质疑智能体的建议并评估证据。\n\n4. 10 月 20 日 — Itential FlowAI 决策演示\n你记录了一个可运行的多模型网络配置系统，具备基于 Jev 的决策关卡、测试和回滚功能。\n\nItential 文章 · 40 分钟视频演示\n\n5. 11 月 3 日 — Techstrong TV 访谈\n你与 Alan Shimel 公开讨论了专用决策模型、智能体职责、审批关卡和受管控的执行。\n\n7. 12 月 7 日 — Cisco 宣布推出 Decision Model 1\nCisco 正式为 \n\nAgenticOps 引入决策平面，并直接将其模型与 Jev 进行比较。\nCisco 公告\n\n\nhttps://\nitential.com/resource/demo/\njev-decision-models-flowai/?utm_source=chatgpt.com\n…",
+    "url": "https://x.com/John_Capobianco/status/2130314196734574621",
+    "metrics": {
+      "replies": 3,
+      "retweets": 2,
+      "likes": 19,
+      "views": 2315
+    },
+    "source": "community"
+  },
+  {
+    "id": "2130272639247892992",
+    "authorHandle": "peradocs",
+    "authorName": "@peradocs",
+    "datetime": "2026-12-08T12:05:50.000Z",
+    "text": "How many of you used jev by typesafe ai ??",
+    "url": "https://x.com/peradocs/status/2130272639247892992",
+    "metrics": {
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "views": 41
+    },
+    "source": "community"
+  },
+  {
+    "id": "2130297909648458176",
+    "authorHandle": "srijansahaysri",
+    "authorName": "@srijansahaysri",
+    "datetime": "2026-12-08T11:20:40.000Z",
+    "text": "Did google just ship jev with a google logo on it?\n\nShiped gemini-decision-1 in one of my feature and its crazy,  it's actually calibrated. when it says 90%, it means 90%, on top of that free output tokens\n\nwhat do you use?",
+    "url": "https://x.com/srijansahaysri/status/2130297909648458176",
+    "metrics": {
+      "replies": 1,
+      "retweets": 0,
+      "likes": 7,
+      "views": 268
+    },
+    "source": "community"
+  },
+  {
+    "id": "2130256074741518780",
+    "authorHandle": "xqliu",
+    "authorName": "@xqliu",
+    "datetime": "2026-12-08T11:00:01.000Z",
+    "text": "React Router 的作者 Jared Palmer 做了个叫 Kev 的东西，是一族自己就能训的小决策模型，判断题、选择题、打分题三种问题塞在一个请求里问，最小的 0.8B，作者说笔记本上就能跑起来。\n\n底座是 Qwen3.5 和 Qwen3.8，架构照的是 Jev 那篇 Jev's Architecture Unmasked，一共四个尺寸，0.8B、4B、9B、27B，一起按 Kev 1.0 发版，你可以直接拿预训练权重用，也可以自己喂数据训一套。\n\n对我来说最实用的一点是它的 API 对齐了 TypeSafe 的 System One，TypeSafe 那个 Python SDK 不用改代码就能打到你本地起的 Kev 服务上，算是 Jev 的平替。另外每个 checkpoint 都带一个拟合好的温度，出来的概率默认就是校准过的，做判断类任务的人应该会在意这个，毕竟你要拿概率去卡阈值，不校准的话那些数字基本没什么意义。还有一个细节我挺喜欢，几个问题共享同一段文本但互相看不见，不会串答案。\n\n仓库不到三个月，现在一万星出头，README 里挂了 Hugging Face Spaces 上的 demo，还有一套冻住的评测集可以拿来横向比。",
+    "url": "https://x.com/xqliu/status/2130256074741518780",
+    "metrics": {
+      "replies": 4,
+      "retweets": 4,
+      "likes": 26,
+      "views": 2138
+    },
+    "source": "community"
+  },
+  {
+    "id": "2130217808936178098",
+    "authorHandle": "fngly343149",
+    "authorName": "@fngly343149",
+    "datetime": "2026-12-08T08:27:57.000Z",
+    "text": "10,488 星，四个小模型在预测比赛里咬住了商用 API。\nkev 是 TypeSafe 那套决策模型的开源版，基于 Qwen3.5 和 3.8 微调，回答问题带概率不是一句话结论。\n· Kev-27B 在新数据源上准确率 0.851，Brier 0.225，商用 Jev 是 0.857 和 0.211\n· 0.8B 版在任意 4GB 显卡上跑 23.3 tok/s，27B 要 80GB 卡\n· 授权 Apache-2.0，权重带 v1.0 标签，--run jaredpalmer/kev-4b@v1.0 钉死版本\n· 验证上下文 8,192，27B 到 65,536，再长要自己截\n用法：pip install 后按 README 起服务，或 vllm 加载 HF 权重，接口走 OpenAI 兼容。\n做预测市场的团队拿 4B 版自建划算，追那 0.006 的准确率差就得上 80GB 卡；判断：半年内预测类模型会开始按 Brier 分数卖，不看准确率看校准。\n\nhttps://\ngithub.com/jaredpalmer/kev",
+    "url": "https://x.com/fngly343149/status/2130217808936178098",
+    "metrics": {
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "views": 38
+    },
+    "source": "community"
+  },
+  {
+    "id": "2130155819480027487",
+    "authorHandle": "xxxdemo9",
+    "authorName": "@xxxdemo9",
+    "datetime": "2026-12-08T04:21:38.000Z",
+    "text": "GitHub 今日热榜开源项目 Kev（1 万+ Star，Apache 2.0 协议）：基于 Qwen3.5 与 Qwen3.8 打造的可自训练、可本地运行轻量决策模型家族，API 与 TypeSafe Python SDK 完全兼容，直接平替 Jev。\n\n核心亮点：单次请求即可同时跑通是非判断（noul）、多选（choice）与评分（score），各题共享文档但彼此隔离；每个版本默认附带校准后的概率输出，而非生硬标签。\n\n全系共四个尺寸（Kev 1.0）：0.8B 只需 4GB 显存或任意 Apple Silicon Mac 即可运行，4B/9B 基于冻结 Qwen 基座配轻量适配器，27B 全参微调并实测稳跑 65,536 token 长文档，支持 CUDA 与 Mac MLX 推理。\n\n实测效果：在未见过的测试集上，Kev-27B 准确率达 0.851（测试集 0.889），与托管版 Jev（0.857）差距不到 1 个百分点；4B 与 9B 也仅差不到 4 个百分点。\n\n附带编码 Agent 技能，可用自有标注数据在 Modal 一键微调并部署缩容至零的 HTTPS 接口：",
+    "url": "https://x.com/xxxdemo9/status/2130155819480027487",
+    "metrics": {
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "views": 48
+    },
+    "source": "community"
+  },
+  {
+    "id": "2130010897225842861",
+    "authorHandle": "paras_chhugani",
+    "authorName": "@paras_chhugani",
+    "datetime": "2026-12-07T18:45:46.000Z",
+    "text": "I'm writing a paper on language models that grow new experts as they learn, without forgetting what they know.\n\nzero experiments run yet. this is the full plan, including the first idea of mine that didn't work.\n\nresults, good and bad, will land here.",
+    "url": "https://x.com/paras_chhugani/status/2130010897225842861",
+    "metrics": {
+      "replies": 2,
+      "retweets": 0,
+      "likes": 4,
+      "views": 488
     },
     "source": "community"
   },
@@ -285,51 +360,6 @@
     "source": "community"
   },
   {
-    "id": "2130297909648458176",
-    "authorHandle": "srijansahaysri",
-    "authorName": "@srijansahaysri",
-    "datetime": "2026-12-08T11:20:40.000Z",
-    "text": "Did google just ship jev with a google logo on it?\n\nShiped gemini-decision-1 in one of my feature and its crazy,  it's actually calibrated. when it says 90%, it means 90%, on top of that free output tokens\n\nwhat do you use?",
-    "url": "https://x.com/srijansahaysri/status/2130297909648458176",
-    "metrics": {
-      "replies": 1,
-      "retweets": 0,
-      "likes": 6,
-      "views": 255
-    },
-    "source": "community"
-  },
-  {
-    "id": "2130272639247892992",
-    "authorHandle": "peradocs",
-    "authorName": "@peradocs",
-    "datetime": "2026-12-08T12:05:50.000Z",
-    "text": "How many of you used jev by typesafe ai ??",
-    "url": "https://x.com/peradocs/status/2130272639247892992",
-    "metrics": {
-      "replies": 0,
-      "retweets": 0,
-      "likes": 0,
-      "views": 34
-    },
-    "source": "community"
-  },
-  {
-    "id": "2130256074741518780",
-    "authorHandle": "xqliu",
-    "authorName": "@xqliu",
-    "datetime": "2026-12-08T11:00:01.000Z",
-    "text": "React Router 的作者 Jared Palmer 做了个叫 Kev 的东西，是一族自己就能训的小决策模型，判断题、选择题、打分题三种问题塞在一个请求里问，最小的 0.8B，作者说笔记本上就能跑起来。\n\n底座是 Qwen3.5 和 Qwen3.8，架构照的是 Jev 那篇 Jev's Architecture Unmasked，一共四个尺寸，0.8B、4B、9B、27B，一起按 Kev 1.0 发版，你可以直接拿预训练权重用，也可以自己喂数据训一套。\n\n对我来说最实用的一点是它的 API 对齐了 TypeSafe 的 System One，TypeSafe 那个 Python SDK 不用改代码就能打到你本地起的 Kev 服务上，算是 Jev 的平替。另外每个 checkpoint 都带一个拟合好的温度，出来的概率默认就是校准过的，做判断类任务的人应该会在意这个，毕竟你要拿概率去卡阈值，不校准的话那些数字基本没什么意义。还有一个细节我挺喜欢，几个问题共享同一段文本但互相看不见，不会串答案。\n\n仓库不到三个月，现在一万星出头，README 里挂了 Hugging Face Spaces 上的 demo，还有一套冻住的评测集可以拿来横向比。",
-    "url": "https://x.com/xqliu/status/2130256074741518780",
-    "metrics": {
-      "replies": 4,
-      "retweets": 4,
-      "likes": 23,
-      "views": 1818
-    },
-    "source": "community"
-  },
-  {
     "id": "2130224348195942633",
     "authorHandle": "taishiyade",
     "authorName": "@taishiyade",
@@ -338,24 +368,9 @@
     "url": "https://x.com/taishiyade/status/2130224348195942633",
     "metrics": {
       "replies": 3,
-      "retweets": 18,
-      "likes": 226,
-      "views": 27737
-    },
-    "source": "community"
-  },
-  {
-    "id": "2130217808936178098",
-    "authorHandle": "fngly343149",
-    "authorName": "@fngly343149",
-    "datetime": "2026-12-08T08:27:57.000Z",
-    "text": "10,488 星，四个小模型在预测比赛里咬住了商用 API。\nkev 是 TypeSafe 那套决策模型的开源版，基于 Qwen3.5 和 3.8 微调，回答问题带概率不是一句话结论。\n· Kev-27B 在新数据源上准确率 0.851，Brier 0.225，商用 Jev 是 0.857 和 0.211\n· 0.8B 版在任意 4GB 显卡上跑 23.3 tok/s，27B 要 80GB 卡\n· 授权 Apache-2.0，权重带 v1.0 标签，--run jaredpalmer/kev-4b@v1.0 钉死版本\n· 验证上下文 8,192，27B 到 65,536，再长要自己截\n用法：pip install 后按 README 起服务，或 vllm 加载 HF 权重，接口走 OpenAI 兼容。\n做预测市场的团队拿 4B 版自建划算，追那 0.006 的准确率差就得上 80GB 卡；判断：半年内预测类模型会开始按 Brier 分数卖，不看准确率看校准。\n\nhttps://\ngithub.com/jaredpalmer/kev",
-    "url": "https://x.com/fngly343149/status/2130217808936178098",
-    "metrics": {
-      "replies": 0,
-      "retweets": 0,
-      "likes": 0,
-      "views": 35
+      "retweets": 21,
+      "likes": 252,
+      "views": 30687
     },
     "source": "community"
   },
@@ -370,37 +385,7 @@
       "replies": 1,
       "retweets": 0,
       "likes": 1,
-      "views": 161
-    },
-    "source": "community"
-  },
-  {
-    "id": "2130155819480027487",
-    "authorHandle": "xxxdemo9",
-    "authorName": "@xxxdemo9",
-    "datetime": "2026-12-08T04:21:38.000Z",
-    "text": "GitHub 今日热榜开源项目 Kev（1 万+ Star，Apache 2.0 协议）：基于 Qwen3.5 与 Qwen3.8 打造的可自训练、可本地运行轻量决策模型家族，API 与 TypeSafe Python SDK 完全兼容，直接平替 Jev。\n\n核心亮点：单次请求即可同时跑通是非判断（noul）、多选（choice）与评分（score），各题共享文档但彼此隔离；每个版本默认附带校准后的概率输出，而非生硬标签。\n\n全系共四个尺寸（Kev 1.0）：0.8B 只需 4GB 显存或任意 Apple Silicon Mac 即可运行，4B/9B 基于冻结 Qwen 基座配轻量适配器，27B 全参微调并实测稳跑 65,536 token 长文档，支持 CUDA 与 Mac MLX 推理。\n\n实测效果：在未见过的测试集上，Kev-27B 准确率达 0.851（测试集 0.889），与托管版 Jev（0.857）差距不到 1 个百分点；4B 与 9B 也仅差不到 4 个百分点。\n\n附带编码 Agent 技能，可用自有标注数据在 Modal 一键微调并部署缩容至零的 HTTPS 接口：",
-    "url": "https://x.com/xxxdemo9/status/2130155819480027487",
-    "metrics": {
-      "replies": 0,
-      "retweets": 0,
-      "likes": 0,
-      "views": 44
-    },
-    "source": "community"
-  },
-  {
-    "id": "2130010897225842861",
-    "authorHandle": "paras_chhugani",
-    "authorName": "@paras_chhugani",
-    "datetime": "2026-12-07T18:45:46.000Z",
-    "text": "I'm writing a paper on language models that grow new experts as they learn, without forgetting what they know.\n\nzero experiments run yet. this is the full plan, including the first idea of mine that didn't work.\n\nresults, good and bad, will land here.",
-    "url": "https://x.com/paras_chhugani/status/2130010897225842861",
-    "metrics": {
-      "replies": 2,
-      "retweets": 0,
-      "likes": 4,
-      "views": 443
+      "views": 190
     },
     "source": "community"
   },
@@ -412,10 +397,10 @@
     "text": "决策模型深度概览\n\n决策模型是什么、2026 年有哪些、人们用它们做什么、在信任某个阈值之前如何测试模型，以及它们会在哪些地方失效。",
     "url": "https://x.com/sermakarevich/status/2129969313083797951",
     "metrics": {
-      "replies": 15,
+      "replies": 16,
       "retweets": 37,
-      "likes": 195,
-      "views": 13523
+      "likes": 196,
+      "views": 14160
     },
     "source": "community"
   },
@@ -423,14 +408,14 @@
     "id": "2129147970486480978",
     "authorHandle": "savvy_luvvvv",
     "authorName": "@savvy_luvvvv",
-    "datetime": "2026-12-05T09:36:48.000Z",
-    "text": "Jev 是 AI 的“互联网”时刻：在 TypeSafe 的测试中，比前沿 LLM 快最多 193 倍、便宜最多 444 倍\n\nJev 是什么，怎么把它接进 Grok Bot，怎么拿到它真正的 100 倍优势，都在我这份 10 页研究里：\n\n第 1 步 -> 认识 Jev：LLM 负责写，Grok Bot 这样的 agent 负责做，Jev 负责选下一步\n\n第 2 步 ->",
+    "datetime": "2026-11-21T12:15:49.000Z",
+    "text": "Jev 是 AI 的“互联网”时刻：在 TypeSafe 的测试中，比前沿 LLM 快最多 193 倍、便宜最多 444 倍\n\nJev 是什么，怎么把它接进 Grok Bot，怎么拿到它真正的 100 倍优势，都在我这份 10 页研究里：\n\n第 1 步 -> 认识 Jev：LLM 负责写，Grok Bot 这样的 agent 负责做，Jev 负责选下一步\n\n第 2 步 -> 把每个岔路口拆成三个基本问题：Choice 选路线，Score 在量表上打分，Noul 给出“是”的概率\n\n第 3 步 -> 拿到权限之前先搭起来：接上 TypeSafe 为 OpenAI、Anthropic 或 xAI 准备的适配器，再把 Jev 换进去\n\n第 4 步 -> 搭好你的第一个 Jev：一个状态，三个并行决定，风险阈值，一条真实队列\n\n第 5 步 -> 批量决定：13 个问题一次调用，比连续调用 13 次快 10 倍、省 12.2 倍\n\n第 6 步 -> 在每个有边界的岔路口放 Jev：由它选 agent、模型、工具、浏览器动作或人工，然后读取新状态\n\n第 7 步 -> 给整条循环做基准测试：Browser Use 7.1 秒打开 Google Flights，Every 不到 0.7 秒跑完 777 项检查，Mobile Jev 21 秒完成 9 个动作\n\n第 8 步 -> 宽排序、窄阅读：Hermes 技能误加载从 16.8% 降到 7.3%，法律检索 Top-10 从 38% 升到 62%\n\n第 9 步 -> 整套系统直接拿走：幕僚长、模型路由器、收件箱防火墙、研究信息流、浏览器控制器和安全闸门，全都跑在 状态 -> 问题 -> 动作 -> 验证 上\n\n第 10 步 -> 让 Jev 远离数学、写作和不可逆的执行：代码负责计算，LLM 负责创作，Jev 负责决定，新状态负责证明\n\n结果：一个又慢又贵的 agent，变成一台全天在线、毫秒级完成路由、打分和升级的决策机器\n\n复制完整的 10 页 Jev 蓝图，然后看下面完整的 10 步路线 ↓",
     "url": "https://x.com/savvy_luvvvv/status/2129147970486480978",
     "metrics": {
       "replies": 3,
       "retweets": 15,
       "likes": 66,
-      "views": 5546
+      "views": 5758
     },
     "source": "community"
   },
@@ -438,14 +423,14 @@
     "id": "2128926868166336777",
     "authorHandle": "savvy_luvvvv",
     "authorName": "@savvy_luvvvv",
-    "datetime": "2026-12-04T18:58:13.000Z",
-    "text": "不会写字的模型 Jev，在 TypeSafe 自家测试里比前沿 LLM 快 193 倍、便宜 444 倍\n\n它只做一件事：在你的 agent 走到岔路口时拍板\n\n让 Grok Bot 负责写和做，让 Jev 负责选下一步\n它的回答只有一个带概率的类型化结果，比如“浏览器，0.82”\n\n在 Hostinger 的实测里，它还追上了谷歌的 Gemma 4",
+    "datetime": "2026-11-17T12:05:14.000Z",
+    "text": "不会写字的模型 Jev，在 TypeSafe 自家测试里比前沿 LLM 快 193 倍、便宜 444 倍\n\n它只做一件事：在你的 agent 走到岔路口时拍板\n\n让 Grok Bot 负责写和做，让 Jev 负责选下一步\n它的回答只有一个带概率的类型化结果，比如“浏览器，0.82”\n\n在 Hostinger 的实测里，它还追上了谷歌的 Gemma 4 31B：准确率只差 1.5 个百分点，速度快 5.3 倍\n\n把 Jev 接进 Grok Bot 工作流的 10 步：\n\n1. 分清分工：LLM 写，agent 做，Jev 选\n2. 每个岔路只问三种问题：Choice 选路线，Score 打分，Noul 给出“是”的概率\n3. 没拿到权限也能先搭：用 TypeSafe 的适配器接 xAI 的模型跑通，再把 Jev 换进去\n4. 第一个 Jev：一个状态，三个并行决定，按风险设阈值，接一条真实队列\n5. 批量提问：13 个问题塞进一次调用，比逐个调用快 10 倍、省 12.2 倍\n6. 每个有边界的岔路都交给 Jev：选 agent、模型、工具、浏览器动作，还是转给人\n7. 测整条循环：Browser Use 7.1 秒打开 Google Flights，Every 不到 0.7 秒跑完 777 项检查，Mobile Jev 21 秒做完 9 个动作\n8. 宽排序、窄阅读：Hermes 技能误加载从 16.8% 降到 7.3%，法律检索 Top-10 从 38% 升到 62%\n9. 整套系统照搬：总管、模型路由、收件箱防火墙、研究流、浏览器控制、安全闸门，全跑在 状态 → 问题 → 动作 → 验证 上\n10. 守住边界：数学交给代码，写作交给 LLM，不可逆的操作不交给 Jev\n\n代码计算，LLM 创作，Jev 决定，新状态来证明它做对了\n\n一个又慢又贵的 agent，就这样变成全天在线、毫秒级路由和升级的决策机器",
     "url": "https://x.com/savvy_luvvvv/status/2128926868166336777",
     "metrics": {
       "replies": 3,
       "retweets": 3,
       "likes": 25,
-      "views": 2353
+      "views": 2404
     },
     "source": "community"
   },
@@ -896,6 +881,21 @@
       "retweets": 0,
       "likes": 0,
       "views": 111
+    },
+    "source": "community"
+  },
+  {
+    "id": "2130342380809171224",
+    "authorHandle": "solenlive",
+    "authorName": "@solenlive",
+    "datetime": "2026-08-23T13:19:56.000Z",
+    "text": "这简直疯了。Anthropic 研究负责人：\n\n“提示词工程基本上已经结束了\n\n我们 99% 的工程师已经在运行由 300 多个自我改进智能体组成的集群。现在所有人都在转向图结构”\n\n她只用几分钟，就解释了图工程如何将松散的智能体转化为一个自我改进的系统\n\n单个智能体 → 循环 → 规划模式 → 图结构 → 自我改进系统\n\n提示词工程是过去的方式。模型周围的图结构才是未来的方式\n\n收藏起来，今天就去看\n\n然后阅读下面的文章 ↓",
+    "url": "https://x.com/solenlive/status/2130342380809171224",
+    "metrics": {
+      "replies": 1,
+      "retweets": 0,
+      "likes": 50,
+      "views": 15754
     },
     "source": "community"
   }
