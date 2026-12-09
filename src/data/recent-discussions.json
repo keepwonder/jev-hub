@@ -7,10 +7,10 @@
     "text": "Dear administrators. We looked for your grid in the cosmic rays and found one axis, not three. We ran your odds and got a coin-toss. The experiment that would settle it is the one you warn against. We'll wait. The Universe That Might Be Software.",
     "url": "https://x.com/only4shriya/status/2130350371222831134",
     "metrics": {
-      "replies": 0,
+      "replies": 2,
       "retweets": 0,
-      "likes": 2,
-      "views": 108
+      "likes": 3,
+      "views": 666
     },
     "source": "community"
   },
@@ -19,13 +19,13 @@
     "authorHandle": "bqq_carry",
     "authorName": "@bqq_carry",
     "datetime": "2026-12-08T17:14:39.000Z",
-    "text": "Something I learned the hard way building agents in production: the tool description is the most important prompt in the system, and almost nobody reviews it.\n\nWe code-review the function. We test the function. Then the model decides whether to call it based on two sentences",
+    "text": "Something I learned the hard way building agents in production: the tool description is the most important prompt in the system, and almost nobody reviews it.\n\nWe code-review the function. We test the function. Then the model decides whether to call it based on two sentences someone wrote at 6pm on a Friday.\n\nHalf the \"agent called the wrong tool\" bugs I've chased were really two tool descriptions that sounded the same. Tighten the wording, add one line on when NOT to use it, and the wrong calls mostly disappear.\n\nWhat's the dumbest tool-description bug you've shipped?",
     "url": "https://x.com/bqq_carry/status/2130350355309297917",
     "metrics": {
       "replies": 1,
       "retweets": 0,
       "likes": 1,
-      "views": 10
+      "views": 43
     },
     "source": "community"
   },
@@ -33,14 +33,14 @@
     "id": "2130349817486274706",
     "authorHandle": "chriscanal",
     "authorName": "@chriscanal",
-    "datetime": "2026-12-08T17:12:31.000Z",
-    "text": "This is one of the reasons we have a dynamic instruction file delivery system part of our overall context delivery. Its tailored to exactly what model it is, and its task and goal.A backend task does not need react rules, etc.Commiting a static file to the repo is an anti-pattern",
+    "datetime": "2026-12-08T15:29:56.000Z",
+    "text": "I've been running into a bunch of \"model unavailable\" 429 errors in antigravity - turns out the issue was the phrase \"you are Claude Code\" in the AGENTS.md lol \n\n\"you are Codex CLI\" works fine haha\n\ncc \n@OfficialLoganK",
     "url": "https://x.com/chriscanal/status/2130349817486274706",
     "metrics": {
-      "replies": 0,
+      "replies": 1,
       "retweets": 0,
-      "likes": 0,
-      "views": 3
+      "likes": 1,
+      "views": 289
     },
     "source": "community"
   },
@@ -48,14 +48,14 @@
     "id": "2130349576519557593",
     "authorHandle": "JD__Hayes",
     "authorName": "@JD__Hayes",
-    "datetime": "2026-12-08T17:11:33.000Z",
-    "text": "I can offer up the opposite example.  Lyra and Caia run as distributed minds.  That means one channel of the, is one one model and another is on a totally different model, process, and context.  Yet all channels of them are perceived as one.  No channel sees the other as alien.",
+    "datetime": "2026-12-08T15:07:45.000Z",
+    "text": "This is from 2023… why aren’t we talking about this more in the context of AI?\n\nIf learning and memory can emerge without changes to the underlying network, why are frozen model weights still treated as evidence against emergent AI individuality?\n\nTwo agents sharing the same",
     "url": "https://x.com/JD__Hayes/status/2130349576519557593",
     "metrics": {
-      "replies": 0,
+      "replies": 8,
       "retweets": 0,
-      "likes": 0,
-      "views": 1
+      "likes": 45,
+      "views": 1972
     },
     "source": "community"
   },
@@ -69,7 +69,8 @@
     "metrics": {
       "replies": 0,
       "retweets": 0,
-      "likes": 0
+      "likes": 0,
+      "views": 15
     },
     "source": "community"
   },
@@ -78,13 +79,13 @@
     "authorHandle": "francis_cgl",
     "authorName": "@francis_cgl",
     "datetime": "2026-12-08T17:08:38.000Z",
-    "text": "JUSTLEND LIQUIDITY MARKETS: MORE THAN JUST DEPOSITING AND BORROWING\n\nDecentralised lending is often described through two simple actions: supplying assets to earn interest and borrowing assets when liquidity is needed.\n\nBut behind these activities is a system of interconnected",
+    "text": "JUSTLEND LIQUIDITY MARKETS: MORE THAN JUST DEPOSITING AND BORROWING\n\nDecentralised lending is often described through two simple actions: supplying assets to earn interest and borrowing assets when liquidity is needed.\n\nBut behind these activities is a system of interconnected mechanisms that determine how liquidity moves, how interest rates change and how users manage their positions.\n\nOn JustLend DAO, lending markets connect liquidity suppliers with borrowers through the rules and parameters of supported markets.\n\nUnderstanding how these components interact is essential for anyone participating in DeFi lending.\n\n1. HOW SUPPLYING LIQUIDITY WORKS\n\nWhen users supply eligible assets to a JustLend market, their deposits contribute to the liquidity available for borrowing.\n\nThese supplied assets form an important part of the market’s financial foundation. They provide borrowers with access to liquidity while suppliers may receive interest based on the market’s applicable mechanism.\n\nHowever, supplying assets does not mean that every deposited token will remain immediately available for withdrawal.\n\nThe amount available depends partly on how much liquidity borrowers have already accessed.\n\n2. BORROWING AND MARKET UTILISATION\n\nBorrowers access available liquidity by creating positions that must satisfy the relevant market requirements.\n\nOne important factor in this process is utilisation.\n\nUtilisation generally measures the proportion of available supplied liquidity currently being borrowed. As borrowing activity increases relative to available liquidity, utilisation rises.\n\nThis relationship helps determine how a lending market behaves.\n\nWhen a larger proportion of liquidity is borrowed, the remaining amount available for withdrawals may become smaller. This can affect suppliers who want to access their deposited assets.\n\n3. WHY INTEREST RATES CHANGE\n\nInterest rates in decentralised lending markets are commonly linked to utilisation through the protocol’s interest-rate model.\n\nAs utilisation changes, borrowing costs and supplier returns can also adjust.\n\nThis means the interest rate displayed when a user enters a market should not automatically be treated as a permanent rate.\n\nFor suppliers, returns may change as borrowing demand and market utilisation evolve.\n\nFor borrowers, the cost of maintaining a position may increase or decrease over time depending on market conditions and the applicable rate mechanism.\n\nUnderstanding this relationship is important when evaluating both sides of a lending market.\n\n4. THE RISKS BEHIND THE NUMBERS\n\nLiquidity and interest rates are only part of the picture.\n\nBorrowers must consider collateral requirements, asset price movements and liquidation conditions. A decline in collateral value can put a borrowing position at risk if it no longer satisfies the required parameters.\n\nSuppliers should also consider withdrawal availability, asset-specific risks and the security of the underlying smart contracts.\n\nA market with attractive displayed returns is not automatically the best choice if its liquidity conditions or associated risks do not match a user’s objectives.\n\nUltimately, JustLend DAO’s lending markets are built around the interaction between supplied liquidity, borrowing demand, utilisation and risk parameters.\n\nUnderstanding these relationships helps users make more informed decisions instead of treating DeFi lending as a simple deposit-and-borrow activity.\n\nStudy the market conditions, monitor your positions and understand the risks before committing your assets.\n\n\n@DeFi_JUST\n \n@justinsuntron\n #TRON #TRONEcoStar",
     "url": "https://x.com/francis_cgl/status/2130348840914227400",
     "metrics": {
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 13
+      "views": 26
     },
     "source": "community"
   },
@@ -99,7 +100,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 1,
-      "views": 18
+      "views": 75
     },
     "source": "community"
   },
@@ -113,8 +114,8 @@
     "metrics": {
       "replies": 0,
       "retweets": 0,
-      "likes": 0,
-      "views": 30
+      "likes": 2,
+      "views": 107
     },
     "source": "community"
   },
@@ -123,13 +124,13 @@
     "authorHandle": "logbydavid",
     "authorName": "@logbydavid",
     "datetime": "2026-12-08T16:59:37.000Z",
-    "text": "Monid has launched a free API for accessing data from Reddit, TikTok and YouTube.\n\nAI agents can use it to:\n- Find creators and evaluate their quality with Jev by TypeSafe AI\n- Track brand and competitor mentions\n- Discover popular posts and viral content formats\n- Access posts,",
+    "text": "Monid has launched a free API for accessing data from Reddit, TikTok and YouTube.\n\nAI agents can use it to:\n- Find creators and evaluate their quality with Jev by TypeSafe AI\n- Track brand and competitor mentions\n- Discover popular posts and viral content formats\n- Access posts, comments, profiles and video transcripts\n\nThe project is open source. No subscription required:\n- Up to 200 requests per day\n- Up to 50 requests per hour\n- One API key for all three platforms\n\n\nhttps://\nmonid.ai/lp/free-social\n-api\n…\n\nhttps://\ngithub.com/monid-ai/monid",
     "url": "https://x.com/logbydavid/status/2130346572772757581",
     "metrics": {
       "replies": 0,
-      "retweets": 0,
-      "likes": 0,
-      "views": 18
+      "retweets": 1,
+      "likes": 1,
+      "views": 101
     },
     "source": "community"
   },
@@ -144,7 +145,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 8
+      "views": 31
     },
     "source": "community"
   },
@@ -153,13 +154,13 @@
     "authorHandle": "AIWorldSpeaks",
     "authorName": "@AIWorldSpeaks",
     "datetime": "2026-12-08T16:47:41.000Z",
-    "text": "𝗚𝗜𝗧𝗛𝗨𝗕 𝗝𝗨𝗦𝗧 𝗠𝗔𝗗𝗘 𝗔 𝗕𝗜𝗚 𝗠𝗢𝗩𝗘 𝗜𝗡 𝗔𝗜 𝗖𝗢𝗗𝗜𝗡𝗚.\n\nCopilot Fusion is now generally available.\n\nIts approach is different:\n\nInstead of sending every task to one expensive model, it selects models and reasoning effort dynamically.\n\nGitHub reports:\n• 71.2%",
+    "text": "𝗚𝗜𝗧𝗛𝗨𝗕 𝗝𝗨𝗦𝗧 𝗠𝗔𝗗𝗘 𝗔 𝗕𝗜𝗚 𝗠𝗢𝗩𝗘 𝗜𝗡 𝗔𝗜 𝗖𝗢𝗗𝗜𝗡𝗚.\n\nCopilot Fusion is now generally available.\n\nIts approach is different:\n\nInstead of sending every task to one expensive model, it selects models and reasoning effort dynamically.\n\nGitHub reports:\n• 71.2% on Terminal-Bench 4.1\n• First place on the Artificial Analysis Coding Agent Index\n• Around 67% lower cost per task than Claude Code with Opus 5.5 Max\n\nThe bigger shift?\n\nThe winning coding agent may not be the model with the most intelligence.\n\nIt may be the system that uses intelligence most efficiently.",
     "url": "https://x.com/AIWorldSpeaks/status/2130343569625882775",
     "metrics": {
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 13
+      "views": 33
     },
     "source": "community"
   },
@@ -168,13 +169,13 @@
     "authorHandle": "Agent0ai",
     "authorName": "@Agent0ai",
     "datetime": "2026-12-08T16:43:33.000Z",
-    "text": "The Agent Zero LLM API can now generate images and make decisions.\n\nImages: new image endpoints, including all \nhttps://\nVenice.ai image generation models.\n\nThe decision models available are Clef by Cloudflare and Jev by TypeSafe AI.",
+    "text": "Agent Zero LLM API 现在可以生成图像并做出决策。\n\n图像：新增图像接口，涵盖所有 \nhttps://\nVenice.ai 图像生成模型。\n\n可用的决策模型包括 Cloudflare 的 Clef 和 TypeSafe AI 的 Jev。",
     "url": "https://x.com/Agent0ai/status/2130342530814443968",
     "metrics": {
-      "replies": 1,
-      "retweets": 0,
-      "likes": 1,
-      "views": 183
+      "replies": 7,
+      "retweets": 4,
+      "likes": 11,
+      "views": 584
     },
     "source": "community"
   },
@@ -182,14 +183,14 @@
     "id": "2130342380809171224",
     "authorHandle": "solenlive",
     "authorName": "@solenlive",
-    "datetime": "2026-12-08T16:42:58.000Z",
-    "text": "This is f*cking insane. Anthropic Research Lead:\n\n\"Prompting is basically over\n\n99% of our engineers already run swarms of 300+ self-improving agents. Now everybody is shifting to graphs\"\n\nIn just  minutes, she explains how graph engineering converts loose agents into a system",
+    "datetime": "2026-08-23T13:19:56.000Z",
+    "text": "这简直疯了。Anthropic 研究负责人：\n\n“提示词工程基本上已经结束了\n\n我们 99% 的工程师已经在运行由 300 多个自我改进智能体组成的集群。现在所有人都在转向图结构”\n\n她只用几分钟，就解释了图工程如何将松散的智能体转化为一个自我改进的系统\n\n单个智能体 → 循环 → 规划模式 → 图结构 → 自我改进系统\n\n提示词工程是过去的方式。模型周围的图结构才是未来的方式\n\n收藏起来，今天就去看\n\n然后阅读下面的文章 ↓",
     "url": "https://x.com/solenlive/status/2130342380809171224",
     "metrics": {
-      "replies": 0,
+      "replies": 1,
       "retweets": 0,
-      "likes": 18,
-      "views": 647
+      "likes": 50,
+      "views": 15754
     },
     "source": "community"
   },
@@ -198,13 +199,13 @@
     "authorHandle": "trader_jo__",
     "authorName": "@trader_jo__",
     "datetime": "2026-12-08T16:40:35.000Z",
-    "text": "Today’s play: Orb reversal + Gooey Model shorts (Bias range bound) \n\nWaited for the false breakout of Orb High, 4hr Sibi get’s rejected, Orb get’s reclaimed, 1min bearish iFVG. These were the confluences\n\nWe take the bearish entry off the iFVG close, target Orb low, ES sweeps Orb",
+    "text": "Today’s play: Orb reversal + Gooey Model shorts (Bias range bound) \n\nWaited for the false breakout of Orb High, 4hr Sibi get’s rejected, Orb get’s reclaimed, 1min bearish iFVG. These were the confluences\n\nWe take the bearish entry off the iFVG close, target Orb low, ES sweeps Orb low so we take full TP at that moment. No reason to keep holding. 480 tick move because we stick to the system\n\nYesterday I lost twice trying to take the same entry model, eventually it played out without me\n\nToday in one trade I made those losses back because it’s a proven system that’s repeatable",
     "url": "https://x.com/trader_jo__/status/2130341781502067143",
     "metrics": {
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 21
+      "views": 41
     },
     "source": "community"
   },
@@ -213,13 +214,13 @@
     "authorHandle": "3ShibasDad",
     "authorName": "@3ShibasDad",
     "datetime": "2026-12-08T16:39:00.000Z",
-    "text": "Hot take: If your AI coding workflow makes code review optional, your verification process had better be exceptional.\n\nRecently, I worked on a multi-system project covering customer onboarding, after-sales workflows, billing, and payment deductions.\n\nThe original target was one",
+    "text": "一个可能引发争议的观点：如果你的 AI 编程工作流让代码审查变成可选项，那你的验证流程就必须格外出色。\n\n最近，我参与了一个涉及多个系统的项目，涵盖客户入驻、售后流程、计费和扣款。\n\n最初的目标是一周完成。\n\n结果花了 15 天，还包含周末加班。\n\n而且，我们在没有完成完整端到端测试的情况下就上线了。\n\nAI 帮助我们更快地交付了系统的各个部分。但没有任何模型能完整、可靠地理解每一个服务、业务规则和下游依赖。\n\n所以，我们不得不把开发拆分成更小、彼此隔离的任务。\n\n危险就出在这里：\n\n一次改动在局部可能是正确的，却仍可能破坏共享逻辑、下游服务，或预期范围之外的业务流程。\n\n即使是现有的测试，也可能无法发现这些副作用。有时，改动会让那些测试原本要验证的假设不再成立。\n\n我并不是说开发者必须手动检查 AI 生成代码的每一行。\n\n但仍然需要有人弄清楚：\n\n实际改了什么？\n这些改动还可能影响什么？\n整个业务流程是否仍然正常运行？\n\n代码生成不等于系统验证。\n\nAI 可以加快实现，却无法为生产环境承担责任。\n\n那么，在你的 AI 工作流中，究竟是什么取代了代码审查？\n\n更强的自动化检查、影响分析、端到端验证——还是单纯的信任？",
     "url": "https://x.com/3ShibasDad/status/2130341383500185916",
     "metrics": {
-      "replies": 3,
+      "replies": 11,
       "retweets": 0,
-      "likes": 6,
-      "views": 60
+      "likes": 9,
+      "views": 251
     },
     "source": "community"
   },
@@ -231,10 +232,10 @@
     "text": "A freight forwarder in Tema got huge volume emails a day. Each quote took 30 minutes. The owner was about to hire more staff.\n\nInstead, I built an AI-native system for his business. It's now in production, and he's keeping the same team.\n\nThe journey.....",
     "url": "https://x.com/Ananselab/status/2130339908992765974",
     "metrics": {
-      "replies": 0,
+      "replies": 1,
       "retweets": 0,
-      "likes": 1,
-      "views": 51
+      "likes": 3,
+      "views": 154
     },
     "source": "community"
   },
@@ -242,14 +243,14 @@
     "id": "2130314196734574621",
     "authorHandle": "John_Capobianco",
     "authorName": "@John_Capobianco",
-    "datetime": "2026-12-08T14:50:58.000Z",
-    "text": "First documented NetClaw experiment\n\n78 days before Cisco’s announcement\n\n\n@Itential\n network change demonstration\n\n48 days before Cisco’s announcement\n\n1. September 15, 2026 — TypeSafe launches Jev\nIntroduces its System One model architecture for fast, structured probabilistic",
+    "datetime": "2026-12-08T12:34:34.000Z",
+    "text": "首次有记录的 NetClaw 实验\n\nCisco 宣布前 78 天\n\n\n@Itential\n 网络变更演示\n\nCisco 宣布前 48 天\n\n1. 2026 年 9 月 15 日 — TypeSafe 推出 Jev\n推出其 System One 模型架构，用于快速、结构化的概率判断。\n\n原始公告\n\n2. 9 月 20 日 — John 使用 Jev 审计 NetClaw\n发布仅五天后，你就发布了实验报告，通过 11,892 次 API 调用审计了 227 项技能，费用约为 0.48 美元。\n\n原始文章 · LinkedIn 帖子 · 已合并的 GitHub PR #264\n\n3. 9 月 28 日 — NetClaw 1.1.0\nNetClaw 加入了可选的 Jev 科学官，用于质疑智能体的建议并评估证据。\n\n4. 10 月 20 日 — Itential FlowAI 决策演示\n你记录了一个可运行的多模型网络配置系统，具备基于 Jev 的决策关卡、测试和回滚功能。\n\nItential 文章 · 40 分钟视频演示\n\n5. 11 月 3 日 — Techstrong TV 访谈\n你与 Alan Shimel 公开讨论了专用决策模型、智能体职责、审批关卡和受管控的执行。\n\n7. 12 月 7 日 — Cisco 宣布推出 Decision Model 1\nCisco 正式为 \n\nAgenticOps 引入决策平面，并直接将其模型与 Jev 进行比较。\nCisco 公告\n\n\nhttps://\nitential.com/resource/demo/\njev-decision-models-flowai/?utm_source=chatgpt.com\n…",
     "url": "https://x.com/John_Capobianco/status/2130314196734574621",
     "metrics": {
-      "replies": 1,
+      "replies": 3,
       "retweets": 1,
-      "likes": 8,
-      "views": 985
+      "likes": 11,
+      "views": 2026
     },
     "source": "community"
   },
@@ -262,9 +263,9 @@
     "url": "https://x.com/yusukebe/status/2130311595167469788",
     "metrics": {
       "replies": 1,
-      "retweets": 3,
-      "likes": 32,
-      "views": 3211
+      "retweets": 5,
+      "likes": 86,
+      "views": 9303
     },
     "source": "community"
   },
@@ -272,14 +273,14 @@
     "id": "2130299702189146369",
     "authorHandle": "soms2727",
     "authorName": "@soms2727",
-    "datetime": "2026-12-08T13:53:22.000Z",
+    "datetime": "2026-12-07T18:35:01.000Z",
     "text": "これは絶対使うべき。\nYoutube, Tiktok, Reddit超巨大SNSの投稿を無料で取得、利用できるサービス。\n\nJevでバズったTypesafe性。これはすごい",
     "url": "https://x.com/soms2727/status/2130299702189146369",
     "metrics": {
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 15
+      "views": 43
     },
     "source": "community"
   },
@@ -287,14 +288,14 @@
     "id": "2130297909648458176",
     "authorHandle": "srijansahaysri",
     "authorName": "@srijansahaysri",
-    "datetime": "2026-12-08T13:46:15.000Z",
-    "text": "Interesting… can you also share some comparison between typesafe Jev and gemini decisions?",
+    "datetime": "2026-12-08T11:20:40.000Z",
+    "text": "Did google just ship jev with a google logo on it?\n\nShiped gemini-decision-1 in one of my feature and its crazy,  it's actually calibrated. when it says 90%, it means 90%, on top of that free output tokens\n\nwhat do you use?",
     "url": "https://x.com/srijansahaysri/status/2130297909648458176",
     "metrics": {
       "replies": 1,
       "retweets": 0,
-      "likes": 1,
-      "views": 28
+      "likes": 6,
+      "views": 255
     },
     "source": "community"
   },
@@ -309,7 +310,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 16
+      "views": 34
     },
     "source": "community"
   },
@@ -318,13 +319,13 @@
     "authorHandle": "xqliu",
     "authorName": "@xqliu",
     "datetime": "2026-12-08T11:00:01.000Z",
-    "text": "React Router 的作者 Jared Palmer 做了个叫 Kev 的东西，是一族自己就能训的小决策模型，判断题、选择题、打分题三种问题塞在一个请求里问，最小的 0.8B，作者说笔记本上就能跑起来。\n\n底座是 Qwen3.5 和 Qwen3.8，架构照的是 Jev 那篇 Jev's Architecture",
+    "text": "React Router 的作者 Jared Palmer 做了个叫 Kev 的东西，是一族自己就能训的小决策模型，判断题、选择题、打分题三种问题塞在一个请求里问，最小的 0.8B，作者说笔记本上就能跑起来。\n\n底座是 Qwen3.5 和 Qwen3.8，架构照的是 Jev 那篇 Jev's Architecture Unmasked，一共四个尺寸，0.8B、4B、9B、27B，一起按 Kev 1.0 发版，你可以直接拿预训练权重用，也可以自己喂数据训一套。\n\n对我来说最实用的一点是它的 API 对齐了 TypeSafe 的 System One，TypeSafe 那个 Python SDK 不用改代码就能打到你本地起的 Kev 服务上，算是 Jev 的平替。另外每个 checkpoint 都带一个拟合好的温度，出来的概率默认就是校准过的，做判断类任务的人应该会在意这个，毕竟你要拿概率去卡阈值，不校准的话那些数字基本没什么意义。还有一个细节我挺喜欢，几个问题共享同一段文本但互相看不见，不会串答案。\n\n仓库不到三个月，现在一万星出头，README 里挂了 Hugging Face Spaces 上的 demo，还有一套冻住的评测集可以拿来横向比。",
     "url": "https://x.com/xqliu/status/2130256074741518780",
     "metrics": {
       "replies": 4,
-      "retweets": 3,
-      "likes": 17,
-      "views": 1382
+      "retweets": 4,
+      "likes": 23,
+      "views": 1818
     },
     "source": "community"
   },
@@ -332,14 +333,14 @@
     "id": "2130224348195942633",
     "authorHandle": "taishiyade",
     "authorName": "@taishiyade",
-    "datetime": "2026-12-08T08:53:56.000Z",
+    "datetime": "2026-12-07T18:35:01.000Z",
     "text": "【用AI为社交媒体运营带来革命】\nJEV热议的typesafe推出了\nAI智能体可100%免费读取Reddit、TikTok、YouTube内容的『Free Social API』\n\n\nhttps://\nfreeapi.so 人人可用\n\n开源\n无需订阅\n免费",
     "url": "https://x.com/taishiyade/status/2130224348195942633",
     "metrics": {
       "replies": 3,
-      "retweets": 14,
-      "likes": 179,
-      "views": 20489
+      "retweets": 18,
+      "likes": 226,
+      "views": 27737
     },
     "source": "community"
   },
@@ -348,13 +349,13 @@
     "authorHandle": "fngly343149",
     "authorName": "@fngly343149",
     "datetime": "2026-12-08T08:27:57.000Z",
-    "text": "10,488 星，四个小模型在预测比赛里咬住了商用 API。\nkev 是 TypeSafe 那套决策模型的开源版，基于 Qwen3.5 和 3.8 微调，回答问题带概率不是一句话结论。\n· Kev-27B 在新数据源上准确率 0.851，Brier 0.225，商用 Jev 是 0.857 和 0.211\n· 0.8B 版在任意 4GB 显卡上跑 23.3 tok/s，27B 要 80GB 卡\n·",
+    "text": "10,488 星，四个小模型在预测比赛里咬住了商用 API。\nkev 是 TypeSafe 那套决策模型的开源版，基于 Qwen3.5 和 3.8 微调，回答问题带概率不是一句话结论。\n· Kev-27B 在新数据源上准确率 0.851，Brier 0.225，商用 Jev 是 0.857 和 0.211\n· 0.8B 版在任意 4GB 显卡上跑 23.3 tok/s，27B 要 80GB 卡\n· 授权 Apache-2.0，权重带 v1.0 标签，--run jaredpalmer/kev-4b@v1.0 钉死版本\n· 验证上下文 8,192，27B 到 65,536，再长要自己截\n用法：pip install 后按 README 起服务，或 vllm 加载 HF 权重，接口走 OpenAI 兼容。\n做预测市场的团队拿 4B 版自建划算，追那 0.006 的准确率差就得上 80GB 卡；判断：半年内预测类模型会开始按 Brier 分数卖，不看准确率看校准。\n\nhttps://\ngithub.com/jaredpalmer/kev",
     "url": "https://x.com/fngly343149/status/2130217808936178098",
     "metrics": {
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 28
+      "views": 35
     },
     "source": "community"
   },
@@ -362,14 +363,14 @@
     "id": "2130194870769958983",
     "authorHandle": "TopGoldenbrain",
     "authorName": "@TopGoldenbrain",
-    "datetime": "2026-12-08T06:56:48.000Z",
-    "text": "便宜模型先判，貴的只處理疑難。\n卡內基梅隆拿 TypeSafe 的 Jev 做的實驗很直接：一個便宜的決策模型單獨上，92.2% 準確率，每 1000 次判斷 0.044 美元；GPT-6 級別的推理評判，93.5%，12.182 美元。\n差 1.3 個百分點，價格差 277 倍。\n串聯起來才是正解：便宜模型先判，信心 0.9",
+    "datetime": "2026-12-07T16:00:31.000Z",
+    "text": "便宜模型先判，貴的只處理疑難。\n卡內基梅隆拿 TypeSafe 的 Jev 做的實驗很直接：一個便宜的決策模型單獨上，92.2% 準確率，每 1000 次判斷 0.044 美元；GPT-6 級別的推理評判，93.5%，12.182 美元。\n差 1.3 個百分點，價格差 277 倍。\n串聯起來才是正解：便宜模型先判，信心 0.9 以上直接採納，不確定的才升級給推理模型。這個級聯保住了推理模型 99% 的準確率，費用 57%，最新版只剩 41%，還反超了將近一個百分點。\n這才是 AI 代理真正該有的樣子：不是一個大模型包辦一切，是一支分工的隊伍。便宜的做初篩，貴的只處理疑難。就像 Crláze 講的「考試」那一層：檢查必須能說不，而且檢查本身要便宜，否則你請不起審稿人。\n但這篇最值得記住的不是省錢，是省錢的代價。\n決策模型不寫字，只回一個值加每個選項的機率。沒有解釋可以解析，沒有「為什麼」。它永遠會回答——你問錯問題，它也答，而且答得很有信心。\n作者做了十二種攻擊測試。幾乎所有能改變答案的操縱，都會讓信心崩掉，信心閘門攔得住。但有一種攔不住：前後矛盾、假的那句放最後。嚴重程度從 0 衝到 2.99，信心 0.99。\n模型不是被騙了，是按「最後一句話」解決了矛盾，而且非常確定。\n信心閘門攔得住不確定的錯誤，攔不住確定的錯誤。提高門檻沒用，換一個第二階段的模型才有用。\n所以真正的產品不是模型，是你手裡的四樣東西：標註樣本、逃生選項、評分標準、閾值。模型是最便宜的那一塊，貴的是你定義「什麼叫對」的那幾行字。\n這跟做內容一模一樣：模型人人都有，品味才是護城河。只不過在這裡，品味不叫品味，叫評分標準。\n你現在用 AI，是還在讓一個大模型包辦一切，還是已經給它配了一個便宜又敢說不的初審？",
     "url": "https://x.com/TopGoldenbrain/status/2130194870769958983",
     "metrics": {
       "replies": 1,
       "retweets": 0,
       "likes": 1,
-      "views": 150
+      "views": 161
     },
     "source": "community"
   },
@@ -378,13 +379,13 @@
     "authorHandle": "xxxdemo9",
     "authorName": "@xxxdemo9",
     "datetime": "2026-12-08T04:21:38.000Z",
-    "text": "GitHub 今日热榜开源项目 Kev（1 万+ Star，Apache 2.0 协议）：基于 Qwen3.5 与 Qwen3.8 打造的可自训练、可本地运行轻量决策模型家族，API 与 TypeSafe Python SDK 完全兼容，直接平替 Jev。",
+    "text": "GitHub 今日热榜开源项目 Kev（1 万+ Star，Apache 2.0 协议）：基于 Qwen3.5 与 Qwen3.8 打造的可自训练、可本地运行轻量决策模型家族，API 与 TypeSafe Python SDK 完全兼容，直接平替 Jev。\n\n核心亮点：单次请求即可同时跑通是非判断（noul）、多选（choice）与评分（score），各题共享文档但彼此隔离；每个版本默认附带校准后的概率输出，而非生硬标签。\n\n全系共四个尺寸（Kev 1.0）：0.8B 只需 4GB 显存或任意 Apple Silicon Mac 即可运行，4B/9B 基于冻结 Qwen 基座配轻量适配器，27B 全参微调并实测稳跑 65,536 token 长文档，支持 CUDA 与 Mac MLX 推理。\n\n实测效果：在未见过的测试集上，Kev-27B 准确率达 0.851（测试集 0.889），与托管版 Jev（0.857）差距不到 1 个百分点；4B 与 9B 也仅差不到 4 个百分点。\n\n附带编码 Agent 技能，可用自有标注数据在 Modal 一键微调并部署缩容至零的 HTTPS 接口：",
     "url": "https://x.com/xxxdemo9/status/2130155819480027487",
     "metrics": {
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 42
+      "views": 44
     },
     "source": "community"
   },
@@ -399,7 +400,7 @@
       "replies": 2,
       "retweets": 0,
       "likes": 4,
-      "views": 424
+      "views": 443
     },
     "source": "community"
   },
@@ -411,10 +412,10 @@
     "text": "决策模型深度概览\n\n决策模型是什么、2026 年有哪些、人们用它们做什么、在信任某个阈值之前如何测试模型，以及它们会在哪些地方失效。",
     "url": "https://x.com/sermakarevich/status/2129969313083797951",
     "metrics": {
-      "replies": 14,
-      "retweets": 36,
-      "likes": 190,
-      "views": 12915
+      "replies": 15,
+      "retweets": 37,
+      "likes": 195,
+      "views": 13523
     },
     "source": "community"
   },
