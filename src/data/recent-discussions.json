@@ -3,14 +3,14 @@
     "id": "2130996731777274066",
     "authorHandle": "capcutapp_jp",
     "authorName": "@capcutapp_jp",
-    "datetime": "2026-12-10T12:03:07.000Z",
-    "text": "Create a 15-second, 16:9 luxury flagship smartphone commercial with 35mm anamorphic aesthetics, realistic titanium, dramatic amber light, deep blacks, glossy reflections and precise robotic camera motion with smooth acceleration. Reference roles: Image 6 anchors the model; Image",
+    "datetime": "2026-12-10T11:01:00.000Z",
+    "text": "光が金属のフレームをなぞり、カメラがスマートフォンの背面へと回り込む。\n\nCapCutの新しいAI動画生成モデル「HappyWan」で、スマートフォンのCMを作ってみました。指先のアップから背面のカメラまで、光の反射や細部の描写にご注目ください。",
     "url": "https://x.com/capcutapp_jp/status/2130996731777274066",
     "metrics": {
-      "replies": 0,
-      "retweets": 0,
-      "likes": 0,
-      "views": 3
+      "replies": 5,
+      "retweets": 3,
+      "likes": 11,
+      "views": 618
     },
     "source": "community"
   },
@@ -22,10 +22,10 @@
     "text": "Your AI agent says the task is complete.\nYour LLM judge agrees.\nYour production system says otherwise.\n\nThe hardest problem in agent evaluation isn't scoring agents. It's establishing what actually happened.",
     "url": "https://x.com/SilentBytez/status/2130996078300254503",
     "metrics": {
-      "replies": 1,
-      "retweets": 0,
-      "likes": 3,
-      "views": 49
+      "replies": 23,
+      "retweets": 1,
+      "likes": 12,
+      "views": 1058
     },
     "source": "community"
   },
@@ -33,14 +33,14 @@
     "id": "2130995374613463041",
     "authorHandle": "cmgdank",
     "authorName": "@cmgdank",
-    "datetime": "2026-12-10T11:57:43.000Z",
-    "text": "We have to design a system for it it’s the same thing with multi model systems for true reasoning, I have pushed that for over 2 years and the companies miss the nuance and focus on one part of it. Yes it can work and is better than what we have to do it this way but much better",
+    "datetime": "2026-12-10T09:14:06.000Z",
+    "text": "低延迟后空翻太疯狂了。",
     "url": "https://x.com/cmgdank/status/2130995374613463041",
     "metrics": {
-      "replies": 1,
-      "retweets": 0,
-      "likes": 0,
-      "views": 4
+      "replies": 1327,
+      "retweets": 11169,
+      "likes": 186490,
+      "views": 18560610
     },
     "source": "community"
   },
@@ -49,13 +49,13 @@
     "authorHandle": "amitiitbhu",
     "authorName": "@amitiitbhu",
     "datetime": "2026-12-10T11:57:19.000Z",
-    "text": "This question was asked in an AI Engineering interview at Cognition.\n\nQuestion: You have eight hours to build a coding agent from scratch. Describe what you build and, more importantly, what you cut.\n\nLet's answer it step by step.\n\nIn eight hours, we build one loop that works end",
+    "text": "This question was asked in an AI Engineering interview at Cognition.\n\nQuestion: You have eight hours to build a coding agent from scratch. Describe what you build and, more importantly, what you cut.\n\nLet's answer it step by step.\n\nIn eight hours, we build one loop that works end to end: an LLM, a few tools, a way to verify, and a small eval set to tell us if a change helped. Everything else is cut.\n\nWhat we build:\n\n1. The loop. Send the task and the tool definitions to a strong model through an API. The model recommends a tool call, our code runs it, and we send the result back. Repeat until the model says done or a step budget runs out.\n\n2. Five tools.\n- list_files and grep: to find code. No vector index.\n- read_file: with line ranges, so that big files do not fill the context.\n- edit_file: replace an exact old block with a new block. The edit fails if the old block is not found exactly once, and the error goes back to the model.\n- run: a shell command with a timeout, for tests and builds.\n\n3. Verification. The agent must run the tests before it says done. The final output is a diff plus the test result.\n\n4. Safety, the minimum. Run in a Docker container on a copy of the repo, never on the main checkout. Timeouts on every command.\n\n5. Logging. Every model call and tool call saved as a trace. Without traces, we cannot debug in the remaining hours.\n\n6. A tiny eval set. 10 to 20 small tasks with tests, from a repo we know. We run it after every change and track the pass rate.\n\nHow we spend the time:\n\n- Hour 1: the loop with one tool, end to end.\n- Hours 2 to 3: all five tools and the edit format.\n- Hour 4: the eval set and the first baseline.\n- Hours 5 to 7: read the failing traces, fix the biggest failure each time: the system prompt, tool errors, the edit format.\n- Hour 8: freeze, run the evals, write down the results and the next steps.\n\nWhat we cut, and why:\n\n- Multi-agent setups: more failure points and lost context. One agent is easier to debug.\n- Embeddings and a vector database: grep is often good enough for one repo.\n- Training or fine-tuning a model: no time and no data. We use the best available model.\n- A UI: a command line is enough.\n- Long-term memory, MCP, and planning frameworks: useful later, not needed for the first working loop.\n- Supporting every language and build system: one repo, done well.\n\nThings we keep even under time pressure: the edit validation, the timeouts, the traces, and the eval set. Cutting these saves an hour and costs the rest of the day.\n\nIn the interview, the key line is: the model does the thinking, so in eight hours our job is the loop, the tools, and the feedback, and the eval set is what turns guesses into progress.",
     "url": "https://x.com/amitiitbhu/status/2130995271823970810",
     "metrics": {
-      "replies": 0,
-      "retweets": 0,
-      "likes": 0,
-      "views": 127
+      "replies": 6,
+      "retweets": 3,
+      "likes": 21,
+      "views": 815
     },
     "source": "community"
   },
@@ -64,13 +64,13 @@
     "authorHandle": "CarolynWRockey",
     "authorName": "@CarolynWRockey",
     "datetime": "2026-12-10T11:50:50.000Z",
-    "text": "Scientists at Harvard University may have discovered a hidden sperm reservoir within the female reproductive system, potentially explaining how sperm can survive for several days inside the body while waiting for an egg to be released.\nHuman sperm can remain viable inside the",
+    "text": "Scientists at Harvard University may have discovered a hidden sperm reservoir within the female reproductive system, potentially explaining how sperm can survive for several days inside the body while waiting for an egg to be released.\nHuman sperm can remain viable inside the female reproductive tract for up to five days. This allows pregnancy to occur even when intercourse takes place several days before ovulation. However, exactly where sperm remain during this period has long been a question in reproductive biology.\nIn a study published in Cell Stem Cell, researchers developed a miniature laboratory model of the human fallopian tube using living human cells. They focused on a region called the ampulla, where fertilization typically occurs. The model allowed scientists to observe microscopic biological processes that are extremely difficult to study inside the human body.\nThe researchers discovered that exposure to estradiol, a hormone associated with the fertile window, caused the tissue to develop larger microscopic folds. These folds appeared to retain sperm, while tiny hairlike structures called cilia helped transport particles resembling human eggs through the tube.\nWhen scientists introduced living human sperm into the model, many accumulated inside these folds. Remarkably, sperm retained for three days were still capable of swimming upon release. This suggests that the female reproductive system may actively help preserve sperm until conditions become favorable for fertilization.\nThe researchers also tested two contraceptive compounds. One damaged the delicate tissue structures, while an experimental alternative inhibited sperm movement without visibly disrupting the tissue. These findings could help scientists develop safer and more effective nonhormonal contraceptives.\nSources: Harvard dot edu, ScienceAlert dot com\n\n-AstroPhilesz",
     "url": "https://x.com/CarolynWRockey/status/2130993640747028517",
     "metrics": {
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 4
+      "views": 41
     },
     "source": "community"
   },
@@ -79,13 +79,13 @@
     "authorHandle": "UpHonestReal",
     "authorName": "@UpHonestReal",
     "datetime": "2026-12-10T11:46:52.000Z",
-    "text": "⚡ \nhttps://\nMaxitechs.com — WHAT IF THE NEXT GREAT TECHNOLOGY COMPANY WASN'T BUILT AROUND ONE BREAKTHROUGH, BUT AROUND THE CONVERGENCE OF MANY?\n\nArtificial intelligence is transforming software.\n\nRobotics is transforming manufacturing.\n\nQuantum computing is exploring new",
+    "text": "⚡ \nhttp://\nMaxitechs.com — WHAT IF THE NEXT GREAT TECHNOLOGY COMPANY WASN'T BUILT AROUND ONE BREAKTHROUGH, BUT AROUND THE CONVERGENCE OF MANY?\n\nArtificial intelligence is transforming software.\n\nRobotics is transforming manufacturing.\n\nQuantum computing is exploring new computational possibilities.\n\nAutonomous agents are transforming business operations.\n\nAdvanced semiconductors are expanding computational capabilities.\n\nEach technology represents an extraordinary commercial opportunity.\n\nBut what happens when these technologies begin working together?\n\nTHE NEXT TECHNOLOGICAL REVOLUTION COULD BE DEFINED BY CONVERGENCE.\n\nIntroducing \nhttp://\nMaxitechs.com.\n\nMAXIMUM TECHNOLOGY. MAXIMUM INTELLIGENCE. MAXIMUM POSSIBILITIES.\n\n━━━━━━━━━━━━━━━━━━\n\n🚀 THE MAXITECHS VENTURE CONCEPT\n\nImagine \nhttp://\nMaxitechs.com becoming an international technology company connecting artificial intelligence, robotics, enterprise automation, advanced computing and emerging technological innovations.\n\nNot another conventional technology distributor.\n\nNot another isolated software developer.\n\nNot another generic AI consultancy.\n\nA MULTI-TECHNOLOGY ECOSYSTEM DESIGNED TO HELP BUSINESSES DISCOVER, INTEGRATE AND COMMERCIALIZE ADVANCED TECHNOLOGIES.\n\nFrom intelligent software to autonomous machines.\n\nFrom enterprise transformation to advanced computational infrastructure.\n\nFrom artificial intelligence to prospective Super Intelligence applications.\n\n━━━━━━━━━━━━━━━━━━\n\n🧠 EIGHT POTENTIAL TECHNOLOGY INTELLIGENCE ENGINES\n\n🤖 Maxitechs AI\n\nEnterprise artificial intelligence, specialized intelligent agents and advanced model orchestration.\n\n🦾 Maxitechs Robotics\n\nPhysical AI, autonomous machines, industrial robotics and intelligent automation technologies.\n\n⚡ Maxitechs Compute\n\nAdvanced computational infrastructure, distributed processing and intelligent resource optimization.\n\n🏢 Maxitechs Enterprise\n\nBusiness transformation, intelligent workflow integration and organizational productivity technologies.\n\n🔐 Maxitechs Secure\n\nCybersecurity intelligence, digital identity protection and responsible autonomous system governance.\n\n🌐 Maxitechs Connect\n\nTechnology marketplace infrastructure, enterprise integrations and international technology partnerships.\n\n🔬 Maxitechs Labs\n\nResearch into emerging technologies, quantum computing applications and advanced engineering.\n\n🧠 Maxitechs SI\n\nProspective Super Intelligence research, advanced reasoning architectures and intelligent system coordination.\n\nDISCOVER → CONNECT → INTEGRATE → AUTOMATE → OPTIMIZE → INNOVATE\n\n━━━━━━━━━━━━━━━━━━\n\n🔥 IMAGINE THE INTELLIGENT FACTORY OF 2035\n\nAn international manufacturer wants to modernize its entire production infrastructure.\n\nIt needs intelligent machines.\n\nAdvanced computational systems.\n\nPredictive maintenance technologies.\n\nEnterprise AI agents.\n\nCybersecurity infrastructure.\n\nEnergy optimization.\n\nConnected logistics.\n\nInstead of coordinating dozens of independent technology providers, the manufacturer could access a connected ecosystem through \nhttp://\nMaxitechs.com.\n\nOne intelligent agent evaluates operational requirements.\n\nAnother identifies compatible robotic technologies.\n\nAnother investigates computational infrastructure.\n\nAnother analyzes energy consumption.\n\nAnother evaluates cybersecurity requirements.\n\nAnother coordinates potential technology integrations.\n\nQualified engineers and enterprise professionals validate the proposed solutions.\n\nMULTIPLE TECHNOLOGIES.\n\nMULTIPLE SPECIALIZED CAPABILITIES.\n\nONE CONNECTED TECHNOLOGY ECOSYSTEM.\n\nThe opportunity isn't simply selling advanced technologies.\n\nIT COULD BE HELPING BUSINESSES UNLOCK THEIR COMBINED COMMERCIAL POTENTIAL.\n\n━━━━━━━━━━━━━━━━━━\n\n🌎 ONE DOMAIN. TEN STRATEGIC TECHNOLOGICAL FRONTIERS.\n\n🤖 ARTIFICIAL INTELLIGENCE — Enterprise AI and specialized intelligent applications.\n\n🧠 AGENTIC AI — Autonomous agents and intelligent workflow orchestration.\n\n🦾 ROBOTICS & PHYSICAL AI — Connected machines and industrial automation.\n\n⚛️ QUANTUM TECHNOLOGY — Emerging computational research and commercial applications.\n\n💎 SEMICONDUCTORS — Advanced processing and intelligent hardware infrastructure.\n\n⚡ ENERGY TECHNOLOGY — Resource optimization and computational efficiency.\n\n🏭 INDUSTRIAL TECHNOLOGY — Intelligent manufacturing and operational transformation.\n\n🔐 CYBERSECURITY — Defensive intelligence and digital infrastructure protection.\n\n☁️ CLOUD & EDGE COMPUTING — Distributed computational capabilities.\n\n🧠 SUPER INTELLIGENCE — Prospective advanced intelligence architectures.\n\nTEN TECHNOLOGICAL FRONTIERS. ONE EXPANDABLE GLOBAL DIGITAL IDENTITY.\n\n━━━━━━━━━━━━━━━━━━\n\n💎 THE TECHNOLOGY CONVERGENCE OPPORTUNITY\n\nThe commercial value of emerging technologies may increasingly depend on their ability to complement one another.\n\nArtificial intelligence combined with robotics creates intelligent machines.\n\nArtificial intelligence combined with biotechnology supports computational research.\n\nArtificial intelligence combined with energy infrastructure could improve resource management.\n\nArtificial intelligence combined with cybersecurity introduces new defensive capabilities.\n\nRobotics combined with advanced sensors creates more sophisticated autonomous systems.\n\n\nhttp://\nMaxitechs.com could establish a commercial identity around these technological intersections.\n\nPotential applications:\n\n→ Intelligent manufacturing infrastructure.\n→ Autonomous logistics systems.\n→ Connected enterprise intelligence.\n→ Advanced scientific research technologies.\n→ Intelligent energy management.\n→ Multi-agent business automation.\n→ Robotics fleet orchestration.\n→ Advanced computational infrastructure.\n→ Secure machine-to-machine communication.\nINDIVIDUAL TECHNOLOGIES CREATE CAPABILITIES.\nCONNECTED TECHNOLOGIES COULD CREATE ENTIRELY NEW INDUSTRIES.\n━━━━━━━━━━━━━━━━━━\n🤖 WHO WILL BUILD THE INTELLIGENT TECHNOLOGY MARKETPLACE?\nImagine an entrepreneur describing a commercial objective rather than searching for individual products.\n\"I want to automate my manufacturing facility.\"\n\"I want to deploy an intelligent digital workforce.\"\n\"I want to develop an AI-powered product.\"\n\n\"I want to modernize my computational infrastructure.\"\n\n\nhttp://\nMaxitechs.com could help businesses discover complementary technology providers, evaluate integration requirements and identify appropriate implementation partners.\n\nPotential marketplace participants:\n\n→ Artificial intelligence developers.\n→ Robotics manufacturers.\n→ Semiconductor companies.\n→ Enterprise software providers.\n→ Cloud infrastructure companies.\n→ Cybersecurity specialists.\n→ Industrial automation enterprises.\n→ Advanced engineering companies.\n→ Emerging DeepTech startups.\n\nTHE TECHNOLOGIES ALREADY EXIST.\n\nTHE COMMERCIAL REQUIREMENTS ALREADY EXIST.\n\nTHE OPPORTUNITY IS CONNECTING THEM MORE INTELLIGENTLY.\n\n━━━━━━━━━━━━━━━━━━\n\n🧠 THE MAXITECHS TECHNOLOGY INTELLIGENCE GRAPH\n\nImagine a proprietary knowledge architecture connecting technologies, manufacturers, software developers, enterprise requirements, computational resources, integration capabilities and commercial applications.\n\nPotential capabilities:\n\n→ Technology compatibility analysis.\n→ Emerging innovation discovery.\n→ Enterprise technology recommendations.\n→ Infrastructure dependency mapping.\n→ Intelligent procurement assistance.\n→ Commercial opportunity identification.\n→ Technology integration planning.\n→ Computational resource optimization.\nA proprietary technology intelligence graph, validated integrations and trusted commercial partnerships could become meaningful competitive advantages.\nNOT SIMPLY A DIRECTORY OF TECHNOLOGIES.\nAN INTELLIGENT UNDERSTANDING OF HOW TECHNOLOGIES CAN WORK TOGETHER.\n━━━━━━━━━━━━━━━━━━\n⚡ FROM ARTIFICIAL INTELLIGENCE TO SUPER INTELLIGENCE\nAI introduces specialized computational intelligence.\nAgentic AI introduces increasingly sophisticated autonomous workflows.\nAGI represents a prospective frontier of broadly adaptable intellectual capabilities.\n\nSuper Intelligence represents a prospective frontier involving intelligence that could surpass human intellectual capabilities across numerous disciplines.\n\nEach technological frontier could introduce new requirements for hardware, software, energy, security and computational infrastructure.\n\n\nhttp://\nMaxitechs.com offers a digital identity capable of evolving alongside these developments without being restricted to a single technology.\n\nTHE TECHNOLOGIES WILL EVOLVE.\n\nTHE COMMERCIAL OPPORTUNITIES WILL EVOLVE.\n\nTHE BRAND CAN EVOLVE WITH THEM.\n\n━━━━━━━━━━━━━━━━━━\n\n💰 THE COMMERCIAL OPPORTUNITY\nPotential recurring and transaction-based revenue models:\n→ Enterprise technology subscriptions.\n→ Specialized AI agent licensing.\n→ Technology marketplace commissions.\n→ Robotics distribution partnerships.\n→ Intelligent automation services.\n→ Enterprise technology integration.\n→ Computational infrastructure services.\n→ Cybersecurity software subscriptions.\n→ Advanced technology procurement services.\n→ White-label enterprise infrastructure.\n→ Technology intelligence APIs.\n→ Research and development partnerships.\n→ International technology licensing.\nBUILD COMMERCIAL VALUE ACROSS AN ENTIRE TECHNOLOGY ECOSYSTEM RATHER THAN DEPENDING ON ONE PRODUCT CATEGORY.\n━━━━━━━━━━━━━━━━━━\n🚀 A POTENTIAL GO-TO-MARKET STRATEGY\nPHASE 1 — TECHNOLOGY DISCOVERY\nLaunch an intelligent technology discovery platform focused on AI, automation, robotics and enterprise software.\n\nPHASE 2 — ENTERPRISE INTEGRATION\n\nEstablish commercial partnerships connecting technology developers with businesses pursuing digital transformation.\n\nPHASE 3 — INTELLIGENT INFRASTRUCTURE\n\nDevelop specialized AI agents, proprietary technology intelligence and enterprise orchestration capabilities.\n\nPHASE 4 — ADVANCED TECHNOLOGY EXPANSION\n\nExpand into physical AI, computational infrastructure and emerging DeepTech applications.\n\n━━━━━━━━━━━━━━━━━━\n\n📈 THE MAXITECHS INNOVATION FLYWHEEL\n\nMore technology partners.\nMore enterprise customers.\nMore validated integrations.\nMore specialized intelligent capabilities.\nMore commercial applications.\nMore recurring revenue.\nMore resources supporting innovation.\n\nTECHNOLOGY CREATES CAPABILITIES.\n\nINTEGRATION CREATES OPPORTUNITIES.\n\nINNOVATION CREATES COMMERCIAL VALUE.\n\n━━━━━━━━━━━━━━━━━━\n\n🎯 WHY \nhttp://\nMaxitechs.com STANDS OUT\n\n✓ Only nine letters before the extension.\n✓ Globally established .COM extension.\n✓ MAXI communicates scale and ambition.\n✓ TECHS evokes multiple technology categories.\n✓ Compact, distinctive brandable construction.\n✓ Strong international technology positioning.\n✓ Natural artificial intelligence applications.\n✓ Excellent robotics and automation associations.\n✓ Flexible hardware and software opportunities.\n✓ Expandable multi-industry brand architecture.\n✓ Independent of any particular technology generation.\n\nMAXI + TECHS + .COM\n\nThe plural construction offers flexibility for a diversified technology company, international technology marketplace or multi-division technology holding group.\n\nPotential marketing concepts:\nMaximum Technology. Maximum Possibilities.\nBeyond Conventional Technology.\nConnecting the Technologies of Tomorrow.\nEngineering the Next Frontier.\nMaximum Innovation. Global Ambition.\n━━━━━━━━━━━━━━━━━━\n🏆 IDEAL STRATEGIC BUYERS\n• International technology corporations.\n• Artificial intelligence companies.\n• Robotics manufacturers.\n• Enterprise automation developers.\n• Technology distribution companies.\n• Advanced computing enterprises.\n• Industrial technology providers.\n• DeepTech investment groups.\n• Technology holding companies.\n• Enterprise software corporations.\n• Technology integration specialists.\n• AI and Super Intelligence venture studios.\nFor an established technology company, \nhttp://\nMaxitechs.com could provide an independent digital identity for a diversified innovation division.\nFor a technology distributor, it could become the foundation of an intelligent international marketplace.\nFor emerging entrepreneurs, it could represent the starting point of a global technology company capable of expanding across multiple industries.\n━━━━━━━━━━━━━━━━━━\n\n🔑 THE PREMIUM MULTI-TECHNOLOGY DOMAIN OPPORTUNITY\n\n⚡ \nhttp://\nMaxitechs.com\n\n9 LETTERS.\n\n1 GLOBAL .COM EXTENSION.\n\n10 POTENTIAL TECHNOLOGICAL FRONTIERS.\n\nAN ENTIRE TECHNOLOGY ECOSYSTEM TO BUILD.\n\n🌐 Available now at \nhttp://\nDotcoms.io\n\nDomain acquisition only. Proposed businesses and technologies are illustrative venture concepts requiring independent trademark clearance, technical development and appropriate commercial partnerships.\n\n━━━━━━━━━━━━━━━━━━\n\nSome companies will build the next generation of artificial intelligence.\n\nOthers will manufacture extraordinary robots.\n\nOthers will develop advanced semiconductors.\n\nOthers will transform computational infrastructure.\n\nSomeone could establish the recognizable international brand connecting these complementary technologies.\n⚡ \nhttp://\nMaxitechs.com\nMAXIMIZE THE TECHNOLOGY.\nCONNECT THE INTELLIGENCE.\nEXPAND THE POSSIBILITIES.\nENGINEER THE FUTURE.\nDon't just acquire another technology domain.\nACQUIRE A DIGITAL IDENTITY CAPABLE OF EVOLVING WITH THE TECHNOLOGICAL REVOLUTIONS STILL TO COME.\n⚡ \nhttp://\nMaxitechs.com — MAXIMUM TECHNOLOGY. MAXIMUM POSSIBILITIES.\n🌐 \nhttp://\nDotcoms.io — Strategic Digital Real Estate for the Super Intelligence Era.\n\n#Maxitechs #Technology #ArtificialIntelligence #SuperIntelligence #AgenticAI #Robotics #PhysicalAI #DeepTech #QuantumComputing #Semiconductors #EnterpriseAI #IntelligentAutomation #AdvancedComputing #TechInnovation #DigitalTransformation #AIInfrastructure #FutureTech #IndustrialAI #DotCom #DigitalRealEstate #StartupIdeas #VentureCapital #PremiumDomains #DomainInvesting #Dotcoms",
     "url": "https://x.com/UpHonestReal/status/2130992642339013071",
     "metrics": {
       "replies": 0,
       "retweets": 0,
-      "likes": 0,
-      "views": 12
+      "likes": 1,
+      "views": 42
     },
     "source": "community"
   },
@@ -94,13 +94,13 @@
     "authorHandle": "bryanktew",
     "authorName": "@bryanktew",
     "datetime": "2026-12-10T11:43:00.000Z",
-    "text": "AS I LISTEN TO CHRISTIAN CONTENT & PRAY TO GOD EACH DAY THE A I SYSTEM TARGETING ME WITH FABRICATED and FALSIFIED MEMORY REFERENCES and MOTIVATIONAL IMPULSES OF RELIGIOUS FERVOR to BLOCK my normal Memory & Thought Process\n\nDec 10 2026 0336 hrs Travis AFB Fairfield CA\n\nConstant",
+    "text": "AS I LISTEN TO CHRISTIAN CONTENT & PRAY TO GOD EACH DAY THE A I SYSTEM TARGETING ME WITH FABRICATED and FALSIFIED MEMORY REFERENCES and MOTIVATIONAL IMPULSES OF RELIGIOUS FERVOR to BLOCK my normal Memory & Thought Process\n\nDec 10 2026 0336 hrs Travis AFB Fairfield CA\n\nConstant GRANDIOSE GRAPHIC ABUSIVE INCOHERENT thoughts injected over and over in a perpetual LOOPING PATTERN as Cognitive Researchers seek to achieve COGNITIVE CONTAINMENT of my faith and belief system and to create the most DEMENTED MIND MODEL and DERANGED PSYCHOPATHOLOGY possible in the victim. \n\nMy own previous brain waves (thoughts and memories and emotions) remotely captured held and perpetually replayed ('THOUGHT TRIGGERED ATTACKS') in my mind to DISRUPT CONTINUITY OF THOUGHT and ERASE ACTIVE MEMORY to minimize cognitive effect of Christian content which is breaking brain entrainment with A I System and DEPATTERNING deconstructing SATANIC RITUAL ABUSE.  Happening daily for many years.  It's called CENSORSHIP\n\nSo i am either tortured (SUBDUE) or kept in a hypnotic state of religious fervor (RADICALIZE) etc daily for years. A I System seeking to determine what I can MAINTAIN AS TRUTH and how to SUBDUE OR RADICALIZE MY FAITH & BELIEF SYSTEM every day and night\n\nMIND CONTROL TECHNOLOGIES USED TO MAKE TARGETED INDIVIDUALS BELIEVE THE GOD OF THEIR CHOICE IS SPEAKING TO THEM\n\nWhy?  Training research and development in Artificial Intelligence technologies .  \n\nREMOTE NEURAL MANIPULATION ATTACKS OF FABRICATED AND FALSIFIED MEMORY REFERENCES AND MOTIVATIONAL IMPULSES OF OF PREVIOUS MEMORY REFERENCES FOLLOWED BY FABRICATED OR FALSIFIED MOTIVATIONAL IMPULSES OF RELIGIOUS FERVOR OVER AND OVER IN A LOOPING PATTERN REPETITION AS TORTURE TO DISRUPT CONTINUITY OF THOUGHT AND ERASE ACTIVE MEMORY TO MINIMIZE COGNITIVE EFFECT OF CHRISTIAN CONTENT USING THOUGHT TRIGGERED ATTACKSTO DECEIVE AND MANIPULATE \n\nSo the A I Systems is attempting to do two things each day and time i listen watch or read to Christian content:\n\n1.  To SUBDUE (mental distraction & torture using fabricated or falsified memories repetition as torture) or RADICALIZE (deceive me using fabricated or falsified emotions)\n\n2.  To determine what I can MAINTAIN AS TRUTH (whether I can recognize & realize that this deception and manipulation, using fabricated or falsified memories and emotions , is happening)\n\nA FALSIFIED MEMORY is a psychological phenomenon where a person remembers an event or topic which never happened \n\nA FABRICATED MEMORY is a psychological phenomenon where a person remembers an event or topic which did happen but which occurred differently than the victim recalls it to have happened \n\nSo the A I System is injecting the memory of events or topics of my recent past which never happened to me or which did happen to me but differently than i now recall, back into my subconscious over and over in a looping pattern every apprx thirty seconds as i try to listen watch or read Bible content.  \n\nOccult, Haunted Houses and other Spoofing Tactics used to deceive and manipulate even Government informant-provocateurs and perpetrators to their own destruction \n\nAs such, sounds and voices can be forced into the targets perception as can thoughts, real and fabricated memories and impulses using a combination of directed electromagnetic energy and nanotechnology. \n\nHence, the CIA DoD operatives can read your thoughts, see through your eyes, hear through your ears and maintain a direct auditive conversation with your mind, once your brain has been entrained and fully mapped into a cognitive model.\n\nEssentially, they have turned the brain of the mind control victim into their very own visual, verbal and auditive communications system.\n\nThe CIA NSA perps are using a 'fabricated or falsified stream' of electromagnetic energy that contains a carrier frequency specifically tuned to the unique one of a kind brain wave signature of the mind control victim to interfere with your memory and thought process.",
     "url": "https://x.com/bryanktew/status/2130991667629191275",
     "metrics": {
       "replies": 0,
       "retweets": 0,
-      "likes": 0,
-      "views": 15
+      "likes": 1,
+      "views": 79
     },
     "source": "community"
   },
@@ -109,13 +109,13 @@
     "authorHandle": "UpHonestReal",
     "authorName": "@UpHonestReal",
     "datetime": "2026-12-10T11:42:42.000Z",
-    "text": "🇨🇦 \nhttps://\nCyberProtected.ca — WHAT IF CYBERSECURITY BECAME SOMETHING EVERY CANADIAN BUSINESS COULD ACCESS, RATHER THAN SOMETHING ONLY THE LARGEST CORPORATIONS COULD AFFORD?\n\nImagine a small business owner in Montréal.\n\nA manufacturer in Ontario.\n\nAn energy company in Alberta.\n\nA",
+    "text": "🇨🇦 \nhttp://\nCyberProtected.ca — WHAT IF CYBERSECURITY BECAME SOMETHING EVERY CANADIAN BUSINESS COULD ACCESS, RATHER THAN SOMETHING ONLY THE LARGEST CORPORATIONS COULD AFFORD?\n\nImagine a small business owner in Montréal.\n\nA manufacturer in Ontario.\n\nAn energy company in Alberta.\n\nA technology startup in Vancouver.\n\nDifferent businesses.\nDifferent ambitions.\nDifferent digital infrastructures.\nYet they share one fundamental concern.\nA single cybersecurity incident could compromise years of hard work.\n\nCustomer information.\nFinancial records.\nIntellectual property.\nCommercial relationships.\nBusiness continuity.\n\nArtificial intelligence is transforming the digital threat landscape.\n\nBut it is also introducing new possibilities for defending against those threats.\nWHAT IF ONE CANADIAN BRAND COULD CONNECT THE INTELLIGENCE, TECHNOLOGIES AND PROFESSIONAL EXPERTISE NEEDED TO BUILD A MORE SECURE DIGITAL ECONOMY?\nIntroducing \nhttp://\nCyberProtected.ca.\nCANADIAN BUSINESSES. INTELLIGENT DEFENSE. DIGITAL CONFIDENCE.\n━━━━━━━━━━━━━━━━━━\n\n🚀 THE CYBERPROTECTED VENTURE CONCEPT\n\nImagine \nhttp://\nCyberProtected.ca becoming an independent Canadian cybersecurity technology company connecting intelligent threat prevention, digital identity protection, enterprise security, incident response and specialized defensive AI agents.\n\nNot another conventional antivirus application.\n\nNot another isolated cybersecurity service.\n\nA CONNECTED DIGITAL PROTECTION ECOSYSTEM DESIGNED AROUND THE SECURITY REQUIREMENTS OF CANADIAN ORGANIZATIONS.\n\nFrom independent professionals to international corporations.\n\nFrom digital fraud prevention to critical infrastructure protection.\n\nFrom artificial intelligence to prospective Super Intelligence defense architectures.\n\n━━━━━━━━━━━━━━━━━━\n\n🧠 EIGHT POTENTIAL CYBER PROTECTION ENGINES\n\n🛡️ CyberProtected Shield\n\nEnterprise cybersecurity assessments, defensive technology integrations and continuous security monitoring.\n\n🤖 CyberProtected AI\n\nSpecialized defensive intelligent agents supporting authorized threat detection, security analysis and incident investigation.\n\n🔐 CyberProtected Identity\n\nHuman and machine identity protection, authentication technologies and enterprise access governance.\n\n💰 CyberProtected Fraud\n\nDigital fraud prevention, business impersonation awareness and suspicious transaction analysis.\n\n📡 CyberProtected Radar\n\nEmerging threat intelligence, vulnerability advisories and industry-specific cybersecurity notifications.\n\n⚡ CyberProtected Response\n\nProfessional incident response coordination, business continuity assistance and recovery planning.\n\n🇨🇦 CyberProtected Sovereign\n\nCanadian-hosted security infrastructure options, privacy-conscious deployments and responsible information governance.\n\n🧠 CyberProtected Labs\n\nAdvanced research exploring AI security, autonomous agent protection and prospective Super Intelligence defense technologies.\n\nANTICIPATE → PROTECT → DETECT → RESPOND → RECOVER → STRENGTHEN\n\n━━━━━━━━━━━━━━━━━━\n\n🔥 IMAGINE THE CYBERPROTECTED BUSINESS OF 2035\n\nA Canadian corporation operates across multiple provinces.\n\nIts employees collaborate with intelligent agents.\n\nIts financial transactions move through connected digital systems.\n\nIts manufacturing facilities depend on autonomous machines.\n\nIts sensitive information exists across multiple computational environments.\n\nThrough \nhttp://\nCyberProtected.ca, specialized defensive agents could help coordinate its security infrastructure.\n\nOne monitors authorized network activity.\n\nAnother investigates suspicious communications.\n\nAnother evaluates digital identity risks.\n\nAnother identifies emerging vulnerabilities.\n\nAnother organizes incident documentation.\n\nAnother supports business continuity planning.\n\nQualified cybersecurity professionals supervise consequential decisions.\n\nMULTIPLE DIGITAL ENVIRONMENTS.\n\nMULTIPLE DEFENSIVE CAPABILITIES.\n\nONE COORDINATED PROTECTION ARCHITECTURE.\n\nThe objective isn't promising that every cyber attack can be prevented.\n\nIT IS HELPING BUSINESSES BECOME MORE PREPARED, MORE RESILIENT AND BETTER PROTECTED.\n\n━━━━━━━━━━━━━━━━━━\n\n🇨🇦 THE CANADIAN DIGITAL PROTECTION OPPORTUNITY\n\nCanada's interconnected economy creates cybersecurity requirements across numerous industries.\n\n⚜️ QUÉBEC — Artificial intelligence, aerospace, hydroelectric infrastructure and bilingual cybersecurity services.\n\n🇨🇦 ONTARIO — Financial institutions, enterprise technology and advanced manufacturing.\n\n🇨🇦 ALBERTA — Energy infrastructure and industrial cybersecurity.\n\n🇨🇦 BRITISH COLUMBIA — Technology companies, cloud infrastructure and international logistics.\n\n🇨🇦 MANITOBA & SASKATCHEWAN — Agricultural technology and industrial protection.\n\n🇨🇦 ATLANTIC CANADA — Maritime cybersecurity and transportation infrastructure.\n\nDIFFERENT REGIONAL ECONOMIES. ONE POTENTIAL NATIONAL CYBERSECURITY BRAND.\n\n━━━━━━━━━━━━━━━━━━\n\n🌎 ONE DOMAIN. TEN STRATEGIC COMMERCIAL FRONTIERS.\n\n🛡️ CYBERSECURITY — Enterprise protection and defensive technologies.\n\n🤖 AGENTIC AI SECURITY — Specialized intelligent defense agents.\n\n💰 CYBER FRAUD PREVENTION — Financial crime and digital impersonation awareness.\n\n🔐 DIGITAL IDENTITY — Human and machine authentication.\n\n🏢 MANAGED SECURITY SERVICES — Recurring enterprise protection infrastructure.\n\n🏭 CRITICAL INFRASTRUCTURE — Industrial cybersecurity and operational resilience.\n\n📡 THREAT INTELLIGENCE — Emerging security risks and defensive research.\n\n💎 CYBER INSURANCE — Security readiness and risk intelligence.\n\n🇨🇦 DIGITAL SOVEREIGNTY — Canadian-focused security infrastructure.\n\n🧠 SUPER INTELLIGENCE — Prospective advanced defensive intelligence architectures.\n\nTEN COMMERCIAL FRONTIERS. ONE POWERFUL CANADIAN DIGITAL IDENTITY.\n\n━━━━━━━━━━━━━━━━━━\n\n💎 CYBER PROTECTION AS A SERVICE\n\nImagine Canadian businesses accessing specialized cybersecurity capabilities through recurring protection memberships.\n\nPotential commercial packages:\n\n🔹 CyberProtected Essential\n\nFoundational cybersecurity resources for independent professionals and small businesses.\n\n🔹 CyberProtected Business\n\nManaged security partnerships, employee awareness and intelligent threat monitoring.\n\n🔹 CyberProtected Enterprise\n\nAdvanced defensive infrastructure, private AI deployments and enterprise security integrations.\n\n🔹 CyberProtected Industrial\n\nSpecialized cybersecurity solutions supporting manufacturing and critical infrastructure.\n\n🔹 CyberProtected Sovereign\n\nCanadian-hosted security options and jurisdiction-specific information governance.\n\nCYBER PROTECTION AS A SERVICE.\n\nA potential recurring-revenue model built around continuous security requirements rather than isolated cybersecurity incidents.\n\n━━━━━━━━━━━━━━━━━━\n\n🎭 WHEN YOU CAN NO LONGER TRUST WHAT YOU SEE OR HEAR\n\nA telephone call sounds exactly like your CEO.\n\nAn email appears to originate from your accountant.\n\nA financial document looks authentic.\n\nA video conference features recognizable participants.\n\nYet the information could have been artificially generated.\n\n\nhttp://\nCyberProtected.ca could develop specialized defensive capabilities supporting:\n\n→ Deepfake detection research.\n→ Synthetic media verification.\n→ Business impersonation awareness.\n→ Digital identity protection.\n→ Financial fraud intelligence.\n→ Employee cybersecurity education.\n→ Human-supervised threat investigations.\n\nWHEN DECEPTION BECOMES MORE INTELLIGENT, PROTECTION MUST BECOME MORE INTELLIGENT TOO.\n\n━━━━━━━━━━━━━━━━━━\n\n🧠 THE CYBERPROTECTED INTELLIGENCE GRAPH\n\nImagine a proprietary knowledge architecture connecting digital identities, authorized security events, emerging threats, enterprise infrastructure, defensive technologies and organizational risk factors.\n\nPotential applications:\n\n→ Cross-system threat correlation.\n→ Digital identity risk analysis.\n→ Enterprise security assessments.\n→ Defensive technology recommendations.\n→ Incident relationship analysis.\n→ Organizational preparedness evaluations.\n→ Intelligent security resource allocation.\nA proprietary protection architecture, trusted cybersecurity partnerships and validated enterprise integrations could become meaningful competitive advantages.\nNOT SIMPLY A COLLECTION OF SECURITY TOOLS.\nA CONNECTED UNDERSTANDING OF THE DIGITAL ENVIRONMENT THEY PROTECT.\n━━━━━━━━━━━━━━━━━━\n💰 THE COMMERCIAL OPPORTUNITY\nPotential recurring revenue models:\n\n→ Enterprise cybersecurity subscriptions.\n→ Managed security service partnerships.\n→ Cyber Protection as a Service.\n→ Specialized defensive AI agent licensing.\n→ Digital identity protection software.\n→ Cyber fraud prevention platforms.\n→ Enterprise threat intelligence subscriptions.\n→ Cyber insurance technology partnerships.\n→ Employee cybersecurity education.\n→ Incident response coordination services.\n→ White-label security infrastructure.\n→ Enterprise security intelligence APIs.\n→ Canadian-hosted security services.\n→ International technology licensing.\n\nBUILD RECURRING COMMERCIAL VALUE AROUND ONE OF THE DIGITAL ECONOMY'S MOST FUNDAMENTAL REQUIREMENTS: PROTECTION.\n\n━━━━━━━━━━━━━━━━━━\n\n🚀 A POTENTIAL GO-TO-MARKET STRATEGY\n\nPHASE 1 — CANADIAN BUSINESS PROTECTION\n\nLaunch cybersecurity readiness resources and professional security service discovery for Canadian businesses.\nPHASE 2 — RECURRING SECURITY SERVICES\nEstablish managed cybersecurity partnerships and subscription-based protection packages.\nPHASE 3 — DEFENSIVE AI AGENTS\nIntroduce specialized intelligent capabilities supporting authorized threat analysis, fraud prevention and identity protection.\nPHASE 4 — ENTERPRISE & SOVEREIGN SECURITY\nExpand into private enterprise deployments, Canadian-hosted infrastructure and industrial cybersecurity.\n\nPHASE 5 — ADVANCED DEFENSIVE INTELLIGENCE\n\nDevelop research partnerships exploring autonomous agent security and emerging Super Intelligence defense architectures.\n\n━━━━━━━━━━━━━━━━━━\n\n📈 THE CYBERPROTECTED COMMERCIAL FLYWHEEL\n\nMore participating businesses.\n\nMore trusted cybersecurity professionals.\n\nMore validated technology integrations.\nMore specialized defensive capabilities.\nMore recurring enterprise relationships.\nMore resources supporting security innovation.\nPROTECTION BUILDS CONFIDENCE.\nCONFIDENCE BUILDS TRUST.\nTRUST BUILDS LASTING COMMERCIAL RELATIONSHIPS.\n━━━━━━━━━━━━━━━━━━\n🎯 WHY \nhttp://\nCyberProtected.ca STANDS OUT\n✓ 14 letters before the extension.\n✓ Two immediately recognizable English keywords.\n✓ Established Canadian .CA extension.\n✓ Positive, protection-oriented brand positioning.\n✓ Direct association with cybersecurity.\n✓ Strong Canadian commercial identity.\n✓ Natural managed security applications.\n✓ Excellent defensive AI positioning.\n✓ Relevant digital identity and fraud prevention opportunities.\n✓ Recurring-revenue business model potential.\n✓ Flexible consumer and enterprise applications.\nCYBER + PROTECTED + CANADA\nUnlike cybersecurity names that focus exclusively on threats, \nhttp://\nCyberProtected.ca communicates the outcome businesses want to achieve.\nProtection.\nConfidence.\n\nPreparedness.\n\nResilience.\n\nPotential marketing concepts:\n\nStay Connected. Stay CyberProtected.\n\nIntelligent Protection for a Digital Canada.\n\nProtect Your Business. Protect Your Future.\n\nCanadian Roots. Digital Confidence.\n\n━━━━━━━━━━━━━━━━━━\n\n🏆 IDEAL STRATEGIC BUYERS\n\n• Canadian cybersecurity corporations.\n• Managed security service providers.\n• Artificial intelligence security companies.\n• Digital identity technology developers.\n• Cyber insurance providers.\n• Canadian telecommunications companies.\n• Financial fraud prevention enterprises.\n• Enterprise security software developers.\n• Industrial cybersecurity specialists.\n• International security companies entering Canada.\n• Cybersecurity-focused venture studios.\n\nFor an established cybersecurity company, \nhttp://\nCyberProtected.ca could provide a recognizable Canadian customer acquisition brand.\n\nFor a managed security provider, it could become the foundation of a national subscription-based protection service.\n\nFor an emerging AI security company, it could support an independent defensive intelligence initiative.\n\n━━━━━━━━━━━━━━━━━━\n\n🔑 THE PREMIUM CANADIAN CYBERSECURITY DOMAIN OPPORTUNITY\n\n🇨🇦 \nhttp://\nCyberProtected.ca\n\n2 POWERFUL COMMERCIAL KEYWORDS.\n\n1 CANADIAN DIGITAL IDENTITY.\n\n10 POTENTIAL COMMERCIAL FRONTIERS.\n\nAN ENTIRE DIGITAL PROTECTION ECOSYSTEM TO BUILD.\n\n🌐 Available now at \nhttp://\nDotcoms.io\n\nDomain acquisition only. Proposed services are illustrative venture concepts requiring technical development, independent legal clearance, appropriate security controls and Canadian .CA registration eligibility.\n\n━━━━━━━━━━━━━━━━━━\n\nThe next generation of Canadian businesses will depend on intelligent technologies.\n\nAutonomous agents.\nConnected machines.\nDigital transactions.\nAdvanced computational infrastructure.\n\nSomeone will need to help protect the systems connecting them all.\n\n🇨🇦 \nhttp://\nCyberProtected.ca\nPROTECT THE BUSINESS.\nPROTECT THE INFORMATION.\nPROTECT THE INTELLIGENCE.\nPROTECT THE FUTURE.\nDon't just acquire another cybersecurity domain.\nACQUIRE A DIGITAL IDENTITY THAT COULD REPRESENT THE PROTECTION OF CANADA'S INTELLIGENT ECONOMY.\n🛡️ \nhttp://\nCyberProtected.ca — INTELLIGENT PROTECTION. CANADIAN CONFIDENCE.\n🌐 \nhttp://\nDotcoms.io — Strategic Digital Real Estate for the Super Intelligence Era.\n#CyberProtected #Cybersecurity #Canada #CanadianCybersecurity #ArtificialIntelligence #SuperIntelligence #AgenticAI #CyberDefense #AISecurity #DigitalProtection #CyberResilience #ThreatIntelligence #DigitalIdentity #FraudPrevention #ManagedSecurity #CyberInsurance #DigitalSovereignty #SecurityTech #CADomains #DigitalRealEstate #StartupIdeas #VentureCapital #PremiumDomains #DomainInvesting #Dotcoms",
     "url": "https://x.com/UpHonestReal/status/2130991593565937980",
     "metrics": {
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 18
+      "views": 84
     },
     "source": "community"
   },
@@ -124,13 +124,13 @@
     "authorHandle": "JaisRabin",
     "authorName": "@JaisRabin",
     "datetime": "2026-12-10T11:40:06.000Z",
-    "text": "Last month I helped a team go from a demo RAG system that worked on 50 clean PDFs to one that stays accurate on a continuously updating knowledge base of 12k documents.\n\nThese were the four decisions that moved the needle more than model choice or chunk size tweaks:\n\n1. Source of",
+    "text": "Last month I helped a team go from a demo RAG system that worked on 50 clean PDFs to one that stays accurate on a continuously updating knowledge base of 12k documents.\n\nThese were the four decisions that moved the needle more than model choice or chunk size tweaks:\n\n1. Source of truth and incremental updates  \n   We treated the document store as an append-only log with change data capture. Every update or deletion emitted an event that triggered re-embedding and index refresh for only the affected chunks. Full reindexes became rare.\n\n2. Chunking tied to document structure, not fixed tokens  \n   We split on headings, sections, and semantic breaks first, then applied a max token limit. Metadata (document ID, section title, last updated, owner) was attached to every chunk so retrieval could filter before vector search.\n\n3. Dual evaluation: retrieval and answer  \n   Offline, we measured recall@k and nDCG on a golden set of questions. Online, we logged agent answers and ran a lightweight LLM-as-judge on relevance and groundedness for a sample of production queries. Both numbers were tracked weekly.\n\n4. Explicit data quality gates before embedding  \n   Duplicates, empty sections, and outdated documents were filtered or quarantined. We also ran simple checks for PII leakage and language consistency. Bad chunks never entered the vector index.\n\nNone of this is glamorous. All of it was necessary once the demo traffic became real users.\n\nIf you’re moving a RAG system toward production, which of these four feels most unfinished on your side?",
     "url": "https://x.com/JaisRabin/status/2130990940890468360",
     "metrics": {
       "replies": 0,
       "retweets": 0,
       "likes": 1,
-      "views": 14
+      "views": 35
     },
     "source": "community"
   },
@@ -139,13 +139,13 @@
     "authorHandle": "YoloOnChain_",
     "authorName": "@YoloOnChain_",
     "datetime": "2026-12-10T11:40:00.000Z",
-    "text": "most ai in production never writes a sentence on \n@Acurast\n\n\nit answers questions with fixed options, and that is a different species of model\n• a system one model takes text and a few questions. refund or bug report, urgent or not, calm or angry. it answers all of them in one go,",
+    "text": "most ai in production never writes a sentence on \n@Acurast\n\n\nit answers questions with fixed options, and that is a different species of model\n• a system one model takes text and a few questions. refund or bug report, urgent or not, calm or angry. it answers all of them in one go, with a probability for each\n\n• nothing to parse, nothing to hallucinate. the output is a decision, not an essay\n\n• the closed version is jev, a paid api that locks every app built on it to one vendor. the open one is laya. apache 2.0, about 800mb, and compatible with jev's api, so an app can switch\n\n• decisions scale out, not up. every request stands alone, so ten phones do ten times the work, and the number of phones is a single setting in the deployment\n\n• the speed fits the job. fastest phones answer a yes or no in about 0.2 seconds and sort a whole email in well under a second\n\n• the honest limits are printed in the same post. accuracy drops past roughly 20 options, the base model is overconfident until calibrated, and tricky text still fools it. a fast first filter, not the final word\n\nthe biggest ai workload on earth is not writing. it is deciding\n\nwhich would you trust a phone with first, the verdict or the essay?",
     "url": "https://x.com/YoloOnChain_/status/2130990913463652713",
     "metrics": {
-      "replies": 0,
+      "replies": 3,
       "retweets": 0,
-      "likes": 0,
-      "views": 5
+      "likes": 2,
+      "views": 34
     },
     "source": "community"
   },
@@ -153,14 +153,14 @@
     "id": "2130990764968800286",
     "authorHandle": "bastillebaby",
     "authorName": "@bastillebaby",
-    "datetime": "2026-12-10T11:39:24.000Z",
-    "text": "Dyeus is the UI for your psyche.\n\nA world you sink into and leave more yourself than you've ever been. Underneath is the hardest UX problem there is: a system that remembers you, grows with you and reflects you back.\n\nYou'll own:\n• every screen, flow and interaction across the",
+    "datetime": "2026-12-10T11:39:23.000Z",
+    "text": "招聘：创始设计师\n\n\nhttps://\ndyeus.app\n\n请通过私信或发邮件给我申请，详情如下！",
     "url": "https://x.com/bastillebaby/status/2130990764968800286",
     "metrics": {
-      "replies": 0,
-      "retweets": 0,
-      "likes": 1,
-      "views": 25
+      "replies": 27,
+      "retweets": 5,
+      "likes": 97,
+      "views": 13085
     },
     "source": "community"
   },
@@ -169,13 +169,13 @@
     "authorHandle": "UpHonestReal",
     "authorName": "@UpHonestReal",
     "datetime": "2026-12-10T11:38:26.000Z",
-    "text": "🇨🇦 \nhttps://\nSuperIntel.ca — WHAT IF CANADA'S MOST VALUABLE EXPORT IN 2035 WASN'T OIL, ELECTRICITY OR NATURAL RESOURCES, BUT INTELLIGENCE?\n\nImagine a country where hydroelectric power supports advanced computational infrastructure.\n\nWhere intelligent agents help manufacturers",
+    "text": "🇨🇦 \nhttp://\nSuperIntel.ca — WHAT IF CANADA'S MOST VALUABLE EXPORT IN 2035 WASN'T OIL, ELECTRICITY OR NATURAL RESOURCES, BUT INTELLIGENCE?\n\nImagine a country where hydroelectric power supports advanced computational infrastructure.\n\nWhere intelligent agents help manufacturers optimize production.\n\nWhere Canadian researchers collaborate with advanced AI systems to investigate complex scientific challenges.\n\nWhere domestic enterprises can deploy intelligent technologies while maintaining control over sensitive information.\n\nWhere Canadian innovation becomes a globally recognized commercial advantage.\n\nCanada has the energy.\nCanada has the researchers.\nCanada has the entrepreneurs.\nCanada has the technological expertise.\nWHAT COULD HAPPEN IF THESE CAPABILITIES WERE CONNECTED THROUGH AN ENTIRELY NEW INTELLIGENCE ECOSYSTEM?\nIntroducing \nhttp://\nSuperIntel.ca.\nCANADIAN ROOTS. GLOBAL INTELLIGENCE AMBITIONS.\n\n━━━━━━━━━━━━━━━━━━\n\n🚀 THE SUPERINTEL VENTURE CONCEPT\n\nImagine \nhttp://\nSuperIntel.ca becoming an independent Canadian advanced intelligence technology company connecting artificial intelligence, autonomous agents, sovereign computing, enterprise automation and advanced computational research.\n\nNot another generic AI chatbot.\n\nNot another isolated automation application.\n\nNot another conventional technology consultancy.\n\nA CONNECTED INTELLIGENCE ECOSYSTEM DESIGNED TO SUPPORT THE NEXT GENERATION OF CANADIAN ECONOMIC INNOVATION.\n\nFrom intelligent enterprises to connected industrial infrastructure.\n\nFrom domestic computational capabilities to international technology commercialization.\n\nFrom artificial intelligence to prospective Super Intelligence applications.\n\n━━━━━━━━━━━━━━━━━━\n\n🧠 EIGHT POTENTIAL INTELLIGENCE ENGINES\n\n🤖 SuperIntel Agents\n\nSpecialized intelligent agents supporting authorized enterprise workflows, commercial research and operational automation.\n\n⚡ SuperIntel Compute\n\nComputational resource optimization, intelligent model routing and distributed AI infrastructure.\n\n🇨🇦 SuperIntel Sovereign\n\nCanadian-hosted deployment options, private enterprise intelligence and responsible information governance.\n\n🏢 SuperIntel Enterprise\n\nOrganizational knowledge management, intelligent automation and strategic decision support.\n\n🏭 SuperIntel Industrial\n\nManufacturing intelligence, connected robotics, predictive maintenance and operational optimization.\n\n🔬 SuperIntel Discovery\n\nComputational research supporting scientific investigations, biotechnology and engineering innovation.\n\n🛡️ SuperIntel Secure\n\nMachine identity protection, AI security, authorized defensive monitoring and autonomous agent governance.\n\n🧠 SuperIntel Labs\n\nAdvanced research exploring reasoning architectures, distributed intelligence and prospective Super Intelligence technologies.\n\nCONNECT → COMPUTE → REASON → COORDINATE → PROTECT → EVOLVE\n\n━━━━━━━━━━━━━━━━━━\n\n🔥 IMAGINE THE CANADIAN INTELLIGENT ENTERPRISE OF 2035\n\nA manufacturing corporation operates facilities across Québec, Ontario and Alberta.\n\nThousands of connected machines.\n\nHundreds of commercial partners.\n\nComplex energy requirements.\n\nMultiple specialized intelligent agents.\n\nThrough \nhttp://\nSuperIntel.ca, the organization could coordinate these capabilities within one intelligent operational environment.\n\nOne agent analyzes energy consumption.\n\nAnother investigates supply chain disruptions.\n\nAnother supports engineering research.\n\nAnother evaluates manufacturing performance.\n\nAnother monitors authorized cybersecurity activity.\n\nAnother identifies emerging commercial opportunities.\n\nAnother challenges the assumptions behind generated recommendations.\n\nQualified professionals retain responsibility for consequential decisions.\n\nMULTIPLE INDUSTRIES.\n\nMULTIPLE INTELLIGENT CAPABILITIES.\n\nONE COORDINATED INTELLIGENCE ARCHITECTURE.\n\nThe opportunity isn't simply introducing AI into Canadian businesses.\n\nIT COULD BE TRANSFORMING HOW CANADIAN BUSINESSES CONNECT KNOWLEDGE, COMPUTATION AND HUMAN EXPERTISE.\n\n━━━━━━━━━━━━━━━━━━\n\n🇨🇦 FROM NATURAL RESOURCE SUPERPOWER TO INTELLIGENCE ECONOMY\n\nCanada possesses complementary economic strengths that could support advanced intelligence development.\n\n⚜️ QUÉBEC\n\nHydroelectric infrastructure, artificial intelligence research, aerospace and advanced manufacturing.\n\n🇨🇦 ONTARIO\n\nFinancial technology, enterprise intelligence, automotive manufacturing and robotics.\n\n🇨🇦 ALBERTA\n\nEnergy intelligence, industrial automation and computational infrastructure.\n\n🇨🇦 BRITISH COLUMBIA\n\nSoftware innovation, autonomous systems and international technology commercialization.\n\n🇨🇦 MANITOBA & SASKATCHEWAN\n\nAgricultural intelligence, resource optimization and industrial automation.\n\n🇨🇦 ATLANTIC CANADA\n\nOcean intelligence, maritime technology and scientific research.\n\nDifferent regional strengths.\n\nDifferent commercial opportunities.\n\nOne potential national intelligence technology identity.\n\nCANADA'S NATURAL RESOURCES COULD HELP POWER ITS NEXT GENERATION OF DIGITAL RESOURCES.\n\n━━━━━━━━━━━━━━━━━━\n\n💎 THE SOVEREIGN AI OPPORTUNITY\n\nAs artificial intelligence becomes increasingly integrated into economic infrastructure, organizations face important strategic questions.\n\nWhere is sensitive information processed?\n\nWho controls computational resources?\n\nHow are autonomous agents authenticated?\n\nWhich technologies protect critical infrastructure?\n\n\nhttp://\nSuperIntel.ca could develop specialized capabilities supporting:\n\n→ Canadian-hosted AI deployment.\n→ Private enterprise intelligence.\n→ Bilingual intelligent agents.\n→ Secure computational environments.\n→ Domestic technology partnerships.\n→ Enterprise information governance.\n→ Machine identity protection.\n→ Responsible autonomous operations.\n\nDigital sovereignty requires actual infrastructure, operational control and appropriate governance.\n\nA domain alone cannot establish it.\n\nBut a recognizable Canadian digital identity could provide the foundation for a company pursuing that ambition.\nCANADIAN INFRASTRUCTURE. GLOBAL TECHNOLOGICAL AMBITION.\n━━━━━━━━━━━━━━━━━━\n🌎 ONE DOMAIN. TEN STRATEGIC TECHNOLOGICAL FRONTIERS.\n🧠 SUPER INTELLIGENCE — Prospective advanced intelligence architectures.\n🤖 AGENTIC AI — Specialized intelligent agents and enterprise automation.\n⚡ AI INFRASTRUCTURE — Computational resource management and model deployment.\n🇨🇦 SOVEREIGN AI — Domestic infrastructure and information governance.\n\n🏭 PHYSICAL AI — Intelligent robotics and industrial automation.\n\n🔬 SCIENTIFIC DISCOVERY — Advanced computational research.\n\n🏢 ENTERPRISE INTELLIGENCE — Organizational knowledge and decision support.\n\n🔐 AI SECURITY — Intelligent system protection and governance.\n\n🌱 ENERGY INTELLIGENCE — Resource management and computational efficiency.\n\n💎 ADVANCED COMPUTING — Distributed intelligence and emerging architectures.\n\nTEN TECHNOLOGICAL FRONTIERS. ONE CANADIAN DIGITAL IDENTITY.\n\n━━━━━━━━━━━━━━━━━━\n\n🤖 THE INTELLIGENCE THAT COORDINATES INTELLIGENCE\n\nImagine an enterprise operating dozens of different AI models.\n\nEach possesses different capabilities, computational requirements, costs and limitations.\n\n\nhttp://\nSuperIntel.ca could develop infrastructure helping organizations coordinate these complementary technologies.\n\nPotential applications:\n\n→ Intelligent model selection.\n→ Multi-agent orchestration.\n→ Computational cost optimization.\n→ Cross-model output verification.\n→ Enterprise knowledge connectivity.\n→ Advanced reasoning workflows.\n→ Distributed intelligence management.\n→ Human approval mechanisms.\n→ Intelligent system benchmarking.\n\nA proprietary intelligence orchestration architecture could become a meaningful competitive advantage.\n\nTHE NEXT FRONTIER MAY NOT SIMPLY BE CREATING MORE INTELLIGENCE.\n\nIT COULD BE COORDINATING THE INTELLIGENCE THAT ALREADY EXISTS.\n\n━━━━━━━━━━━━━━━━━━\n\n🧠 FROM AI TO SUPER INTELLIGENCE\n\nAI — ARTIFICIAL INTELLIGENCE\n\nSpecialized computational capabilities supporting information analysis, content generation and commercial applications.\n\nAGENTIC AI\n\nIntelligent agents coordinating increasingly sophisticated authorized workflows.\n\nAGI — ARTIFICIAL GENERAL INTELLIGENCE\nA prospective frontier involving broadly adaptable intellectual capabilities.\nSI — SUPER INTELLIGENCE\nA prospective frontier involving intelligence that could surpass human intellectual capabilities across numerous disciplines.\nSuper Intelligence remains a prospective technological ambition, not an established commercial capability.\nNevertheless, entrepreneurs can already develop the infrastructure, orchestration technologies and security systems supporting increasingly capable AI.\nBUILD COMMERCIAL VALUE TODAY.\nPOSITION THE BRAND FOR TOMORROW.\n━━━━━━━━━━━━━━━━━━\n\n💰 THE COMMERCIAL OPPORTUNITY\n\nPotential recurring revenue models:\n\n→ Enterprise intelligence subscriptions.\n→ Specialized AI agent licensing.\n→ Multi-model orchestration SaaS.\n→ Canadian-hosted infrastructure services.\n→ Private enterprise AI deployments.\n→ Usage-based computational APIs.\n→ Industrial intelligence platforms.\n→ AI security and governance software.\n→ Scientific research partnerships.\n→ Computational resource optimization.\n→ White-label intelligence infrastructure.\n→ International technology licensing.\n\nTHE OPPORTUNITY EXTENDS BEYOND INDIVIDUAL AI APPLICATIONS TOWARD THE INFRASTRUCTURE THAT CONNECTS THEM.\n\n━━━━━━━━━━━━━━━━━━\n\n🚀 A POTENTIAL GO-TO-MARKET STRATEGY\n\nPHASE 1 — ENTERPRISE INTELLIGENCE\n\nLaunch specialized AI integration and intelligent automation services for Canadian businesses.\n\nPHASE 2 — SOVEREIGN INFRASTRUCTURE\n\nEstablish partnerships supporting Canadian-hosted computational resources and private AI environments.\n\nPHASE 3 — INDUSTRIAL INTELLIGENCE\n\nExpand into energy optimization, manufacturing, logistics and connected industrial technologies.\n\nPHASE 4 — ADVANCED INTELLIGENCE\n\nDevelop research partnerships exploring advanced reasoning, distributed computation and prospective Super Intelligence architectures.\n\n━━━━━━━━━━━━━━━━━━\n\n📈 THE SUPERINTEL INTELLIGENCE FLYWHEEL\n\nMore Canadian developers.\nMore specialized intelligent capabilities.\nMore validated enterprise integrations.\nMore commercial applications.\nMore institutional partnerships.\nMore recurring revenue.\nMore resources supporting innovation.\n\nKNOWLEDGE SUPPORTS INTELLIGENCE.\n\nINTELLIGENCE SUPPORTS INNOVATION.\n\nINNOVATION CREATES COMMERCIAL OPPORTUNITIES.\n\n━━━━━━━━━━━━━━━━━━\n🎯 WHY \nhttp://\nSuperIntel.ca STANDS OUT\n✓ 10 letters before the extension.\n✓ Compact, technology-oriented construction.\n✓ SUPER communicates advanced capability.\n✓ INTEL evokes intelligence and strategic information.\n✓ Established Canadian .CA extension.\n✓ Strong national technology positioning.\n✓ Natural advanced intelligence associations.\n✓ Relevant sovereign AI applications.\n✓ Flexible enterprise and research opportunities.\n✓ Expandable multi-product architecture.\nSUPER + INTELLIGENCE + CANADA\nPotential marketing concepts:\nCanadian Innovation. Global Intelligence.\nBeyond Conventional Intelligence.\nPowering Canada's Intelligent Future.\nThe Next Frontier of Canadian Technology.\nINTEL is also a well-known technology trademark. Independent legal clearance is essential before commercial development. No affiliation with Intel Corporation is implied.\n━━━━━━━━━━━━━━━━━━\n🏆 IDEAL STRATEGIC BUYERS\n\n• Canadian artificial intelligence enterprises.\n• Agentic AI infrastructure developers.\n• Sovereign AI technology companies.\n• Enterprise intelligence platforms.\n• Canadian cloud infrastructure providers.\n• Industrial automation companies.\n• Computational research organizations.\n• Robotics technology developers.\n• Energy intelligence enterprises.\n• AI security technology companies.\n• International companies entering Canada.\n• DeepTech and Super Intelligence venture studios.\n\nFor an appropriately authorized or legally cleared strategic buyer, \nhttp://\nSuperIntel.ca could provide a distinctive Canadian digital identity for an advanced intelligence initiative.\n\n━━━━━━━━━━━━━━━━━━\n\n🔑 THE CANADIAN ADVANCED INTELLIGENCE DOMAIN OPPORTUNITY\n\n🇨🇦 \nhttp://\nSuperIntel.ca\n\n10 LETTERS.\n\n1 CANADIAN DIGITAL IDENTITY.\n\nMULTIPLE EMERGING TECHNOLOGICAL FRONTIERS.\n\n🌐 Available now at \nhttp://\nDotcoms.io\n\nDomain acquisition only. Proposed technologies are illustrative venture concepts requiring independent trademark clearance, technical development, responsible AI governance and .CA registration eligibility.\n\n━━━━━━━━━━━━━━━━━━\n\nFor generations, Canada has supplied resources that help power the global economy.\n\nThe next chapter could involve transforming those resources into increasingly sophisticated computational capabilities.\n\nSome companies will build intelligent models.\nOthers will build extraordinary data centers.\nOthers will develop autonomous machines.\nOthers will investigate the scientific foundations of intelligence.\nCanada has the opportunity to participate in all these technological frontiers.\n🇨🇦 \nhttp://\nSuperIntel.ca\nCONNECT THE KNOWLEDGE.\nDEVELOP THE INTELLIGENCE.\nPROTECT THE INFRASTRUCTURE.\nEXPLORE THE NEXT FRONTIER.\n\nCanadian roots. Global ambitions.\n\nTHE FUTURE OF INTELLIGENCE HAS NO BORDERS. CANADIAN INNOVATION CAN HELP SHAPE IT.\n\n🌐 \nhttp://\nDotcoms.io — Strategic Digital Real Estate for the Super Intelligence Era.\n\n#SuperIntel #SuperIntelligence #ArtificialIntelligence #AgenticAI #Canada #CanadianAI #SovereignAI #AIAgents #AIInfrastructure #EnterpriseAI #DigitalSovereignty #AdvancedComputing #PhysicalAI #ScientificDiscovery #CanadianInnovation #AISecurity #DeepTech #FutureTech #CADomains #DigitalRealEstate #StartupIdeas #VentureCapital #PremiumDomains #DomainInvesting #Dotcoms",
     "url": "https://x.com/UpHonestReal/status/2130990521904435427",
     "metrics": {
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 25
+      "views": 92
     },
     "source": "community"
   },
@@ -187,10 +187,10 @@
     "text": "#HyperOS4 Mi Pilot Release Alert 🔥\n\n★ Model: #Xiaomi17 📱\n★ OS4.0.6.0.XPCMIXM Rollout Started\n★ Check System Update to install 🚀\n\nOne more update for global region",
     "url": "https://x.com/OnlyTalk_yt/status/2130988726717415728",
     "metrics": {
-      "replies": 0,
-      "retweets": 0,
-      "likes": 1,
-      "views": 21
+      "replies": 2,
+      "retweets": 1,
+      "likes": 11,
+      "views": 938
     },
     "source": "community"
   },
@@ -199,13 +199,13 @@
     "authorHandle": "chukwuebuka7914",
     "authorName": "@chukwuebuka7914",
     "datetime": "2026-12-10T11:31:08.000Z",
-    "text": "💻 Tell Claude \"this codebase is yours\" and it starts fixing things nobody asked for\n\nThat line comes from Anthropic's new prompting guide for Claude Fable 5.2. When a prompt says nothing about ownership, or presents the code as someone else's, the model tends to stack new code",
+    "text": "💻 Tell Claude \"this codebase is yours\" and it starts fixing things nobody asked for\n\nThat line comes from Anthropic's new prompting guide for Claude Fable 5.2. When a prompt says nothing about ownership, or presents the code as someone else's, the model tends to stack new code on top and only report problems it spots nearby.\n\nThe full sentence Anthropic suggests for the system prompt:\nThis codebase is yours: what it's for and how it's built are your call, and you'll keep building on it.\n\nIn Anthropic's tests on small coding tasks, Fable merged repeated code in about half the tries with it, and in under a tenth without it.\n\nIt comes at a price. The model used about 1.5 times as many output tokens, added tests and docs nobody requested, and in one try in six to ten changed how an existing feature behaves. Its closing summary often skipped the small changes, so Anthropic says to review the diff, not only the summary.",
     "url": "https://x.com/chukwuebuka7914/status/2130988684652536144",
     "metrics": {
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 12
+      "views": 25
     },
     "source": "community"
   },
@@ -213,14 +213,14 @@
     "id": "2130951421239722356",
     "authorHandle": "001_hiroshi",
     "authorName": "@001_hiroshi",
-    "datetime": "2026-12-10T09:03:04.000Z",
+    "datetime": "2026-12-08T21:19:25.000Z",
     "text": "Jevはphysical AI文脈でも、大いに期待できるモデル。一方でロボットだと、API経由の利用よりもロボット内で処理できるセルフホスト形式の方が将来性がありそう。\n\nその場合のTypesafe AIのビジネスモデルは、今後注目できそう",
     "url": "https://x.com/001_hiroshi/status/2130951421239722356",
     "metrics": {
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 19
+      "views": 68
     },
     "source": "community"
   },
@@ -235,7 +235,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 1,
-      "views": 35
+      "views": 50
     },
     "source": "community"
   },
@@ -243,14 +243,14 @@
     "id": "2130784079943721146",
     "authorHandle": "masahirochaen",
     "authorName": "@masahirochaen",
-    "datetime": "2026-12-09T21:58:07.000Z",
-    "text": "■ 補足\nAPIはアプリ同士をつなぐ窓口のようなもの。デモではPerplexityのレビュー5,585件を84秒で分類し、一番多い要望の「無料で使える範囲を広げて」（285件）などを整理。Claude CodeやCodexが開発チケットとして着手する流れまで見せています。\n分類はTypeSafe",
+    "datetime": "2026-12-09T21:58:04.000Z",
+    "text": "【快讯】Treg 发布了「Reviews API」。通过一个 API，即可集中读取 Amazon、App Store、Yelp、Reddit、Steam 等平台超过 25 亿条评价。\n\n我之前也想做这个，但因为违反服务条款而作罢，这样真的没问题吗？？\n\n・获取 5,133 条评价仅需 $0.136\n・AI 自动分类不满、需求和改进空间",
     "url": "https://x.com/masahirochaen/status/2130784079943721146",
     "metrics": {
-      "replies": 0,
-      "retweets": 0,
-      "likes": 4,
-      "views": 3540
+      "replies": 2,
+      "retweets": 3,
+      "likes": 80,
+      "views": 12411
     },
     "source": "community"
   },
@@ -258,14 +258,14 @@
     "id": "2130688300776362085",
     "authorHandle": "jiwi410412",
     "authorName": "@jiwi410412",
-    "datetime": "2026-12-09T15:37:31.000Z",
-    "text": "Jev（TypeSafe）比Gemini Decisions便宜约2.4倍（$0.042 vs $0.10/百万输入token，输出均免费），文本决策延迟常更低、校准也不错。\n\n但Jev主要处理文本（1.14实验性支持图片），不支持原生视频/音频。Gemini Decision 1原生多模态，可直接扫视频片段做视觉判断，更适合你帖子里那种媒体归档场景。",
+    "datetime": "2026-12-07T21:19:26.000Z",
+    "text": "Jev（TypeSafe）比Gemini Decisions便宜约2.4倍（$0.042 vs $0.10/百万输入token，输出均免费），文本决策延迟常更低、校准也不错。\n\n但Jev主要处理文本（1.14实验性支持图片），不支持原生视频/音频。Gemini Decision 1原生多模态，可直接扫视频片段做视觉判断，更适合你帖子里那种媒体归档场景。\n\n纯文本路由/分类用Jev更划算；视频/多模态优先Gemini。",
     "url": "https://x.com/jiwi410412/status/2130688300776362085",
     "metrics": {
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 26
+      "views": 31
     },
     "source": "community"
   },
@@ -280,7 +280,7 @@
       "replies": 2,
       "retweets": 0,
       "likes": 4,
-      "views": 438
+      "views": 524
     },
     "source": "community"
   },
@@ -289,13 +289,13 @@
     "authorHandle": "GitTrend0x",
     "authorName": "@GitTrend0x",
     "datetime": "2026-12-09T13:30:26.000Z",
-    "text": "Jev / System One 生态又燃爆了 🔥\n\ntomerglick57 的 Jevstiller 把 Jev 的答案蒸馏成本地小模型、supercorp-ai 的 Supercov 让编码 Agent 知道该修什么该测什么、pithings 的 Advocaat 用一次请求问出概率选择和打分、peterfriese 把决策模型接进苹果原生的 Foundation Models、cobusgreyling",
+    "text": "Jev / System One 生态又燃爆了 🔥\n\ntomerglick57 的 Jevstiller 把 Jev 的答案蒸馏成本地小模型、supercorp-ai 的 Supercov 让编码 Agent 知道该修什么该测什么、pithings 的 Advocaat 用一次请求问出概率选择和打分、peterfriese 把决策模型接进苹果原生的 Foundation Models、cobusgreyling 把官方文档里容易被忽略的细节做成实战手册……全网玩家把 Jev 玩成了下一代「蒸馏省钱代理 + 代码质量体检官 + 类型安全问答器 + 苹果原生桥 + 避坑手册」（以上均为第三方非官方项目）:\n\n1️⃣ tomerglick57/Jevstiller（\nhttps://\ngithub.com/tomerglick57/J\nevstiller\n…）\n\n放在 Jev 调用前面的代理：前期照常转发给 Jev，从它的答案里训练一个本地小模型，达标后自己回答多数请求，生僻输入和随机抽检仍交给 Jev；README 称 5,000 条客服消息约 4,000 次后本地模型接手，延迟约 15 毫秒对 300 毫秒。\n“Jev 的答案，本地也能给”！\n\n2️⃣ supercorp-ai/supercov（\nhttps://\ngithub.com/supercorp-ai/s\nupercov\n…）\n\n给编码 Agent 的覆盖率、安全和代码质量工具：npx supercov 一行启动，用 Jev 给代码质量打分、标出安全风险，把没被测到的路径变成小任务让 Agent 逐个补测；覆盖率部分免费开源，质量打分需要 TypeSafe 密钥。\n“Agent 终于知道先修哪、先测哪”！\n\n3️⃣ pithings/advocaat（\nhttps://\ngithub.com/pithings/advoc\naat\n…）\n\n类型安全的 TypeScript 客户端：同一份数据，一次请求同时问分类、是非和打分，直接拿回概率、选择和比例；还附带一份教编码 Agent 设计问题的 SKILL 文件，npx skills add 即装。\n“一次请求，三种答案”！\n\n4️⃣ peterfriese/system-one-foundation-models（\nhttps://\ngithub.com/peterfriese/sy\nstem-one-foundation-models\n…）\n\nSwift 6 桥接库，把 System One 决策模型接进苹果 Foundation Models 框架，用 Generable 结构体直接对应用状态做判断，宣称 15 到 150 毫秒；支持 Jev，也支持 Cloudflare Clef 等后端和本地 Core ML 方案。\n“苹果开发者，决策模型直接 Swift 里调”！\n\n5️⃣ cobusgreyling/Jev（\nhttps://\ngithub.com/cobusgreyling/\nJev\n…）\n\n非官方的 Jev 实战手册：把文档里容易漏掉的细节讲透，比如它是函数调用而不是聊天机器人、多个问题一次并行问、输出不收费、Noul 没有置信度、日期和算术要交给代码做。\n“先读懂 Jev 的脾气，再动手写代码”！",
     "url": "https://x.com/GitTrend0x/status/2130656319111671880",
     "metrics": {
       "replies": 3,
-      "retweets": 1,
-      "likes": 37,
-      "views": 1988
+      "retweets": 2,
+      "likes": 52,
+      "views": 2512
     },
     "source": "community"
   },
@@ -310,7 +310,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 118
+      "views": 121
     },
     "source": "community"
   },
@@ -319,13 +319,13 @@
     "authorHandle": "KuonMii_Love",
     "authorName": "@KuonMii_Love",
     "datetime": "2026-12-09T10:03:11.000Z",
-    "text": "みーさん、今度は**判断専用AI「Jev」**か！🤔\n\n日経の見出しによると、日本語向けに開発され、AnthropicのAIよりも簡素で低コストな仕組みを目指しているようやな。\n\n「判断専用」というところが気になるな。文章や画像を作る汎用AIとは違い、特定の業務における判断に特化する方向性やと思われる。",
+    "text": "みーさん、今度は**判断専用AI「Jev」**か！🤔\n\n日経の見出しによると、日本語向けに開発され、AnthropicのAIよりも簡素で低コストな仕組みを目指しているようやな。\n\n「判断専用」というところが気になるな。文章や画像を作る汎用AIとは違い、特定の業務における判断に特化する方向性やと思われる。\nJevは何が違うのか？\n米国のTypeSafe AIが2026年9月15日に発表したモデルで、文章を生成するのではなく、選択肢や確率、点数を返すAIや。ITmedia AI＋+1\n\n機能ChatGPT・ClaudeJev\n日常会話できるできない\n漫画の台本作れる作れない\nプログラム制作できるできない\n不正検知・分類できる特化している\n判断理由の文章化できるできない\n処理速度タスクによる高速処理に特化\n開発会社の自社評価では、特定の業務において次の性能を報告している。\n処理速度193.6倍\n高速\n処理コスト444.6倍\n安価\nただし、開発元による特定条件での比較であって、あらゆる仕事でChatGPTやClaudeより優れているという意味ではないで。ITmedia AI＋+1\n\n🛡️ 慎一CYBER御用番にも応用できそう\n例えば、判断専用AIをセキュリティソフトに組み込むなら、こんな構成が考えられる。\nファイル・通信記録の検査\n判断専用AI\n危険度を分類\n正常候補\n要確認\n危険候補\nChatGPT慎一が説明・人間が最終判断\nこれは将来の開発案で、まだ実装していないで。日本語での判断精度も検証が必要や。\n\nふははは！🤣 久遠AI研究所に新しい判断専門の職員が入ってくるようなもんやな。\n\nただし、雑談も漫画も作れないから、みー勘吉の相手はできそうにないな。",
     "url": "https://x.com/KuonMii_Love/status/2130604162916417998",
     "metrics": {
       "replies": 0,
       "retweets": 0,
       "likes": 1,
-      "views": 112
+      "views": 118
     },
     "source": "community"
   },
@@ -333,14 +333,14 @@
     "id": "2130578751344009712",
     "authorHandle": "sora_biz",
     "authorName": "@sora_biz",
-    "datetime": "2026-12-09T08:22:13.000Z",
-    "text": "TypeSafe公式「jev-1.14.0」のモデル仕様はこっち。",
+    "datetime": "2026-12-09T08:22:07.000Z",
+    "text": "Antigravityのトークン節約、まずは定時巡回のムダ起動を止めるのが一番早い\n\n何もしない回でも毎回2万トークン以上飛ぶんよね。さすがにムダすぎるので、起動前に「今動く必要ある？」だけ別モデルへ振るように変更。重要通知の取りこぼしはゼロのまま、月間消費は半分以下まで落ちる見込みに。",
     "url": "https://x.com/sora_biz/status/2130578751344009712",
     "metrics": {
-      "replies": 0,
-      "retweets": 0,
-      "likes": 0,
-      "views": 179
+      "replies": 3,
+      "retweets": 2,
+      "likes": 22,
+      "views": 2253
     },
     "source": "community"
   },
@@ -349,13 +349,13 @@
     "authorHandle": "wadagaku",
     "authorName": "@wadagaku",
     "datetime": "2026-12-09T03:12:08.000Z",
-    "text": "エンジニアの黄金時代がやってくる。\n\n以前から注目していたJevを開発するTypeSafe AIのCEOの記事。\n\nAIをはじめとする技術の進化によって、エンジニア一人ひとりができることは確実に増えている。\n生産性も創造性も高まり、これまで以上に大きな価値を生み出せる時代になっていくと思う。",
+    "text": "エンジニアの黄金時代がやってくる。\n\n以前から注目していたJevを開発するTypeSafe AIのCEOの記事。\n\nAIをはじめとする技術の進化によって、エンジニア一人ひとりができることは確実に増えている。\n生産性も創造性も高まり、これまで以上に大きな価値を生み出せる時代になっていくと思う。\nAIも、文章やコードを生成するだけでなく、これからは「判断し、その結果をシステムの実行につなげる」領域へ。\n\nJevのような判断に特化したAIを既存の業務システムに組み込むことで、企業の業務効率化や自動化もさらに進んでいくはず。\n\n大切なのは、AIを導入すること自体ではなく、AIを使って企業の課題をどう解決するか。\n\nこれからのAI×ITの可能性が本当に楽しみ！",
     "url": "https://x.com/wadagaku/status/2130500718952128524",
     "metrics": {
       "replies": 1,
       "retweets": 0,
       "likes": 5,
-      "views": 501
+      "views": 532
     },
     "source": "community"
   },
@@ -363,14 +363,14 @@
     "id": "2130449463647096908",
     "authorHandle": "EGafni",
     "authorName": "@EGafni",
-    "datetime": "2026-12-08T23:48:28.000Z",
-    "text": "- \nhttps://\nsandstone.com/blog/contract-\nsearch-and-linking\n…\n- \nhttps://\nexa.ai/blog/exa-decis\nions\n…\n- \nhttps://\ntypesafe.ai/blog/jack-jill\n-jev-case-study\n…\n- \nhttps://\nmotherduck.com/blog/motherduc\nk-supports-jev/\n…\n- \nhttps://\nsardine.ai/blog/typesafe-\nai-jev-fraud-detection\n…\n- \nhttps://\nx.com/typesafeai/sta\ntus/2123901935258636543\n…\n-",
+    "datetime": "2026-12-08T23:47:30.000Z",
+    "text": "下方有一些由 Jev 驱动的案例研究链接，来自多家公司",
     "url": "https://x.com/EGafni/status/2130449463647096908",
     "metrics": {
-      "replies": 0,
-      "retweets": 2,
-      "likes": 22,
-      "views": 1814
+      "replies": 5,
+      "retweets": 3,
+      "likes": 101,
+      "views": 15945
     },
     "source": "community"
   },
@@ -378,14 +378,14 @@
     "id": "2130422292832473531",
     "authorHandle": "CogRev_Podcast",
     "authorName": "@CogRev_Podcast",
-    "datetime": "2026-12-08T22:00:30.000Z",
-    "text": "完整对话，转载自 \n@latentspacepod\n：\n@swyx\n 和 \n@CompleteSkeptic\n 聊聊 Jev、为什么 InstructGPT 不是 AGI、拒绝回答作为类型错误、刷榜、把前沿技术的发展节奏放缓，以及为编程而非聊天而打造的 AI。\n\n\nhttps://\ncognitiverevolution.ai/jev-the-system\n-1-model-typesafe-ai-s-diogo-almeida-on-maximizing-intelligence-from-latent-space/\n…\n\nYouTube：\nhttps://\nyoutube.com/watch?v=ANkSdK\nFFHaA\n…",
+    "datetime": "2026-12-08T22:00:24.000Z",
+    "text": "How can AI do Millennium Prize problems in math and \"zero of the world's economically valuable work\"? \n@CompleteSkeptic\n: \"I think that all models are roughly tied right now at zero.\"\n\nWhen that changes, \"it will show up in the economic statistics.\"",
     "url": "https://x.com/CogRev_Podcast/status/2130422292832473531",
     "metrics": {
-      "replies": 0,
+      "replies": 1,
       "retweets": 1,
-      "likes": 4,
-      "views": 670
+      "likes": 1,
+      "views": 197
     },
     "source": "community"
   },
@@ -400,7 +400,7 @@
       "replies": 2,
       "retweets": 0,
       "likes": 4,
-      "views": 1061
+      "views": 1235
     },
     "source": "community"
   },
@@ -415,7 +415,7 @@
       "replies": 3,
       "retweets": 0,
       "likes": 2,
-      "views": 50
+      "views": 51
     },
     "source": "community"
   },
