@@ -1,20 +1,5 @@
 [
   {
-    "id": "2130996731777274066",
-    "authorHandle": "capcutapp_jp",
-    "authorName": "@capcutapp_jp",
-    "datetime": "2026-12-10T11:01:00.000Z",
-    "text": "光が金属のフレームをなぞり、カメラがスマートフォンの背面へと回り込む。\n\nCapCutの新しいAI動画生成モデル「HappyWan」で、スマートフォンのCMを作ってみました。指先のアップから背面のカメラまで、光の反射や細部の描写にご注目ください。",
-    "url": "https://x.com/capcutapp_jp/status/2130996731777274066",
-    "metrics": {
-      "replies": 5,
-      "retweets": 3,
-      "likes": 11,
-      "views": 618
-    },
-    "source": "community"
-  },
-  {
     "id": "2130996078300254503",
     "authorHandle": "SilentBytez",
     "authorName": "@SilentBytez",
@@ -22,25 +7,10 @@
     "text": "Your AI agent says the task is complete.\nYour LLM judge agrees.\nYour production system says otherwise.\n\nThe hardest problem in agent evaluation isn't scoring agents. It's establishing what actually happened.",
     "url": "https://x.com/SilentBytez/status/2130996078300254503",
     "metrics": {
-      "replies": 23,
+      "replies": 29,
       "retweets": 1,
-      "likes": 12,
-      "views": 1058
-    },
-    "source": "community"
-  },
-  {
-    "id": "2130995374613463041",
-    "authorHandle": "cmgdank",
-    "authorName": "@cmgdank",
-    "datetime": "2026-12-10T09:14:06.000Z",
-    "text": "低延迟后空翻太疯狂了。",
-    "url": "https://x.com/cmgdank/status/2130995374613463041",
-    "metrics": {
-      "replies": 1327,
-      "retweets": 11169,
-      "likes": 186490,
-      "views": 18560610
+      "likes": 18,
+      "views": 1411
     },
     "source": "community"
   },
@@ -53,9 +23,9 @@
     "url": "https://x.com/amitiitbhu/status/2130995271823970810",
     "metrics": {
       "replies": 6,
-      "retweets": 3,
+      "retweets": 4,
       "likes": 21,
-      "views": 815
+      "views": 888
     },
     "source": "community"
   },
@@ -70,7 +40,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 41
+      "views": 46
     },
     "source": "community"
   },
@@ -85,7 +55,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 1,
-      "views": 42
+      "views": 51
     },
     "source": "community"
   },
@@ -100,7 +70,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 1,
-      "views": 79
+      "views": 93
     },
     "source": "community"
   },
@@ -115,7 +85,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 84
+      "views": 93
     },
     "source": "community"
   },
@@ -127,10 +97,10 @@
     "text": "Last month I helped a team go from a demo RAG system that worked on 50 clean PDFs to one that stays accurate on a continuously updating knowledge base of 12k documents.\n\nThese were the four decisions that moved the needle more than model choice or chunk size tweaks:\n\n1. Source of truth and incremental updates  \n   We treated the document store as an append-only log with change data capture. Every update or deletion emitted an event that triggered re-embedding and index refresh for only the affected chunks. Full reindexes became rare.\n\n2. Chunking tied to document structure, not fixed tokens  \n   We split on headings, sections, and semantic breaks first, then applied a max token limit. Metadata (document ID, section title, last updated, owner) was attached to every chunk so retrieval could filter before vector search.\n\n3. Dual evaluation: retrieval and answer  \n   Offline, we measured recall@k and nDCG on a golden set of questions. Online, we logged agent answers and ran a lightweight LLM-as-judge on relevance and groundedness for a sample of production queries. Both numbers were tracked weekly.\n\n4. Explicit data quality gates before embedding  \n   Duplicates, empty sections, and outdated documents were filtered or quarantined. We also ran simple checks for PII leakage and language consistency. Bad chunks never entered the vector index.\n\nNone of this is glamorous. All of it was necessary once the demo traffic became real users.\n\nIf you’re moving a RAG system toward production, which of these four feels most unfinished on your side?",
     "url": "https://x.com/JaisRabin/status/2130990940890468360",
     "metrics": {
-      "replies": 0,
+      "replies": 1,
       "retweets": 0,
       "likes": 1,
-      "views": 35
+      "views": 46
     },
     "source": "community"
   },
@@ -142,10 +112,10 @@
     "text": "most ai in production never writes a sentence on \n@Acurast\n\n\nit answers questions with fixed options, and that is a different species of model\n• a system one model takes text and a few questions. refund or bug report, urgent or not, calm or angry. it answers all of them in one go, with a probability for each\n\n• nothing to parse, nothing to hallucinate. the output is a decision, not an essay\n\n• the closed version is jev, a paid api that locks every app built on it to one vendor. the open one is laya. apache 2.0, about 800mb, and compatible with jev's api, so an app can switch\n\n• decisions scale out, not up. every request stands alone, so ten phones do ten times the work, and the number of phones is a single setting in the deployment\n\n• the speed fits the job. fastest phones answer a yes or no in about 0.2 seconds and sort a whole email in well under a second\n\n• the honest limits are printed in the same post. accuracy drops past roughly 20 options, the base model is overconfident until calibrated, and tricky text still fools it. a fast first filter, not the final word\n\nthe biggest ai workload on earth is not writing. it is deciding\n\nwhich would you trust a phone with first, the verdict or the essay?",
     "url": "https://x.com/YoloOnChain_/status/2130990913463652713",
     "metrics": {
-      "replies": 3,
+      "replies": 4,
       "retweets": 0,
       "likes": 2,
-      "views": 34
+      "views": 43
     },
     "source": "community"
   },
@@ -157,10 +127,10 @@
     "text": "招聘：创始设计师\n\n\nhttps://\ndyeus.app\n\n请通过私信或发邮件给我申请，详情如下！",
     "url": "https://x.com/bastillebaby/status/2130990764968800286",
     "metrics": {
-      "replies": 27,
+      "replies": 31,
       "retweets": 5,
-      "likes": 97,
-      "views": 13085
+      "likes": 100,
+      "views": 14768
     },
     "source": "community"
   },
@@ -175,7 +145,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 92
+      "views": 100
     },
     "source": "community"
   },
@@ -189,8 +159,8 @@
     "metrics": {
       "replies": 2,
       "retweets": 1,
-      "likes": 11,
-      "views": 938
+      "likes": 12,
+      "views": 1082
     },
     "source": "community"
   },
@@ -205,22 +175,37 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 25
+      "views": 26
     },
     "source": "community"
   },
   {
-    "id": "2130951421239722356",
-    "authorHandle": "001_hiroshi",
-    "authorName": "@001_hiroshi",
-    "datetime": "2026-12-08T21:19:25.000Z",
-    "text": "Jevはphysical AI文脈でも、大いに期待できるモデル。一方でロボットだと、API経由の利用よりもロボット内で処理できるセルフホスト形式の方が将来性がありそう。\n\nその場合のTypesafe AIのビジネスモデルは、今後注目できそう",
-    "url": "https://x.com/001_hiroshi/status/2130951421239722356",
+    "id": "2130996731777274066",
+    "authorHandle": "capcutapp_jp",
+    "authorName": "@capcutapp_jp",
+    "datetime": "2026-12-10T11:01:00.000Z",
+    "text": "光が金属のフレームをなぞり、カメラがスマートフォンの背面へと回り込む。\n\nCapCutの新しいAI動画生成モデル「HappyWan」で、スマートフォンのCMを作ってみました。指先のアップから背面のカメラまで、光の反射や細部の描写にご注目ください。",
+    "url": "https://x.com/capcutapp_jp/status/2130996731777274066",
     "metrics": {
-      "replies": 0,
-      "retweets": 0,
-      "likes": 0,
-      "views": 68
+      "replies": 5,
+      "retweets": 3,
+      "likes": 12,
+      "views": 669
+    },
+    "source": "community"
+  },
+  {
+    "id": "2130995374613463041",
+    "authorHandle": "cmgdank",
+    "authorName": "@cmgdank",
+    "datetime": "2026-12-10T09:14:06.000Z",
+    "text": "低延迟后空翻太疯狂了。",
+    "url": "https://x.com/cmgdank/status/2130995374613463041",
+    "metrics": {
+      "replies": 1603,
+      "retweets": 13496,
+      "likes": 215863,
+      "views": 24176076
     },
     "source": "community"
   },
@@ -235,7 +220,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 1,
-      "views": 50
+      "views": 56
     },
     "source": "community"
   },
@@ -249,23 +234,8 @@
     "metrics": {
       "replies": 2,
       "retweets": 3,
-      "likes": 80,
-      "views": 12411
-    },
-    "source": "community"
-  },
-  {
-    "id": "2130688300776362085",
-    "authorHandle": "jiwi410412",
-    "authorName": "@jiwi410412",
-    "datetime": "2026-12-07T21:19:26.000Z",
-    "text": "Jev（TypeSafe）比Gemini Decisions便宜约2.4倍（$0.042 vs $0.10/百万输入token，输出均免费），文本决策延迟常更低、校准也不错。\n\n但Jev主要处理文本（1.14实验性支持图片），不支持原生视频/音频。Gemini Decision 1原生多模态，可直接扫视频片段做视觉判断，更适合你帖子里那种媒体归档场景。\n\n纯文本路由/分类用Jev更划算；视频/多模态优先Gemini。",
-    "url": "https://x.com/jiwi410412/status/2130688300776362085",
-    "metrics": {
-      "replies": 0,
-      "retweets": 0,
-      "likes": 0,
-      "views": 31
+      "likes": 81,
+      "views": 12839
     },
     "source": "community"
   },
@@ -280,7 +250,7 @@
       "replies": 2,
       "retweets": 0,
       "likes": 4,
-      "views": 524
+      "views": 554
     },
     "source": "community"
   },
@@ -294,8 +264,8 @@
     "metrics": {
       "replies": 3,
       "retweets": 2,
-      "likes": 52,
-      "views": 2512
+      "likes": 53,
+      "views": 2567
     },
     "source": "community"
   },
@@ -310,7 +280,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 121
+      "views": 123
     },
     "source": "community"
   },
@@ -325,7 +295,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 1,
-      "views": 118
+      "views": 121
     },
     "source": "community"
   },
@@ -340,7 +310,7 @@
       "replies": 3,
       "retweets": 2,
       "likes": 22,
-      "views": 2253
+      "views": 2278
     },
     "source": "community"
   },
@@ -355,7 +325,7 @@
       "replies": 1,
       "retweets": 0,
       "likes": 5,
-      "views": 532
+      "views": 545
     },
     "source": "community"
   },
@@ -369,8 +339,8 @@
     "metrics": {
       "replies": 5,
       "retweets": 3,
-      "likes": 101,
-      "views": 15945
+      "likes": 102,
+      "views": 16007
     },
     "source": "community"
   },
@@ -385,7 +355,22 @@
       "replies": 1,
       "retweets": 1,
       "likes": 1,
-      "views": 197
+      "views": 203
+    },
+    "source": "community"
+  },
+  {
+    "id": "2130951421239722356",
+    "authorHandle": "001_hiroshi",
+    "authorName": "@001_hiroshi",
+    "datetime": "2026-12-08T21:19:25.000Z",
+    "text": "Jevはphysical AI文脈でも、大いに期待できるモデル。一方でロボットだと、API経由の利用よりもロボット内で処理できるセルフホスト形式の方が将来性がありそう。\n\nその場合のTypesafe AIのビジネスモデルは、今後注目できそう",
+    "url": "https://x.com/001_hiroshi/status/2130951421239722356",
+    "metrics": {
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "views": 85
     },
     "source": "community"
   },
@@ -400,7 +385,7 @@
       "replies": 2,
       "retweets": 0,
       "likes": 4,
-      "views": 1235
+      "views": 1369
     },
     "source": "community"
   },
@@ -415,7 +400,7 @@
       "replies": 3,
       "retweets": 0,
       "likes": 2,
-      "views": 51
+      "views": 52
     },
     "source": "community"
   },
@@ -430,7 +415,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 29
+      "views": 37
     },
     "source": "community"
   },
@@ -731,6 +716,21 @@
       "retweets": 73,
       "likes": 561,
       "views": 74606
+    },
+    "source": "community"
+  },
+  {
+    "id": "2130688300776362085",
+    "authorHandle": "jiwi410412",
+    "authorName": "@jiwi410412",
+    "datetime": "2026-12-07T21:19:26.000Z",
+    "text": "Jev（TypeSafe）比Gemini Decisions便宜约2.4倍（$0.042 vs $0.10/百万输入token，输出均免费），文本决策延迟常更低、校准也不错。\n\n但Jev主要处理文本（1.14实验性支持图片），不支持原生视频/音频。Gemini Decision 1原生多模态，可直接扫视频片段做视觉判断，更适合你帖子里那种媒体归档场景。\n\n纯文本路由/分类用Jev更划算；视频/多模态优先Gemini。",
+    "url": "https://x.com/jiwi410412/status/2130688300776362085",
+    "metrics": {
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "views": 31
     },
     "source": "community"
   },
