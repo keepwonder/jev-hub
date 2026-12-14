@@ -1,15 +1,71 @@
 [
   {
+    "id": "2132415876951671137",
+    "authorHandle": "typesafeai",
+    "authorName": "TypeSafe AI@typesafeai",
+    "datetime": "2026-12-14T10:02:18.000Z",
+    "text": "第一名？是我说了什么吗 🤭",
+    "url": "https://x.com/typesafeai/status/2132415876951671137",
+    "metrics": {
+      "replies": 3,
+      "retweets": 0,
+      "likes": 78
+    },
+    "source": "official"
+  },
+  {
+    "id": "2132415879254290606",
+    "authorHandle": "typesafeai",
+    "authorName": "TypeSafe AI@typesafeai",
+    "datetime": "2026-12-14T10:02:18.000Z",
+    "text": "他没开玩笑，我们真的在大量招人",
+    "url": "https://x.com/typesafeai/status/2132415879254290606",
+    "metrics": {
+      "replies": 2,
+      "retweets": 2,
+      "likes": 22
+    },
+    "source": "official"
+  },
+  {
+    "id": "2132335900537323892",
+    "authorHandle": "typesafeai",
+    "authorName": "TypeSafe AI@typesafeai",
+    "datetime": "2026-12-14T04:44:30.000Z",
+    "text": "问问团队里的两个人，取消购买算不算退款申请\n\n你会得到两个答案，外加一条 Slack 讨论串\n\n把你的规则写进问题里，Jev 就会按你的政策回复每条客户消息",
+    "url": "https://x.com/typesafeai/status/2132335900537323892",
+    "metrics": {
+      "replies": 15,
+      "retweets": 8,
+      "likes": 77
+    },
+    "source": "official"
+  },
+  {
+    "id": "2132335901569126770",
+    "authorHandle": "typesafeai",
+    "authorName": "TypeSafe AI@typesafeai",
+    "datetime": "2026-12-14T04:44:30.000Z",
+    "text": "如果你用 \n@DSPyOSS\n 开发，这两个标签页值得打开\n\n我们的 Jev 教程（可直接在 Colab 中使用，无需 API 密钥）\n\nhttps://\ndocs.typesafe.ai/integrations\n\ndspy 官方的 Jev 教程\n\nhttps://\ndspy.ai/current/tutori\nals/jev_decisions/\n…",
+    "url": "https://x.com/typesafeai/status/2132335901569126770",
+    "metrics": {
+      "replies": 0,
+      "retweets": 1,
+      "likes": 7
+    },
+    "source": "official"
+  },
+  {
     "id": "2131799370328572087",
     "authorHandle": "typesafeai",
     "authorName": "TypeSafe AI@typesafeai",
     "datetime": "2026-12-12T17:12:31.000Z",
-    "text": "智能体最吓人的一句话就是：“搞定！我直接帮你……”\n\n有了 \n@pydantic\n AI 中的 Jev，你的智能体就会主动处理它该处理的事，比如收支平衡和截止日期\n\n那些大红按钮，还是由你来按",
+    "text": "整个助手就是一些普通的 Python 函数和一个标志位\n\n这是 \n@pydantic\n AI 中为 Jev 新增的两份操作指南之一，两份都可以在 Colab 中运行",
     "url": "https://x.com/typesafeai/status/2131799370328572087",
     "metrics": {
-      "replies": 11,
+      "replies": 1,
       "retweets": 1,
-      "likes": 51,
+      "likes": 5,
       "views": 10241
     },
     "source": "official"
@@ -18,29 +74,14 @@
     "id": "2131799369162600471",
     "authorHandle": "typesafeai",
     "authorName": "TypeSafe AI@typesafeai",
-    "datetime": "2026-12-12T17:07:09.000Z",
+    "datetime": "2026-12-12T17:12:31.000Z",
     "text": "智能体最吓人的一句话就是：“搞定！我直接帮你……”\n\n有了 \n@pydantic\n AI 中的 Jev，你的智能体就会主动处理它该处理的事，比如收支平衡和截止日期\n\n那些大红按钮，还是由你来按",
     "url": "https://x.com/typesafeai/status/2131799369162600471",
     "metrics": {
-      "replies": 11,
-      "retweets": 1,
-      "likes": 51,
+      "replies": 12,
+      "retweets": 2,
+      "likes": 54,
       "views": 10241
-    },
-    "source": "official"
-  },
-  {
-    "id": "2131171419103092817",
-    "authorHandle": "typesafeai",
-    "authorName": "TypeSafe AI@typesafeai",
-    "datetime": "2026-12-10T19:10:00.000Z",
-    "text": "Delphi 刚刚推出了一个网络，帮你找到能回答你问题的合适人选和观点\n\nJev 为底层的快速判断提供支持，从评估网络中谁最适合回答问题，到精选个人资料中的真实观点，再到实时安全检查\n\n祝贺 Delphi 团队成功上线！",
-    "url": "https://x.com/typesafeai/status/2131171419103092817",
-    "metrics": {
-      "replies": 4,
-      "retweets": 13,
-      "likes": 175,
-      "views": 24260
     },
     "source": "official"
   },
@@ -48,14 +89,29 @@
     "id": "2131176783580180512",
     "authorHandle": "typesafeai",
     "authorName": "TypeSafe AI@typesafeai",
-    "datetime": "2026-12-10T15:20:22.000Z",
+    "datetime": "2026-12-10T23:58:35.000Z",
     "text": "“这份文档是否包含与这个查询相关的背景信息？”\n\n用 Jev 做重排序很简单，问题自己就会写出来！",
     "url": "https://x.com/typesafeai/status/2131176783580180512",
     "metrics": {
-      "replies": 3,
-      "retweets": 2,
-      "likes": 71,
+      "replies": 4,
+      "retweets": 3,
+      "likes": 72,
       "views": 9804
+    },
+    "source": "official"
+  },
+  {
+    "id": "2131171419103092817",
+    "authorHandle": "typesafeai",
+    "authorName": "TypeSafe AI@typesafeai",
+    "datetime": "2026-12-10T23:37:16.000Z",
+    "text": "Delphi 刚刚推出了一个网络，帮你找到能回答你问题的合适人选和观点\n\nJev 为底层的快速判断提供支持，从评估网络中谁最适合回答问题，到精选个人资料中的真实观点，再到实时安全检查\n\n祝贺 Delphi 团队成功上线！",
+    "url": "https://x.com/typesafeai/status/2131171419103092817",
+    "metrics": {
+      "replies": 4,
+      "retweets": 13,
+      "likes": 175,
+      "views": 24260
     },
     "source": "official"
   },
@@ -69,7 +125,7 @@
     "metrics": {
       "replies": 6,
       "retweets": 4,
-      "likes": 59,
+      "likes": 60,
       "views": 10388
     },
     "source": "official"
@@ -83,8 +139,8 @@
     "url": "https://x.com/typesafeai/status/2128633442049179700",
     "metrics": {
       "replies": 4,
-      "retweets": 3,
-      "likes": 48,
+      "retweets": 4,
+      "likes": 52,
       "views": 11653
     },
     "source": "official"
@@ -98,8 +154,8 @@
     "url": "https://x.com/typesafeai/status/2128633440249786622",
     "metrics": {
       "replies": 4,
-      "retweets": 3,
-      "likes": 48,
+      "retweets": 4,
+      "likes": 52,
       "views": 11651
     },
     "source": "official"
@@ -108,13 +164,13 @@
     "id": "2128627814345949288",
     "authorHandle": "typesafeai",
     "authorName": "TypeSafe AI@typesafeai",
-    "datetime": "2026-12-03T23:09:53.000Z",
-    "text": "从我们微不足道的鸟脑起步\n\n\nhttps://\nshop.typesafe.ai/products/pigeon",
+    "datetime": "2026-12-03T23:09:52.000Z",
+    "text": "好吧，我们正在把世界上、甚至宇宙中所有能利用的物质都变成潮物\n\nAGI 已确认",
     "url": "https://x.com/typesafeai/status/2128627814345949288",
     "metrics": {
-      "replies": 1,
-      "retweets": 0,
-      "likes": 9,
+      "replies": 4,
+      "retweets": 2,
+      "likes": 62,
       "views": 4686
     },
     "source": "official"
@@ -129,8 +185,8 @@
     "metrics": {
       "replies": 4,
       "retweets": 2,
-      "likes": 63,
-      "views": 11858
+      "likes": 62,
+      "views": 12027
     },
     "source": "official"
   },
@@ -138,14 +194,14 @@
     "id": "2128568226590384448",
     "authorHandle": "typesafeai",
     "authorName": "TypeSafe AI@typesafeai",
-    "datetime": "2026-12-03T19:13:06.000Z",
+    "datetime": "2026-12-02T14:17:59.000Z",
     "text": "别再上网浏览了。这叫网上狩猎。网上出击。网上冲啊。\n\nJev 意味着立竿见影 💁‍♂️",
     "url": "https://x.com/typesafeai/status/2128568226590384448",
     "metrics": {
       "replies": 4,
       "retweets": 19,
-      "likes": 383,
-      "views": 36590
+      "likes": 382,
+      "views": 36736
     },
     "source": "official"
   },
@@ -153,14 +209,14 @@
     "id": "2128283722135044562",
     "authorHandle": "typesafeai",
     "authorName": "TypeSafe AI@typesafeai",
-    "datetime": "2026-12-03T00:22:35.000Z",
+    "datetime": "2026-12-02T17:41:09.000Z",
     "text": "把每秒杰夫双关语数量放到指标仪表盘上 📈",
     "url": "https://x.com/typesafeai/status/2128283722135044562",
     "metrics": {
       "replies": 1,
       "retweets": 1,
       "likes": 38,
-      "views": 8664
+      "views": 8772
     },
     "source": "official"
   },
@@ -169,12 +225,12 @@
     "authorHandle": "typesafeai",
     "authorName": "TypeSafe AI@typesafeai",
     "datetime": "2026-12-02T23:46:06.000Z",
-    "text": "👉 \nhttps://\ntypesafe.ai/contact",
+    "text": "你也可以体验 \n@hmartenjoyer\n 的 10 秒 SLA",
     "url": "https://x.com/typesafeai/status/2128274541181125057",
     "metrics": {
-      "replies": 0,
+      "replies": 1,
       "retweets": 1,
-      "likes": 1,
+      "likes": 20,
       "views": 3303
     },
     "source": "official"
@@ -386,66 +442,6 @@
       "retweets": 18,
       "likes": 113,
       "views": 16034
-    },
-    "source": "official"
-  },
-  {
-    "id": "2122439061378085193",
-    "authorHandle": "typesafeai",
-    "authorName": "TypeSafe AI@typesafeai",
-    "datetime": "2026-11-16T21:17:59.000Z",
-    "text": "如何 Jev\n\n• 无论你针对它提出多少个问题，你只需为请求中的 `state` 部分支付一次费用\n• 因此，通常更便宜的方法是提出所有你可能想知道答案的问题，即使在你不知道是否需要答案之前\n• 然后用代码来整理它\n\n吸纳所有你可能需要的信息，然后过滤到重要的部分！可靠的自动化意味着覆盖所有你的基础",
-    "url": "https://x.com/typesafeai/status/2122439061378085193",
-    "metrics": {
-      "replies": 14,
-      "retweets": 9,
-      "likes": 367,
-      "views": 29796
-    },
-    "source": "official"
-  },
-  {
-    "id": "2121366055184748946",
-    "authorHandle": "typesafeai",
-    "authorName": "TypeSafe AI@typesafeai",
-    "datetime": "2026-11-13T22:14:15.000Z",
-    "text": "不问问题，就得不到答案！先上车，之后再搞清楚。\n\n来自 \n@allietheicon\n 的最新最佳实践分享",
-    "url": "https://x.com/typesafeai/status/2121366055184748946",
-    "metrics": {
-      "replies": 3,
-      "retweets": 1,
-      "likes": 123,
-      "views": 16304
-    },
-    "source": "official"
-  },
-  {
-    "id": "2121319134202126571",
-    "authorHandle": "typesafeai",
-    "authorName": "TypeSafe AI@typesafeai",
-    "datetime": "2026-11-13T19:07:48.000Z",
-    "text": "模糊的田野照片？Jev 迅速做出判断来查明真相。\n\n\n@elise_ai\n 记录 Jev 在 94ms 内完成判断：一张照片的速度比 Sol 快约 30 倍，在相同成本下判断数量多约 50 倍",
-    "url": "https://x.com/typesafeai/status/2121319134202126571",
-    "metrics": {
-      "replies": 1,
-      "retweets": 2,
-      "likes": 68,
-      "views": 11099
-    },
-    "source": "official"
-  },
-  {
-    "id": "2121045895366205544",
-    "authorHandle": "typesafeai",
-    "authorName": "TypeSafe AI@typesafeai",
-    "datetime": "2026-11-13T01:02:03.000Z",
-    "text": "jevbot 是 Slack 上最真实的那一个",
-    "url": "https://x.com/typesafeai/status/2121045895366205544",
-    "metrics": {
-      "replies": 1,
-      "retweets": 4,
-      "likes": 49,
-      "views": 11652
     },
     "source": "official"
   }
