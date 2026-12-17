@@ -9,7 +9,7 @@
     "metrics": {
       "replies": 6,
       "retweets": 1,
-      "likes": 19
+      "likes": 24
     },
     "source": "community"
   },
@@ -24,7 +24,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 75
+      "views": 86
     },
     "source": "community"
   },
@@ -39,7 +39,7 @@
       "replies": 0,
       "retweets": 1,
       "likes": 4,
-      "views": 314
+      "views": 391
     },
     "source": "community"
   },
@@ -54,7 +54,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 19
+      "views": 23
     },
     "source": "community"
   },
@@ -69,7 +69,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 115
+      "views": 121
     },
     "source": "community"
   },
@@ -84,7 +84,7 @@
       "replies": 1,
       "retweets": 0,
       "likes": 0,
-      "views": 544
+      "views": 669
     },
     "source": "community"
   },
@@ -99,7 +99,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 1,
-      "views": 11
+      "views": 12
     },
     "source": "community"
   },
@@ -114,7 +114,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 23
+      "views": 24
     },
     "source": "community"
   },
@@ -126,10 +126,10 @@
     "text": "your AI app is probably wasting API credits, repeating failed tasks and burning tokens. \n\nthese 9 system design concepts fix that.\n\n01 / COST: stop overpaying\n\n1. model routing\n\nsend simple requests to cheaper models and difficult tasks to stronger ones.\n\nRouteLLM demonstrated up to 85% lower costs while retaining 95% of GPT-4’s performance on a benchmark.\n\n2. prompt caching\n\nreuse the same prompt prefix instead of paying full price to process it repeatedly.\n\nkeep stable instructions and context at the beginning.\n\n3. semantic caching\n\nif someone asks a question that’s sufficiently similar to one you’ve already answered, return the cached response instead of calling the model again.\n\nuse carefully: similar wording doesn’t always mean the same intent.\n\n02 / RELIABILITY: stop breaking\n\n4. fallbacks\n\nwhen a provider times out or becomes unavailable, retry appropriately and switch to a backup model when necessary.\n\ndon’t let one provider take down your entire app.\n\n5. durable execution\n\nsave completed steps in long-running workflows.\n\nif an agent crashes halfway through a task, it can recover its progress instead of repeating everything.\n\n6. human approval\n\nlet agents prepare important actions, but require human approval before risky operations like payments, account changes or deleting data.\n\n03 / CONTROL: manage the spend\n\n7. batch processing\n\nsend tasks that don’t need instant answers into a batch.\n\nOpenAI’s Batch API offers 50% lower costs with a 24-hour completion window.\n\n8. token budgets\n\nset limits on tokens, requests and spending per user or agent.\n\none runaway agent shouldn’t consume your entire API budget.\n\n9. the quality trade-off\n\nquality, speed and cost pull in different directions.\n\nyou don’t need the most powerful model for every feature. choose the right balance for each task.\n\nhere’s the bigger lesson:\n\nyour AI model is only one part of the system.\n\nrouting, caching, retries, execution, approvals and budgets are what make the application production-ready.\n\na model gateway can handle several of these controls, while your app and workflow engine handle the rest.\n\nsave this before building your next AI app. 🔖",
     "url": "https://x.com/RealMarvelX/status/2133105460957835395",
     "metrics": {
-      "replies": 3,
+      "replies": 4,
       "retweets": 0,
-      "likes": 10,
-      "views": 492
+      "likes": 11,
+      "views": 522
     },
     "source": "community"
   },
@@ -143,8 +143,8 @@
     "metrics": {
       "replies": 4,
       "retweets": 7,
-      "likes": 44,
-      "views": 3656
+      "likes": 45,
+      "views": 3796
     },
     "source": "community"
   },
@@ -158,8 +158,8 @@
     "metrics": {
       "replies": 2,
       "retweets": 1,
-      "likes": 36,
-      "views": 2495
+      "likes": 37,
+      "views": 2799
     },
     "source": "community"
   },
@@ -174,7 +174,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 1,
-      "views": 65
+      "views": 83
     },
     "source": "community"
   },
@@ -189,7 +189,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 76
+      "views": 91
     },
     "source": "community"
   },
@@ -204,7 +204,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 63
+      "views": 78
     },
     "source": "community"
   },
@@ -219,7 +219,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 117
+      "views": 138
     },
     "source": "community"
   },
@@ -234,7 +234,7 @@
       "replies": 1,
       "retweets": 0,
       "likes": 1,
-      "views": 146
+      "views": 175
     },
     "source": "community"
   },
@@ -249,7 +249,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 1,
-      "views": 84
+      "views": 100
     },
     "source": "community"
   },
@@ -263,8 +263,8 @@
     "metrics": {
       "replies": 1,
       "retweets": 2,
-      "likes": 7,
-      "views": 592
+      "likes": 8,
+      "views": 628
     },
     "source": "community"
   },
@@ -279,7 +279,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 63
+      "views": 78
     },
     "source": "community"
   },
@@ -294,7 +294,7 @@
       "replies": 5,
       "retweets": 1,
       "likes": 4,
-      "views": 772
+      "views": 788
     },
     "source": "community"
   },
@@ -309,7 +309,7 @@
       "replies": 3,
       "retweets": 0,
       "likes": 4,
-      "views": 485
+      "views": 494
     },
     "source": "community"
   },
@@ -324,7 +324,7 @@
       "replies": 9,
       "retweets": 11,
       "likes": 49,
-      "views": 3553
+      "views": 3667
     },
     "source": "community"
   },
@@ -339,22 +339,7 @@
       "replies": 2,
       "retweets": 0,
       "likes": 1,
-      "views": 445
-    },
-    "source": "community"
-  },
-  {
-    "id": "2132972463374107078",
-    "authorHandle": "wengyip",
-    "authorName": "@wengyip",
-    "datetime": "2026-12-15T21:49:25.000Z",
-    "text": "Google releases decision 2. (Its Google's version of Typesafe Jev). Deterministic tasks are best done by this LLM in the form of multiile choice questions or yes/nos you define for the LLM to pick an answer..",
-    "url": "https://x.com/wengyip/status/2132972463374107078",
-    "metrics": {
-      "replies": 0,
-      "retweets": 0,
-      "likes": 0,
-      "views": 81
+      "views": 461
     },
     "source": "community"
   },
@@ -369,7 +354,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 61
+      "views": 76
     },
     "source": "community"
   },
@@ -388,6 +373,21 @@
     "source": "community"
   },
   {
+    "id": "2132972463374107078",
+    "authorHandle": "wengyip",
+    "authorName": "@wengyip",
+    "datetime": "2026-12-15T21:49:25.000Z",
+    "text": "Google releases decision 2. (Its Google's version of Typesafe Jev). Deterministic tasks are best done by this LLM in the form of multiile choice questions or yes/nos you define for the LLM to pick an answer..",
+    "url": "https://x.com/wengyip/status/2132972463374107078",
+    "metrics": {
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "views": 102
+    },
+    "source": "community"
+  },
+  {
     "id": "2133061232009613413",
     "authorHandle": "BMF_Gannicus",
     "authorName": "@BMF_Gannicus",
@@ -395,24 +395,9 @@
     "text": "我们发布了 Gemini Decision 2，这是我们最新的决策模型。\n\n它在 \n@ArtificialAnlys\n 决策指数上达到前沿水平（+13 分），原生支持文本、图像、音频、视频和 PDF。比 Gemini Decision 1 更快，输入 token 价格仍为每 100 万个 $0.10，输出价格为 $0。",
     "url": "https://x.com/BMF_Gannicus/status/2133061232009613413",
     "metrics": {
-      "replies": 171,
-      "retweets": 671,
-      "likes": 5470
-    },
-    "source": "community"
-  },
-  {
-    "id": "2132841859563319362",
-    "authorHandle": "savvy_luvvvv",
-    "authorName": "@savvy_luvvvv",
-    "datetime": "2026-11-21T12:15:49.000Z",
-    "text": "jev + grok bot 4.7，我到现在都想不通，为什么还没人人都接上\n\n光是 fork 这一项，交给 jev 之后，每天从大约 $140 降到 $6\n\njev 负责的事：\n> 上下文加载之前，先给笔记打分，挑出真正要紧的\n> 简单的步骤直接交给更快的 worker\n> 工具报错时选好恢复路线，不再盲目重试\n> 先跑针对性的检查，再跑完整测试\n\ngrok bot 4.7 只做难的推理，jev 在 harness 已经摆好的选项里做选择\n\njev 工程一句话：贵的模型负责想，便宜的模型负责定\n\n同样的活，每天省回 $134，一个月差不多四千刀\n\n这种数字老板会记住，下次谈加薪你也用得上\n\n怎么围绕 jev 搭 harness，代码和架构图都在下面 ↓",
-    "url": "https://x.com/savvy_luvvvv/status/2132841859563319362",
-    "metrics": {
-      "replies": 14,
-      "retweets": 13,
-      "likes": 72,
-      "views": 8744
+      "replies": 178,
+      "retweets": 681,
+      "likes": 5521
     },
     "source": "community"
   },
@@ -420,13 +405,13 @@
     "id": "2132806437449425370",
     "authorHandle": "austinlyons",
     "authorName": "@austinlyons",
-    "datetime": "2026-12-15T11:54:14.000Z",
-    "text": "Yes with this architecture",
+    "datetime": "2026-12-15T05:27:13.000Z",
+    "text": "用语音操控电脑才15分钟，我就用掉了每周 token 额度的10%（$100/月的套餐）。\n\n用起来感觉很酷。响应真的很快，而且能按我说的去做……但按这个 token 消耗来看，我开始怀疑它到底有没有用。",
     "url": "https://x.com/austinlyons/status/2132806437449425370",
     "metrics": {
-      "replies": 0,
-      "retweets": 0,
-      "likes": 1
+      "replies": 17,
+      "retweets": 12,
+      "likes": 143
     },
     "source": "community"
   },
@@ -438,9 +423,9 @@
     "text": "我对AI最疯狂的推测是，AI行业目前的阶段，介于内燃机发明出来和亨利·福特摸索出流水线之间。与此同时，股市却试图在任何人弄清楚如何大规模生产汽车之前，就给整个汽车行业定价。",
     "url": "https://x.com/iAmJoshHunt/status/2133112384751341623",
     "metrics": {
-      "replies": 27,
+      "replies": 28,
       "retweets": 80,
-      "likes": 710
+      "likes": 711
     },
     "source": "community"
   },
@@ -868,6 +853,21 @@
       "retweets": 0,
       "likes": 2,
       "views": 299
+    },
+    "source": "community"
+  },
+  {
+    "id": "2132841859563319362",
+    "authorHandle": "savvy_luvvvv",
+    "authorName": "@savvy_luvvvv",
+    "datetime": "2026-11-21T12:15:49.000Z",
+    "text": "jev + grok bot 4.7，我到现在都想不通，为什么还没人人都接上\n\n光是 fork 这一项，交给 jev 之后，每天从大约 $140 降到 $6\n\njev 负责的事：\n> 上下文加载之前，先给笔记打分，挑出真正要紧的\n> 简单的步骤直接交给更快的 worker\n> 工具报错时选好恢复路线，不再盲目重试\n> 先跑针对性的检查，再跑完整测试\n\ngrok bot 4.7 只做难的推理，jev 在 harness 已经摆好的选项里做选择\n\njev 工程一句话：贵的模型负责想，便宜的模型负责定\n\n同样的活，每天省回 $134，一个月差不多四千刀\n\n这种数字老板会记住，下次谈加薪你也用得上\n\n怎么围绕 jev 搭 harness，代码和架构图都在下面 ↓",
+    "url": "https://x.com/savvy_luvvvv/status/2132841859563319362",
+    "metrics": {
+      "replies": 14,
+      "retweets": 13,
+      "likes": 72,
+      "views": 8744
     },
     "source": "community"
   },
