@@ -8,37 +8,8 @@
     "url": "https://x.com/MetaFounderr/status/2133113647765627245",
     "metrics": {
       "replies": 6,
-      "retweets": 0,
-      "likes": 18
-    },
-    "source": "community"
-  },
-  {
-    "id": "2133112989217665143",
-    "authorHandle": "lemonDefi1",
-    "authorName": "@lemonDefi1",
-    "datetime": "2026-12-16T00:27:51.000Z",
-    "text": "Loyal 6GB: A Compact 27B Model Based on Qwen3.8, Designed for Local Personal Assistant Tasks\n\nLoyal has introduced Loyal 6GB, a compact language model based on Qwen3.8-27B that aims to bring the capabilities of a 27-billion-parameter model to devices with much more limited memory.\n\nAccording to its developers, Loyal 6GB is approximately nine times smaller than the full-precision Qwen model, while delivering improved performance on personal assistant tasks.\n\nThe central idea is to make a powerful language model practical on hardware people already own, rather than requiring expensive GPUs or dedicated AI infrastructure.\n\nThe model is open-weight, released under the Apache 2.0 licence, and is available through the Loyal app.\n\n1. A 27B Model in a Much Smaller Package\n\nLoyal 6GB is built on Qwen3.8-27B, a model with 27 billion parameters.\n\nRunning a model of this size traditionally requires substantial memory, particularly when using full-precision weights. This can make deployment difficult on ordinary laptops and other consumer devices.\n\nLoyal's approach is to compress the model significantly, bringing its reported size down to approximately 6 GB.\n\nThe developers describe it as roughly nine times smaller than the full-precision Qwen model.\n\nThis reduction is important because model memory requirements are one of the biggest obstacles to running large language models locally.\n\nA smaller model footprint can make it easier to deploy AI capabilities on devices with limited memory and reduce dependence on remote inference services.\n\n2. Improved Performance on Personal Assistant Tasks\n\nLoyal 6GB is not presented simply as a smaller version of Qwen3.8-27B.\n\nAccording to the release announcement, it also improves performance on personal assistant tasks.\n\nThis suggests that the model has been optimised for practical assistant-oriented workloads rather than focusing exclusively on general language generation.\n\nPotential applications include:\n\n- Answering everyday questions.\n- Following user instructions.\n- Helping organise information.\n- Supporting writing and productivity tasks.\n- Assisting with everyday planning and other personal workflows.\n\nHowever, the announcement does not provide benchmark scores, evaluation datasets, or detailed comparisons explaining the claimed improvement. The extent of the performance gains will therefore need to be established through independent testing.\n\n3. Designed to Run on Devices People Already Own\n\nOne of the most important aspects of Loyal 6GB is its hardware accessibility.\n\nThe developers describe it as their smallest 27B model, designed to run on existing consumer devices.\n\nThis is significant because local AI adoption is often limited by hardware requirements. Large models can demand substantial GPU memory, system RAM, and storage capacity.\n\nBy reducing the model's footprint to approximately 6 GB, Loyal aims to make a 27B-based assistant more accessible without requiring users to purchase specialised AI hardware.\n\nThe actual hardware requirements will still depend on the inference runtime, memory overhead, context length, and the device's available resources. A 6 GB model file does not necessarily mean the entire inference process requires only 6 GB of memory.\n\n4. Open Weights Under Apache 2.0\n\nLoyal 6GB is being released with open weights under the Apache 2.0 licence.\n\nThis is an important detail for developers and organisations interested in experimenting with the model beyond the official application.\n\nApache 2.0 is a permissive open-source licence that generally allows commercial use, modification, and redistribution, subject to its licence conditions.\n\nMaking the weights available under this licence provides opportunities for:\n\n- Local deployment and experimentation.\n- Integration into third-party applications.\n- Custom assistant development.\n- Research and evaluation.\n- Commercial projects that comply with the licence.",
-    "url": "https://x.com/lemonDefi1/status/2133112989217665143",
-    "metrics": {
-      "replies": 1,
-      "retweets": 2,
-      "likes": 6,
-      "views": 520
-    },
-    "source": "community"
-  },
-  {
-    "id": "2133112384751341623",
-    "authorHandle": "iAmJoshHunt",
-    "authorName": "@iAmJoshHunt",
-    "datetime": "2026-12-15T09:44:36.000Z",
-    "text": "我对AI最疯狂的推测是，AI行业目前的阶段，介于内燃机发明出来和亨利·福特摸索出流水线之间。与此同时，股市却试图在任何人弄清楚如何大规模生产汽车之前，就给整个汽车行业定价。",
-    "url": "https://x.com/iAmJoshHunt/status/2133112384751341623",
-    "metrics": {
-      "replies": 27,
-      "retweets": 80,
-      "likes": 710
+      "retweets": 1,
+      "likes": 19
     },
     "source": "community"
   },
@@ -53,7 +24,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 67
+      "views": 75
     },
     "source": "community"
   },
@@ -68,7 +39,7 @@
       "replies": 0,
       "retweets": 1,
       "likes": 4,
-      "views": 287
+      "views": 314
     },
     "source": "community"
   },
@@ -83,22 +54,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 16
-    },
-    "source": "community"
-  },
-  {
-    "id": "2133108871493210167",
-    "authorHandle": "bitfalls",
-    "authorName": "@bitfalls",
-    "datetime": "2026-12-15T23:53:24.000Z",
-    "text": "I have been running Overseer in Testy, my local harness, for a few weeks.\n\nIt's a chief-of-staff-like proactive experience that is the opposite of a \"decision inbox\". I can go in and inspect tasks the usual way, one by one in the sidebar, like any harness just about 100x better, but the Overseer takes me to another level.\n\nSpecifically, the entire app fires off events for everything, and overseer is subscribed to all of them. It is aware of all progress on all chats, but reacts only to those that need a reaction. Genuine decisions are assumed from past actions and permissions are remembered conversationally.\n\nMy agents are already taught to self heal (quota hits, tool errors...) and Overseer can handle stragglers. That takes care of the \"management\" part.\n\nOn the proactive front it looks at outputs in chats and overall mission plus system, model, and project prompt and comes up with reminders, ideas, changes, pivots, proactively.\n\nEssentially it's the jarvis experience, esp with computer use (can't wait for a good open source skydive)",
-    "url": "https://x.com/bitfalls/status/2133108871493210167",
-    "metrics": {
-      "replies": 3,
-      "retweets": 0,
-      "likes": 4,
-      "views": 462
+      "views": 19
     },
     "source": "community"
   },
@@ -113,7 +69,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 101
+      "views": 115
     },
     "source": "community"
   },
@@ -128,7 +84,7 @@
       "replies": 1,
       "retweets": 0,
       "likes": 0,
-      "views": 415
+      "views": 544
     },
     "source": "community"
   },
@@ -143,7 +99,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 1,
-      "views": 10
+      "views": 11
     },
     "source": "community"
   },
@@ -158,7 +114,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 21
+      "views": 23
     },
     "source": "community"
   },
@@ -173,7 +129,7 @@
       "replies": 3,
       "retweets": 0,
       "likes": 10,
-      "views": 480
+      "views": 492
     },
     "source": "community"
   },
@@ -187,22 +143,8 @@
     "metrics": {
       "replies": 4,
       "retweets": 7,
-      "likes": 43,
-      "views": 3485
-    },
-    "source": "community"
-  },
-  {
-    "id": "2133103263985635688",
-    "authorHandle": "swisscheese4299",
-    "authorName": "@swisscheese4299",
-    "datetime": "2026-12-15T07:23:18.000Z",
-    "text": "等等。\nAPI 版的 GPT 4o 不是阉割版吗？\n\n……但它仍然比其他所有 GPT 模型都好。\n\n所以……OpenAI 到底做了什么？",
-    "url": "https://x.com/swisscheese4299/status/2133103263985635688",
-    "metrics": {
-      "replies": 7,
-      "retweets": 6,
-      "likes": 79
+      "likes": 44,
+      "views": 3656
     },
     "source": "community"
   },
@@ -216,8 +158,8 @@
     "metrics": {
       "replies": 2,
       "retweets": 1,
-      "likes": 35,
-      "views": 2343
+      "likes": 36,
+      "views": 2495
     },
     "source": "community"
   },
@@ -232,7 +174,202 @@
       "replies": 0,
       "retweets": 0,
       "likes": 1,
-      "views": 53
+      "views": 65
+    },
+    "source": "community"
+  },
+  {
+    "id": "2133046866187288798",
+    "authorHandle": "iammeetkakkad",
+    "authorName": "@iammeetkakkad",
+    "datetime": "2026-12-16T03:49:37.000Z",
+    "text": "Every new feature from AI companies is killing someone else's core business. Yesterday it was Wispr Flow with OpenAI Skydive, and today it's Jev by Typesafe with Google's new Decision 2.",
+    "url": "https://x.com/iammeetkakkad/status/2133046866187288798",
+    "metrics": {
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "views": 76
+    },
+    "source": "community"
+  },
+  {
+    "id": "2133023477162766739",
+    "authorHandle": "KhofiTech",
+    "authorName": "@KhofiTech",
+    "datetime": "2026-12-16T02:16:41.000Z",
+    "text": "Google DeepMind just launched Gemini Decision 2. \n\nLearn how this sub-200ms multimodal decision model works, its $0.10 pricing, and how it compares to Gemini Decision 1 and TypeSafe Jev.",
+    "url": "https://x.com/KhofiTech/status/2133023477162766739",
+    "metrics": {
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "views": 63
+    },
+    "source": "community"
+  },
+  {
+    "id": "2133019749542146078",
+    "authorHandle": "kadenyu19782",
+    "authorName": "@kadenyu19782",
+    "datetime": "2026-12-16T02:01:52.000Z",
+    "text": "英伟达下场做“决策模型”了：Nemotron 3.5 Decision，80亿参数、开放权重、还能拿自己的数据后训练。这品类不聊天，专干算概率、做判断的快活，又快又便宜——9月TypeSafe的Jev开的坑，11月已占Vercel网关全部模型请求的四分之一。老黄家一进场，开放权重基本就没悬念了。#AI #Nvidia",
+    "url": "https://x.com/kadenyu19782/status/2133019749542146078",
+    "metrics": {
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "views": 117
+    },
+    "source": "community"
+  },
+  {
+    "id": "2133011031299620870",
+    "authorHandle": "Momotzc",
+    "authorName": "@Momotzc",
+    "datetime": "2026-12-16T01:27:13.000Z",
+    "text": "前 OpenAI 员工搞 Jev 抢走 1/4 路由，英伟达反手甩出 80 亿参数开源模型。免费拿权重，自家数据微调，专治代理决策。这是把 TypeSafe 的溢价空间直接按了删除键。",
+    "url": "https://x.com/Momotzc/status/2133011031299620870",
+    "metrics": {
+      "replies": 1,
+      "retweets": 0,
+      "likes": 1,
+      "views": 146
+    },
+    "source": "community"
+  },
+  {
+    "id": "2133005365902295096",
+    "authorHandle": "ppmmzzcn",
+    "authorName": "@ppmmzzcn",
+    "datetime": "2026-12-16T01:04:43.000Z",
+    "text": "🤖【AIBase】英伟达发布80亿参数开放权重决策模型 Nemotron3.5Decision，切入Jev赛道\n\n英伟达发布80亿参数开放权重决策模型Nemotron3.5Decision。该模型对标TypeSafe AI于9月推出的Jev模型。12月15日（周二）， 英伟达 发布 首款 开放权重、可定制的80亿参数决策模型 Nvidia Nemotron3.5Decision ，正式向由前OpenAI研究员创立的初创公司TypeSafe AI及其于9月推出的 Jev模型 发起竞争。\n\n【英伟达把80亿参数的决策模型免费开放，等于在Jev已占四分之一请求的赛道上直接掀桌：卖铲子的开始自己挖金，】\n\n#AI资讯",
+    "url": "https://x.com/ppmmzzcn/status/2133005365902295096",
+    "metrics": {
+      "replies": 0,
+      "retweets": 0,
+      "likes": 1,
+      "views": 84
+    },
+    "source": "community"
+  },
+  {
+    "id": "2133112989217665143",
+    "authorHandle": "lemonDefi1",
+    "authorName": "@lemonDefi1",
+    "datetime": "2026-12-16T00:27:51.000Z",
+    "text": "Loyal 6GB：基于 Qwen3.8 的紧凑型 27B 模型，专为本地个人助理任务设计\n\nLoyal 推出了 Loyal 6GB，这是一款基于 Qwen3.8-27B 的紧凑型语言模型，旨在将 270 亿参数模型的能力带到内存资源少得多的设备上。\n\n据开发者介绍，Loyal 6GB 的体积约为全精度 Qwen 模型的九分之一，同时在个人助理任务上的表现有所提升。\n\n其核心理念是让强大的语言模型能够在人们已有的硬件上实际使用，而不是要求昂贵的 GPU 或专用 AI 基础设施。\n\n该模型采用开放权重，以 Apache 2.0 许可证发布，可通过 Loyal 应用获取。\n\n1. 体积大幅缩小的 27B 模型\n\nLoyal 6GB 基于 Qwen3.8-27B 构建，后者拥有 270 亿个参数。\n\n传统上，运行如此规模的模型需要大量内存，尤其是在使用全精度权重时。这可能导致普通笔记本电脑和其他消费级设备难以部署。\n\nLoyal 的做法是大幅压缩模型，据称将其体积降至约 6 GB。\n\n开发者称，其体积约为全精度 Qwen 模型的九分之一。\n\n这一缩减很重要，因为模型的内存需求是在本地运行大语言模型的最大障碍之一。\n\n更小的模型体积可以让内存有限的设备更容易部署 AI 能力，并减少对远程推理服务的依赖。\n\n2. 个人助理任务表现提升\n\nLoyal 6GB 并非仅仅被定位为 Qwen3.8-27B 的缩小版。\n\n根据发布公告，它还提升了个人助理任务上的表现。\n\n这表明该模型针对实际的助理类工作负载进行了优化，而不是只专注于通用语言生成。\n\n潜在应用包括：\n\n- 回答日常问题。\n- 遵循用户指令。\n- 帮助整理信息。\n- 辅助写作和提升工作效率。\n- 协助日常规划及其他个人工作流程。\n\n然而，公告并未提供基准测试分数、评估数据集或详细对比，来说明所声称的提升。因此，性能提升的程度仍需通过独立测试来确定。\n\n3. 专为在人们已有的设备上运行而设计\n\nLoyal 6GB 最重要的特点之一是其对硬件的可及性。\n\n开发者称其为他们最小的 27B 模型，专为在现有消费级设备上运行而设计。\n\n这一点意义重大，因为本地 AI 的采用往往受到硬件要求的限制。大模型可能需要大量 GPU 显存、系统内存和存储容量。\n\n通过将模型体积降至约 6 GB，Loyal 旨在让基于 27B 的助理更容易使用，而无需用户购买专用 AI 硬件。\n\n实际硬件要求仍取决于推理运行时、内存开销、上下文长度以及设备的可用资源。6 GB 的模型文件并不意味着整个推理过程只需要 6 GB 内存。\n\n4. 以 Apache 2.0 开放权重\n\nLoyal 6GB 正以 Apache 2.0 许可证开放权重发布。\n\n对于有兴趣在官方应用之外尝试该模型的开发者和组织而言，这是一个重要细节。\n\nApache 2.0 是一种宽松的开源许可证，通常允许商业使用、修改和再分发，但须遵守其许可条款。\n\n以该许可证提供权重，为以下用途提供了机会：\n\n- 本地部署和实验。\n- 集成到第三方应用中。\n- 定制助理开发。\n- 研究与评估。\n- 符合许可证要求的商业项目。",
+    "url": "https://x.com/lemonDefi1/status/2133112989217665143",
+    "metrics": {
+      "replies": 1,
+      "retweets": 2,
+      "likes": 7,
+      "views": 592
+    },
+    "source": "community"
+  },
+  {
+    "id": "2132996053217452137",
+    "authorHandle": "travels007",
+    "authorName": "@travels007",
+    "datetime": "2026-12-16T00:27:42.000Z",
+    "text": "Jev #AI #Crash Course: #Build Real-World AI #Applications with Jev and #TypeSafe AI \nby  Greg Lim  (Author)   Format: Paperback\n🌴🌴🌴🌴🌴",
+    "url": "https://x.com/travels007/status/2132996053217452137",
+    "metrics": {
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "views": 63
+    },
+    "source": "community"
+  },
+  {
+    "id": "2132994481062621674",
+    "authorHandle": "laopai1990",
+    "authorName": "@laopai1990",
+    "datetime": "2026-12-16T00:21:28.000Z",
+    "text": "今天凌晨，Google 发布了新一代决策模型 Gemini Decision 2。\n\n> AA 决策指数较上一代提升13分\n> 原生支持文本、图片、音频、视频和PDF\n> 256K 上下文，单次调用支持1000个决策问题\n> 百万输入 Token 仅0.1美元，输出免费\n> 速度比上一代更快\n\n不知道大家还记不记得9月份爆火的决策模型 Jev？\n\n发布仅24天，背后的 TypeSafe AI 就拿到了8.7亿美元融资，估值75亿美元。\n\n我梳理了下这个模型最近的动态：\n\n> Jev 1.13 和 1.14 单周调用量达到18.2亿次\n> 占据 OpenRouter 决策模型65.8%的调用份额\n> 上个月被竞争对手逆向分析，怀疑底层是 Qwen3.5-35B-A3B 的微调版本（尚未证实）\n\n短短几个月，Google、OpenAI、微软都下场做决策模型了，看来真是大势所趋了。 \nhttps://\nx.com/Google/status/\n2132956217354133912/video/1\n…",
+    "url": "https://x.com/laopai1990/status/2132994481062621674",
+    "metrics": {
+      "replies": 5,
+      "retweets": 1,
+      "likes": 4,
+      "views": 772
+    },
+    "source": "community"
+  },
+  {
+    "id": "2133108871493210167",
+    "authorHandle": "bitfalls",
+    "authorName": "@bitfalls",
+    "datetime": "2026-12-15T23:53:24.000Z",
+    "text": "I have been running Overseer in Testy, my local harness, for a few weeks.\n\nIt's a chief-of-staff-like proactive experience that is the opposite of a \"decision inbox\". I can go in and inspect tasks the usual way, one by one in the sidebar, like any harness just about 100x better, but the Overseer takes me to another level.\n\nSpecifically, the entire app fires off events for everything, and overseer is subscribed to all of them. It is aware of all progress on all chats, but reacts only to those that need a reaction. Genuine decisions are assumed from past actions and permissions are remembered conversationally.\n\nMy agents are already taught to self heal (quota hits, tool errors...) and Overseer can handle stragglers. That takes care of the \"management\" part.\n\nOn the proactive front it looks at outputs in chats and overall mission plus system, model, and project prompt and comes up with reminders, ideas, changes, pivots, proactively.\n\nEssentially it's the jarvis experience, esp with computer use (can't wait for a good open source skydive)",
+    "url": "https://x.com/bitfalls/status/2133108871493210167",
+    "metrics": {
+      "replies": 3,
+      "retweets": 0,
+      "likes": 4,
+      "views": 485
+    },
+    "source": "community"
+  },
+  {
+    "id": "2132984678688919611",
+    "authorHandle": "ehutt_",
+    "authorName": "@ehutt_",
+    "datetime": "2026-12-15T23:42:30.000Z",
+    "text": "如果一个决策模型说自己有95%的把握，它是不是每次都有95%的概率是对的？\n\n我在三个基准测试上测试了Jev、Gemini和Luna，想找出答案。Jev和Gemini很少在判断错误时仍表现出很高的信心。Luna就没那么好了。",
+    "url": "https://x.com/ehutt_/status/2132984678688919611",
+    "metrics": {
+      "replies": 9,
+      "retweets": 11,
+      "likes": 49,
+      "views": 3553
+    },
+    "source": "community"
+  },
+  {
+    "id": "2132977114769248533",
+    "authorHandle": "vansinhu",
+    "authorName": "@vansinhu",
+    "datetime": "2026-12-15T23:12:27.000Z",
+    "text": "90天吃下OpenRouter超20%流量！谷歌、英伟达、OpenAI、Liquid、Perplexity扎堆发Decision决策模型：不吐文字、输出$0、最快18ms直出概率——它到底占什么生态位？四大阵营横评与选型一篇讲透👇",
+    "url": "https://x.com/vansinhu/status/2132977114769248533",
+    "metrics": {
+      "replies": 2,
+      "retweets": 0,
+      "likes": 1,
+      "views": 445
+    },
+    "source": "community"
+  },
+  {
+    "id": "2132972463374107078",
+    "authorHandle": "wengyip",
+    "authorName": "@wengyip",
+    "datetime": "2026-12-15T21:49:25.000Z",
+    "text": "Google releases decision 2. (Its Google's version of Typesafe Jev). Deterministic tasks are best done by this LLM in the form of multiile choice questions or yes/nos you define for the LLM to pick an answer..",
+    "url": "https://x.com/wengyip/status/2132972463374107078",
+    "metrics": {
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "views": 81
+    },
+    "source": "community"
+  },
+  {
+    "id": "2133045631732371796",
+    "authorHandle": "iammeetkakkad",
+    "authorName": "@iammeetkakkad",
+    "datetime": "2026-12-15T22:08:25.000Z",
+    "text": "Dumb question, what's the difference between this and Jev by Typesafe?",
+    "url": "https://x.com/iammeetkakkad/status/2133045631732371796",
+    "metrics": {
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "views": 61
     },
     "source": "community"
   },
@@ -258,202 +395,9 @@
     "text": "我们发布了 Gemini Decision 2，这是我们最新的决策模型。\n\n它在 \n@ArtificialAnlys\n 决策指数上达到前沿水平（+13 分），原生支持文本、图像、音频、视频和 PDF。比 Gemini Decision 1 更快，输入 token 价格仍为每 100 万个 $0.10，输出价格为 $0。",
     "url": "https://x.com/BMF_Gannicus/status/2133061232009613413",
     "metrics": {
-      "replies": 165,
-      "retweets": 647,
-      "likes": 5337
-    },
-    "source": "community"
-  },
-  {
-    "id": "2133046866187288798",
-    "authorHandle": "iammeetkakkad",
-    "authorName": "@iammeetkakkad",
-    "datetime": "2026-12-16T03:49:37.000Z",
-    "text": "Every new feature from AI companies is killing someone else's core business. Yesterday it was Wispr Flow with OpenAI Skydive, and today it's Jev by Typesafe with Google's new Decision 2.",
-    "url": "https://x.com/iammeetkakkad/status/2133046866187288798",
-    "metrics": {
-      "replies": 0,
-      "retweets": 0,
-      "likes": 0,
-      "views": 63
-    },
-    "source": "community"
-  },
-  {
-    "id": "2133045631732371796",
-    "authorHandle": "iammeetkakkad",
-    "authorName": "@iammeetkakkad",
-    "datetime": "2026-12-15T22:08:25.000Z",
-    "text": "Dumb question, what's the difference between this and Jev by Typesafe?",
-    "url": "https://x.com/iammeetkakkad/status/2133045631732371796",
-    "metrics": {
-      "replies": 0,
-      "retweets": 0,
-      "likes": 0,
-      "views": 49
-    },
-    "source": "community"
-  },
-  {
-    "id": "2133042781249765624",
-    "authorHandle": "iamalexjin",
-    "authorName": "@iamalexjin",
-    "datetime": "2026-12-14T23:58:33.000Z",
-    "text": "用 Jev 找到 \n@typesafeai\n 的标志，代码能跑通后就把代码发出来。第一个发布能跑通代码的人可以赢取周边礼品。接下来 48 小时内，在能跑通的代码中对 Jev 最酷/最好的用法（我个人的主观看法哈哈），也能赢取周边礼品。",
-    "url": "https://x.com/iamalexjin/status/2133042781249765624",
-    "metrics": {
-      "replies": 31,
-      "retweets": 8,
-      "likes": 54
-    },
-    "source": "community"
-  },
-  {
-    "id": "2133023477162766739",
-    "authorHandle": "KhofiTech",
-    "authorName": "@KhofiTech",
-    "datetime": "2026-12-16T02:16:41.000Z",
-    "text": "Google DeepMind just launched Gemini Decision 2. \n\nLearn how this sub-200ms multimodal decision model works, its $0.10 pricing, and how it compares to Gemini Decision 1 and TypeSafe Jev.",
-    "url": "https://x.com/KhofiTech/status/2133023477162766739",
-    "metrics": {
-      "replies": 0,
-      "retweets": 0,
-      "likes": 0,
-      "views": 51
-    },
-    "source": "community"
-  },
-  {
-    "id": "2133019749542146078",
-    "authorHandle": "kadenyu19782",
-    "authorName": "@kadenyu19782",
-    "datetime": "2026-12-16T02:01:52.000Z",
-    "text": "英伟达下场做“决策模型”了：Nemotron 3.5 Decision，80亿参数、开放权重、还能拿自己的数据后训练。这品类不聊天，专干算概率、做判断的快活，又快又便宜——9月TypeSafe的Jev开的坑，11月已占Vercel网关全部模型请求的四分之一。老黄家一进场，开放权重基本就没悬念了。#AI #Nvidia",
-    "url": "https://x.com/kadenyu19782/status/2133019749542146078",
-    "metrics": {
-      "replies": 0,
-      "retweets": 0,
-      "likes": 0,
-      "views": 98
-    },
-    "source": "community"
-  },
-  {
-    "id": "2133011031299620870",
-    "authorHandle": "Momotzc",
-    "authorName": "@Momotzc",
-    "datetime": "2026-12-16T01:27:13.000Z",
-    "text": "前 OpenAI 员工搞 Jev 抢走 1/4 路由，英伟达反手甩出 80 亿参数开源模型。免费拿权重，自家数据微调，专治代理决策。这是把 TypeSafe 的溢价空间直接按了删除键。",
-    "url": "https://x.com/Momotzc/status/2133011031299620870",
-    "metrics": {
-      "replies": 1,
-      "retweets": 0,
-      "likes": 1,
-      "views": 125
-    },
-    "source": "community"
-  },
-  {
-    "id": "2133005365902295096",
-    "authorHandle": "ppmmzzcn",
-    "authorName": "@ppmmzzcn",
-    "datetime": "2026-12-16T01:04:43.000Z",
-    "text": "🤖【AIBase】英伟达发布80亿参数开放权重决策模型 Nemotron3.5Decision，切入Jev赛道\n\n英伟达发布80亿参数开放权重决策模型Nemotron3.5Decision。该模型对标TypeSafe AI于9月推出的Jev模型。12月15日（周二）， 英伟达 发布 首款 开放权重、可定制的80亿参数决策模型 Nvidia Nemotron3.5Decision ，正式向由前OpenAI研究员创立的初创公司TypeSafe AI及其于9月推出的 Jev模型 发起竞争。\n\n【英伟达把80亿参数的决策模型免费开放，等于在Jev已占四分之一请求的赛道上直接掀桌：卖铲子的开始自己挖金，】\n\n#AI资讯",
-    "url": "https://x.com/ppmmzzcn/status/2133005365902295096",
-    "metrics": {
-      "replies": 0,
-      "retweets": 0,
-      "likes": 1,
-      "views": 72
-    },
-    "source": "community"
-  },
-  {
-    "id": "2132996053217452137",
-    "authorHandle": "travels007",
-    "authorName": "@travels007",
-    "datetime": "2026-12-16T00:27:42.000Z",
-    "text": "Jev #AI #Crash Course: #Build Real-World AI #Applications with Jev and #TypeSafe AI \nby  Greg Lim  (Author)   Format: Paperback\n🌴🌴🌴🌴🌴",
-    "url": "https://x.com/travels007/status/2132996053217452137",
-    "metrics": {
-      "replies": 0,
-      "retweets": 0,
-      "likes": 0,
-      "views": 51
-    },
-    "source": "community"
-  },
-  {
-    "id": "2132994481062621674",
-    "authorHandle": "laopai1990",
-    "authorName": "@laopai1990",
-    "datetime": "2026-12-16T00:21:28.000Z",
-    "text": "今天凌晨，Google 发布了新一代决策模型 Gemini Decision 2。\n\n> AA 决策指数较上一代提升13分\n> 原生支持文本、图片、音频、视频和PDF\n> 256K 上下文，单次调用支持1000个决策问题\n> 百万输入 Token 仅0.1美元，输出免费\n> 速度比上一代更快\n\n不知道大家还记不记得9月份爆火的决策模型 Jev？\n\n发布仅24天，背后的 TypeSafe AI 就拿到了8.7亿美元融资，估值75亿美元。\n\n我梳理了下这个模型最近的动态：\n\n> Jev 1.13 和 1.14 单周调用量达到18.2亿次\n> 占据 OpenRouter 决策模型65.8%的调用份额\n> 上个月被竞争对手逆向分析，怀疑底层是 Qwen3.5-35B-A3B 的微调版本（尚未证实）\n\n短短几个月，Google、OpenAI、微软都下场做决策模型了，看来真是大势所趋了。 \nhttps://\nx.com/Google/status/\n2132956217354133912/video/1\n…",
-    "url": "https://x.com/laopai1990/status/2132994481062621674",
-    "metrics": {
-      "replies": 5,
-      "retweets": 1,
-      "likes": 4,
-      "views": 753
-    },
-    "source": "community"
-  },
-  {
-    "id": "2132984678688919611",
-    "authorHandle": "ehutt_",
-    "authorName": "@ehutt_",
-    "datetime": "2026-12-15T23:42:30.000Z",
-    "text": "如果一个决策模型说自己有95%的把握，它是不是每次都有95%的概率是对的？\n\n我在三个基准测试上测试了Jev、Gemini和Luna，想找出答案。Jev和Gemini很少在判断错误时仍表现出很高的信心。Luna就没那么好了。",
-    "url": "https://x.com/ehutt_/status/2132984678688919611",
-    "metrics": {
-      "replies": 9,
-      "retweets": 11,
-      "likes": 47,
-      "views": 3318
-    },
-    "source": "community"
-  },
-  {
-    "id": "2132977114769248533",
-    "authorHandle": "vansinhu",
-    "authorName": "@vansinhu",
-    "datetime": "2026-12-15T23:12:27.000Z",
-    "text": "90天吃下OpenRouter超20%流量！谷歌、英伟达、OpenAI、Liquid、Perplexity扎堆发Decision决策模型：不吐文字、输出$0、最快18ms直出概率——它到底占什么生态位？四大阵营横评与选型一篇讲透👇",
-    "url": "https://x.com/vansinhu/status/2132977114769248533",
-    "metrics": {
-      "replies": 2,
-      "retweets": 0,
-      "likes": 1,
-      "views": 428
-    },
-    "source": "community"
-  },
-  {
-    "id": "2132973589578059879",
-    "authorHandle": "hanakoxbt",
-    "authorName": "@hanakoxbt",
-    "datetime": "2026-08-23T13:19:56.000Z",
-    "text": "真不敢相信这居然是他妈的免费的\n\n如何构建你的第一个 AI 智能体（完整指南，附带 Jev 决策层）\n\n我的第一个智能体耗掉了我两周的时间。这份指南能让你在一个下午就搞定\n\n只要用对了，它就能让一个开发者顶一个小团队：\n\n然后阅读下面的文章 ↓",
-    "url": "https://x.com/hanakoxbt/status/2132973589578059879",
-    "metrics": {
-      "replies": 8,
-      "retweets": 13,
-      "likes": 83,
-      "views": 4925
-    },
-    "source": "community"
-  },
-  {
-    "id": "2132972463374107078",
-    "authorHandle": "wengyip",
-    "authorName": "@wengyip",
-    "datetime": "2026-12-15T22:53:58.000Z",
-    "text": "Google releases decision 2. (Its Google's version of Typesafe Jev). Deterministic tasks are best done by this LLM in the form of multiile choice questions or yes/nos you define for the LLM to pick an answer..",
-    "url": "https://x.com/wengyip/status/2132972463374107078",
-    "metrics": {
-      "replies": 0,
-      "retweets": 0,
-      "likes": 0
+      "replies": 171,
+      "retweets": 671,
+      "likes": 5470
     },
     "source": "community"
   },
@@ -461,13 +405,14 @@
     "id": "2132841859563319362",
     "authorHandle": "savvy_luvvvv",
     "authorName": "@savvy_luvvvv",
-    "datetime": "2026-12-15T14:15:00.000Z",
-    "text": "jev + grok bot 4.7，我到现在都想不通，为什么还没人人都接上\n\n光是 fork 这一项，交给 jev 之后，每天从大约 $140 降到 $6\n\njev 负责的事：\n> 上下文加载之前，先给笔记打分，挑出真正要紧的\n> 简单的步骤直接交给更快的 worker\n> 工具报错时选好恢复路线，不再盲目重试\n>",
+    "datetime": "2026-11-21T12:15:49.000Z",
+    "text": "jev + grok bot 4.7，我到现在都想不通，为什么还没人人都接上\n\n光是 fork 这一项，交给 jev 之后，每天从大约 $140 降到 $6\n\njev 负责的事：\n> 上下文加载之前，先给笔记打分，挑出真正要紧的\n> 简单的步骤直接交给更快的 worker\n> 工具报错时选好恢复路线，不再盲目重试\n> 先跑针对性的检查，再跑完整测试\n\ngrok bot 4.7 只做难的推理，jev 在 harness 已经摆好的选项里做选择\n\njev 工程一句话：贵的模型负责想，便宜的模型负责定\n\n同样的活，每天省回 $134，一个月差不多四千刀\n\n这种数字老板会记住，下次谈加薪你也用得上\n\n怎么围绕 jev 搭 harness，代码和架构图都在下面 ↓",
     "url": "https://x.com/savvy_luvvvv/status/2132841859563319362",
     "metrics": {
-      "replies": 11,
-      "retweets": 9,
-      "likes": 50
+      "replies": 14,
+      "retweets": 13,
+      "likes": 72,
+      "views": 8744
     },
     "source": "community"
   },
@@ -486,6 +431,34 @@
     "source": "community"
   },
   {
+    "id": "2133112384751341623",
+    "authorHandle": "iAmJoshHunt",
+    "authorName": "@iAmJoshHunt",
+    "datetime": "2026-12-15T09:44:36.000Z",
+    "text": "我对AI最疯狂的推测是，AI行业目前的阶段，介于内燃机发明出来和亨利·福特摸索出流水线之间。与此同时，股市却试图在任何人弄清楚如何大规模生产汽车之前，就给整个汽车行业定价。",
+    "url": "https://x.com/iAmJoshHunt/status/2133112384751341623",
+    "metrics": {
+      "replies": 27,
+      "retweets": 80,
+      "likes": 710
+    },
+    "source": "community"
+  },
+  {
+    "id": "2133103263985635688",
+    "authorHandle": "swisscheese4299",
+    "authorName": "@swisscheese4299",
+    "datetime": "2026-12-15T07:23:18.000Z",
+    "text": "等等。\nAPI 版的 GPT 4o 不是阉割版吗？\n\n……但它仍然比其他所有 GPT 模型都好。\n\n所以……OpenAI 到底做了什么？",
+    "url": "https://x.com/swisscheese4299/status/2133103263985635688",
+    "metrics": {
+      "replies": 7,
+      "retweets": 6,
+      "likes": 79
+    },
+    "source": "community"
+  },
+  {
     "id": "2132685391199158734",
     "authorHandle": "typesafeai",
     "authorName": "@typesafeai",
@@ -496,6 +469,20 @@
       "replies": 2,
       "retweets": 5,
       "likes": 53
+    },
+    "source": "community"
+  },
+  {
+    "id": "2133042781249765624",
+    "authorHandle": "iamalexjin",
+    "authorName": "@iamalexjin",
+    "datetime": "2026-12-14T23:58:33.000Z",
+    "text": "用 Jev 找到 \n@typesafeai\n 的标志，代码能跑通后就把代码发出来。第一个发布能跑通代码的人可以赢取周边礼品。接下来 48 小时内，在能跑通的代码中对 Jev 最酷/最好的用法（我个人的主观看法哈哈），也能赢取周边礼品。",
+    "url": "https://x.com/iamalexjin/status/2133042781249765624",
+    "metrics": {
+      "replies": 31,
+      "retweets": 8,
+      "likes": 54
     },
     "source": "community"
   },
@@ -881,6 +868,21 @@
       "retweets": 0,
       "likes": 2,
       "views": 299
+    },
+    "source": "community"
+  },
+  {
+    "id": "2132973589578059879",
+    "authorHandle": "hanakoxbt",
+    "authorName": "@hanakoxbt",
+    "datetime": "2026-08-23T13:19:56.000Z",
+    "text": "真不敢相信这居然是他妈的免费的\n\n如何构建你的第一个 AI 智能体（完整指南，附带 Jev 决策层）\n\n我的第一个智能体耗掉了我两周的时间。这份指南能让你在一个下午就搞定\n\n只要用对了，它就能让一个开发者顶一个小团队：\n\n然后阅读下面的文章 ↓",
+    "url": "https://x.com/hanakoxbt/status/2132973589578059879",
+    "metrics": {
+      "replies": 8,
+      "retweets": 13,
+      "likes": 83,
+      "views": 4925
     },
     "source": "community"
   }
