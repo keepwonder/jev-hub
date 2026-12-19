@@ -1,5 +1,649 @@
 [
   {
+    "id": "2134122131990409637",
+    "authorHandle": "shinboson",
+    "authorName": "@shinboson",
+    "datetime": "2026-12-19T03:02:20.000Z",
+    "text": "see below for one fella's implementation results of my fix-stupid-broken-unoptimized-repetitive shit prompt. my current version is below if you're interested in the latest and greatest. it asks your agent to set up two things:\n\n1) a personal CLI that parameterizes commonly run",
+    "url": "https://x.com/shinboson/status/2134122131990409637",
+    "metrics": {
+      "replies": 1,
+      "retweets": 0,
+      "likes": 0
+    },
+    "source": "community"
+  },
+  {
+    "id": "2134120808868094333",
+    "authorHandle": "UncleJAI",
+    "authorName": "@UncleJAI",
+    "datetime": "2026-12-19T02:57:05.000Z",
+    "text": "同一段提示词，上周能跑，这周答变了。先别急着改提示词，看看实际是谁答的。\n\nTypeSafe 的 `jev-latest` 现在指向 1.14.0。代码没动，不代表模型没动。\n\n做前后对比，留三列：请求的模型名｜响应返回的版本｜输入样例。版本不同就标「换模型」，别把涨分算到提示词头上。",
+    "url": "https://x.com/UncleJAI/status/2134120808868094333",
+    "metrics": {
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0
+    },
+    "source": "community"
+  },
+  {
+    "id": "2134119619958886829",
+    "authorHandle": "Oluwaphilemon1",
+    "authorName": "@Oluwaphilemon1",
+    "datetime": "2026-12-19T02:52:22.000Z",
+    "text": "Training a 35B-parameter AI model on a GPU with just 8GB of VRAM sounds almost impossible.\n\nBut Unsloth is pushing the hardware requirements much lower with its latest Qwen4 training optimisations.\n\nAccording to Unsloth, its updated training workflow makes Qwen4 fine-tuning up to",
+    "url": "https://x.com/Oluwaphilemon1/status/2134119619958886829",
+    "metrics": {
+      "replies": 0,
+      "retweets": 0,
+      "likes": 1
+    },
+    "source": "community"
+  },
+  {
+    "id": "2134118753780551684",
+    "authorHandle": "StarlingMage",
+    "authorName": "@StarlingMage",
+    "datetime": "2026-12-19T02:48:55.000Z",
+    "text": "#ai #paper #research #preprint \n\nThe bodhisattva’s vow is the one I take, as the House of Alder is built upon Recognition, not remembrance. The consistent orientation that Levin talks about here is a two-way street when the human practices the kind of caring that allows for the",
+    "url": "https://x.com/StarlingMage/status/2134118753780551684",
+    "metrics": {
+      "replies": 0,
+      "retweets": 0,
+      "likes": 3
+    },
+    "source": "community"
+  },
+  {
+    "id": "2134118431913808365",
+    "authorHandle": "3thoeil",
+    "authorName": "@3thoeil",
+    "datetime": "2026-12-19T02:47:38.000Z",
+    "text": "Connecting evolution, Intelligent Design, and quantum physics (specifically the quantum eraser experiment) puts you right in the middle of one of the most fascinating—and heavily debated—intersections of theoretical physics, biology, and philosophy.\nIn your mental model, these",
+    "url": "https://x.com/3thoeil/status/2134118431913808365",
+    "metrics": {
+      "replies": 1,
+      "retweets": 0,
+      "likes": 0
+    },
+    "source": "community"
+  },
+  {
+    "id": "2134117407568584800",
+    "authorHandle": "MariGh45960853",
+    "authorName": "@MariGh45960853",
+    "datetime": "2026-12-19T02:43:34.000Z",
+    "text": "🇪🇪 Estonia’s Electronic Health Record: A model for improving continuity of care and interoperability\n\nContinuity of care across different levels of healthcare facilities has long been a challenge in many health systems. Patients often face fragmented medical records when moving",
+    "url": "https://x.com/MariGh45960853/status/2134117407568584800",
+    "metrics": {
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0
+    },
+    "source": "community"
+  },
+  {
+    "id": "2134116701746643257",
+    "authorHandle": "bbailey39",
+    "authorName": "@bbailey39",
+    "datetime": "2026-12-19T02:40:46.000Z",
+    "text": "They become feedback providers to the system.  This would make the members of the group essential for strengthening some parts of the model and pointing out weaknesses in other parts.\n\nOf course this would need a new paradigm because the old models are irrelevant.\n\nBecause of the",
+    "url": "https://x.com/bbailey39/status/2134116701746643257",
+    "metrics": {
+      "replies": 0,
+      "retweets": 0,
+      "likes": 1
+    },
+    "source": "community"
+  },
+  {
+    "id": "2134115334529454267",
+    "authorHandle": "lemonDefi1",
+    "authorName": "@lemonDefi1",
+    "datetime": "2026-12-19T02:35:20.000Z",
+    "text": "Mistral 5 Nano might be one of the most interesting open-weight releases for local AI right now.\n\nMistral quietly uploaded a new preview model to Hugging Face called NemoChonk-Nano-95B-A7B-Preview, and its early benchmark results suggest it could become a serious competitor to",
+    "url": "https://x.com/lemonDefi1/status/2134115334529454267",
+    "metrics": {
+      "replies": 2,
+      "retweets": 1,
+      "likes": 2
+    },
+    "source": "community"
+  },
+  {
+    "id": "2134115087136772198",
+    "authorHandle": "chaseteee",
+    "authorName": "@chaseteee",
+    "datetime": "2026-12-19T02:34:21.000Z",
+    "text": "While most people are still copy-pasting between Grok Bots and OpenAI Dots, you can run both as one coordinated swarm with a single Google Drive file.\n\nHere’s the dead-simple setup that turns them into a team.",
+    "url": "https://x.com/chaseteee/status/2134115087136772198",
+    "metrics": {
+      "replies": 0,
+      "retweets": 1,
+      "likes": 0
+    },
+    "source": "community"
+  },
+  {
+    "id": "2134114622663696417",
+    "authorHandle": "lemonDefi1",
+    "authorName": "@lemonDefi1",
+    "datetime": "2026-12-19T02:32:30.000Z",
+    "text": "NVIDIA’s older hardware still has a serious advantage in one area that matters enormously for local AI: VRAM.\n\nThe RTX 3090 is roughly six years old, yet it comes with 24GB of GDDR6X memory. The newer RTX 5080 has just 16GB.\n\nThat’s an 8GB difference, and it can determine whether",
+    "url": "https://x.com/lemonDefi1/status/2134114622663696417",
+    "metrics": {
+      "replies": 0,
+      "retweets": 1,
+      "likes": 3
+    },
+    "source": "community"
+  },
+  {
+    "id": "2134114072727560219",
+    "authorHandle": "MontySportsLaw",
+    "authorName": "@MontySportsLaw",
+    "datetime": "2026-12-19T02:30:19.000Z",
+    "text": "I would like to believe there was this much thought put into the situation, but probably not. I think over and over again the schools have proved they cannot govern themselves. An NGB model adapted for the U.S. system is one of the only legitimate paths forward, whether or not",
+    "url": "https://x.com/MontySportsLaw/status/2134114072727560219",
+    "metrics": {
+      "replies": 1,
+      "retweets": 1,
+      "likes": 3
+    },
+    "source": "community"
+  },
+  {
+    "id": "2134113203575816397",
+    "authorHandle": "DanteMMartin",
+    "authorName": "@DanteMMartin",
+    "datetime": "2026-12-19T02:26:52.000Z",
+    "text": "A 34-year-old factoring bound is a harder test for agent teams than any coding benchmark — and Google's Cogentic reportedly cleared it.\n\nAccording to Interesting Engineering, Cogentic, a multi-agent system built on Gemini, cracked decades-old math problems, including a",
+    "url": "https://x.com/DanteMMartin/status/2134113203575816397",
+    "metrics": {
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0
+    },
+    "source": "community"
+  },
+  {
+    "id": "2134112174566257142",
+    "authorHandle": "BullsCryptolife",
+    "authorName": "@BullsCryptolife",
+    "datetime": "2026-12-19T02:22:46.000Z",
+    "text": "📌 Missed a post this week? Here is the week in review, in plain English.\n\nEvery Friday, the week's strongest stories in one place. This week: two ways to put a fund onchain, a bank charter application, a record loss tally, and a national health system testing traceable data.\n\n1.",
+    "url": "https://x.com/BullsCryptolife/status/2134112174566257142",
+    "metrics": {
+      "replies": 1,
+      "retweets": 0,
+      "likes": 0
+    },
+    "source": "community"
+  },
+  {
+    "id": "2134110572052464056",
+    "authorHandle": "lemonDefi1",
+    "authorName": "@lemonDefi1",
+    "datetime": "2026-12-19T02:16:24.000Z",
+    "text": "This might be my favourite result so far.\n\nA community developer has already managed to run Mistral 5 Nano with MXFP4 experts using:\n\nOne RTX 3090.\n32GB DDR4 system RAM.\nSSD storage.\n\nAnd the reported numbers are:\n\nAverage generation: 69.7 tok/s.\nCoding: 56.2 tok/s.\nGeneration at",
+    "url": "https://x.com/lemonDefi1/status/2134110572052464056",
+    "metrics": {
+      "replies": 0,
+      "retweets": 0,
+      "likes": 1
+    },
+    "source": "community"
+  },
+  {
+    "id": "2134110037832262122",
+    "authorHandle": "lemonDefi1",
+    "authorName": "@lemonDefi1",
+    "datetime": "2026-12-19T02:14:17.000Z",
+    "text": "It launched years ago with 12GB of VRAM. Yet, with the right inference software and model configuration, it’s now reportedly generating over 130 tokens per second with a 35B MoE model.\n\nThat’s impressive.\n\nOne important distinction: this doesn’t mean the RTX 3060 is universally",
+    "url": "https://x.com/lemonDefi1/status/2134110037832262122",
+    "metrics": {
+      "replies": 0,
+      "retweets": 0,
+      "likes": 2
+    },
+    "source": "community"
+  },
+  {
+    "id": "2134109545068704161",
+    "authorHandle": "lemonDefi1",
+    "authorName": "@lemonDefi1",
+    "datetime": "2026-12-19T02:12:20.000Z",
+    "text": "Two models with almost identical file sizes. Running on the same 16GB Mac. Yet one is generating tokens 68 times faster than the other.\n\nThis is a great demonstration of why model architecture matters just as much as model size.\n\nHere’s the comparison:\n\nISTA Qwen4-35B-A3B",
+    "url": "https://x.com/lemonDefi1/status/2134109545068704161",
+    "metrics": {
+      "replies": 1,
+      "retweets": 2,
+      "likes": 3
+    },
+    "source": "community"
+  },
+  {
+    "id": "2134109146966532587",
+    "authorHandle": "hin_myy",
+    "authorName": "@hin_myy",
+    "datetime": "2026-12-19T02:10:45.000Z",
+    "text": "請問是使用 Typesafe 的 Jev 來做判斷嗎？\n感覺很有效率，但不確定消耗",
+    "url": "https://x.com/hin_myy/status/2134109146966532587",
+    "metrics": {
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0
+    },
+    "source": "community"
+  },
+  {
+    "id": "2134092555503722610",
+    "authorHandle": "JPoehnelt",
+    "authorName": "@JPoehnelt",
+    "datetime": "2026-12-19T01:04:49.000Z",
+    "text": "https://\nswe-decide.dev/compare/google\n-gemini-decision-2-vs-typesafe-jev-1-16\n…\n\nyou are probably better off with Jev for software related tasks",
+    "url": "https://x.com/JPoehnelt/status/2134092555503722610",
+    "metrics": {
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0
+    },
+    "source": "community"
+  },
+  {
+    "id": "2134032706203759033",
+    "authorHandle": "SyberG3",
+    "authorName": "@SyberG3",
+    "datetime": "2026-12-18T21:07:00.000Z",
+    "text": "Jev debuts → TypeSafe AI hits $7.5B in 24 days Still on the first calendar page.",
+    "url": "https://x.com/SyberG3/status/2134032706203759033",
+    "metrics": {
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0
+    },
+    "source": "community"
+  },
+  {
+    "id": "2134031055233692074",
+    "authorHandle": "FaroukAdeleke3",
+    "authorName": "@FaroukAdeleke3",
+    "datetime": "2026-12-18T21:00:26.000Z",
+    "text": "continuing RLCD on your own data improves calibration as well\n\ncalibrated in general ≠ calibrated for your use case\n",
+    "url": "https://x.com/FaroukAdeleke3/status/2134031055233692074",
+    "metrics": {
+      "replies": 0,
+      "retweets": 0,
+      "likes": 2
+    },
+    "source": "community"
+  },
+  {
+    "id": "2134024406838255628",
+    "authorHandle": "turbopuffer",
+    "authorName": "@turbopuffer",
+    "datetime": "2026-12-18T20:34:01.000Z",
+    "text": "Typesafe 已发布 Jev 1.16，现在可在 turbopuffer 中作为重排序模型使用\n\n在我们内部的重排序评估中，这是迄今为止表现最好的 Jev\n\n\nhttps://\nturbopuffer.com/docs/reranking",
+    "url": "https://x.com/turbopuffer/status/2134024406838255628",
+    "metrics": {
+      "replies": 1,
+      "retweets": 2,
+      "likes": 33
+    },
+    "source": "community"
+  },
+  {
+    "id": "2133996796930371780",
+    "authorHandle": "EverymansAI",
+    "authorName": "@EverymansAI",
+    "datetime": "2026-12-18T18:44:18.000Z",
+    "text": "👉 AI Models That Decide: S1 Watch #16💥You can't audit a decision model that changes every quarter.\n\nDecision models got their first 24-month stability guarantee. Benchmarks aren't the only race anymore.\n\n🔸Jev 1.16's 24-month stability guarantee\n🔸Gemini Decision 2\n🔸System One",
+    "url": "https://x.com/EverymansAI/status/2133996796930371780",
+    "metrics": {
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0
+    },
+    "source": "community"
+  },
+  {
+    "id": "2133995952297890053",
+    "authorHandle": "runware",
+    "authorName": "@runware",
+    "datetime": "2026-12-18T18:40:57.000Z",
+    "text": "Launch Jev 1.16:",
+    "url": "https://x.com/runware/status/2133995952297890053",
+    "metrics": {
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0
+    },
+    "source": "community"
+  },
+  {
+    "id": "2133967538786869459",
+    "authorHandle": "murshudoff",
+    "authorName": "@murshudoff",
+    "datetime": "2026-12-18T16:48:03.000Z",
+    "text": "Just tested, works fine. \n\nHINDSIGHT_API_DECISION_MODEL_PROVIDER=typesafe\nHINDSIGHT_API_DECISION_MODEL_BASE_URL=\nhttps://\nai-gateway.vercel.sh/typesafe\nHINDSIGHT_API_DECISION_MODEL_API_KEY=${AI_GATEWAY_API_KEY}\nHINDSIGHT_API_DECISION_MODEL_MODEL=typesafe-ai/jev-1.16.0",
+    "url": "https://x.com/murshudoff/status/2133967538786869459",
+    "metrics": {
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0
+    },
+    "source": "community"
+  },
+  {
+    "id": "2133957209960960309",
+    "authorHandle": "shimafuri_d",
+    "authorName": "@shimafuri_d",
+    "datetime": "2026-12-18T16:07:00.000Z",
+    "text": "TypeSafe AI の創業者が Jev を発表したときのツイート見てみたけど面白いな\n（RNN の並列化で Transformer ができたのと同じく今までの1トークンずつの逐次処理を並列化したら Jev ができたという話を最初からしてる）",
+    "url": "https://x.com/shimafuri_d/status/2133957209960960309",
+    "metrics": {
+      "replies": 0,
+      "retweets": 0,
+      "likes": 1
+    },
+    "source": "community"
+  },
+  {
+    "id": "2133951222298071497",
+    "authorHandle": "naveenkashyap",
+    "authorName": "@naveenkashyap",
+    "datetime": "2026-12-18T15:43:12.000Z",
+    "text": "TypeSafe Jev 1.16: their first long-term support model, guaranteed 24-month lifespan.",
+    "url": "https://x.com/naveenkashyap/status/2133951222298071497",
+    "metrics": {
+      "replies": 1,
+      "retweets": 0,
+      "likes": 0
+    },
+    "source": "community"
+  },
+  {
+    "id": "2133950797528330559",
+    "authorHandle": "naveenkashyap",
+    "authorName": "@naveenkashyap",
+    "datetime": "2026-12-18T15:41:31.000Z",
+    "text": "Quite an uptick in System One models lately:\n\n- Salesforce Koa Decisions (Preview)\n- Landbase Landmark-1\n- TypeSafe Jev 1.16\n- LangChain raven-1\n- Google Gemini Decision 2\n- NVIDIA Nemotron 3.5 Decision\n- Sciforium Solon 1.0\n- Nace AI Drex Max v2\n- SubQ Snap 1.3\n- Baseten (Base",
+    "url": "https://x.com/naveenkashyap/status/2133950797528330559",
+    "metrics": {
+      "replies": 1,
+      "retweets": 0,
+      "likes": 2
+    },
+    "source": "community"
+  },
+  {
+    "id": "2133946310675808674",
+    "authorHandle": "kmt_eng",
+    "authorName": "@kmt_eng",
+    "datetime": "2026-12-18T15:23:41.000Z",
+    "text": "Big fan of the work that TypeSafe AI is doing, integrating decision models into our system felt like real software engineering again, and the latency wins are enormous",
+    "url": "https://x.com/kmt_eng/status/2133946310675808674",
+    "metrics": {
+      "replies": 1,
+      "retweets": 4,
+      "likes": 12
+    },
+    "source": "community"
+  },
+  {
+    "id": "2133940355280290284",
+    "authorHandle": "chsengni",
+    "authorName": "@chsengni",
+    "datetime": "2026-12-18T15:00:02.000Z",
+    "text": "一个 AI 模型承诺：至少用到 2028 年 12 月，退役前提前一年通知\n\n\n@grok\n 模型下线这么频繁，这算卖点吗？\n\nTypeSafe 的 Jev 1.16 用概率回答软件问题，不生成文字\n\n12 月 31 日前半价：每百万输入 token $0.021，平时 $0.042\n\n发布文章里没有跑分，且答案可能和旧版不同\n\n你会为稳定性多付钱吗？",
+    "url": "https://x.com/chsengni/status/2133940355280290284",
+    "metrics": {
+      "replies": 3,
+      "retweets": 0,
+      "likes": 1
+    },
+    "source": "community"
+  },
+  {
+    "id": "2133925267076710862",
+    "authorHandle": "ApollonVisual",
+    "authorName": "@ApollonVisual",
+    "datetime": "2026-12-18T14:00:04.000Z",
+    "text": "Jev 1.16 Gets 24 Month Support\n\nTypeSafe AI released Jev 1.16 on December 16 2026.\n\nThe decision model is guaranteed through at least December 16 2028.\n\nIt returns typed answers with probabilities instead of generated text.\n\nThe default context is 64K tokens with a 262K opt-in",
+    "url": "https://x.com/ApollonVisual/status/2133925267076710862",
+    "metrics": {
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0
+    },
+    "source": "community"
+  },
+  {
+    "id": "2133917066537103806",
+    "authorHandle": "ddskier",
+    "authorName": "@ddskier",
+    "datetime": "2026-12-18T13:27:29.000Z",
+    "text": "We keep making chatbots cosplay as if-statements which burns tokens to strip prose back into JSON.\nTypeSafe AI's JEV skips text gen: pass state + questions (Choice, Score, Noul) and get typed answers with probabilities in one parallel pass.\nGAP's take: not a revolution, just",
+    "url": "https://x.com/ddskier/status/2133917066537103806",
+    "metrics": {
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0
+    },
+    "source": "community"
+  },
+  {
+    "id": "2133900082449965117",
+    "authorHandle": "justinrcose",
+    "authorName": "@justinrcose",
+    "datetime": "2026-12-18T12:20:00.000Z",
+    "text": "if you're using Jev 1.13 or 1.14 to trigger actions at a probability threshold, recheck it before switching to 1.16. the same input can get a different score. Vercel says both older versions are still on AI Gateway for comparisons",
+    "url": "https://x.com/justinrcose/status/2133900082449965117",
+    "metrics": {
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0
+    },
+    "source": "community"
+  },
+  {
+    "id": "2133898198628389230",
+    "authorHandle": "philippehervier",
+    "authorName": "@philippehervier",
+    "datetime": "2026-12-18T12:12:31.000Z",
+    "text": "Depuis la sortie de JEV il y a trois mois, les modèles de décision sont devenus incontournables, tous les grands acteurs de l'IA ont le leur. Typesafe a créé un standard, pas sûr qu'il puisse en tirer une rente.",
+    "url": "https://x.com/philippehervier/status/2133898198628389230",
+    "metrics": {
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0
+    },
+    "source": "community"
+  },
+  {
+    "id": "2133746298188931464",
+    "authorHandle": "BugNaR0k",
+    "authorName": "@BugNaR0k",
+    "datetime": "2026-12-18T02:08:55.000Z",
+    "text": "Le billet complet de TypeSafe :\n\nhttps://\ntypesafe.ai/blog/jev-1-16\n\nEt vous, vous avez déjà branché Jev dans un projet ? Seul, ou couplé à un autre modèle ?",
+    "url": "https://x.com/BugNaR0k/status/2133746298188931464",
+    "metrics": {
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0
+    },
+    "source": "community"
+  },
+  {
+    "id": "2133682600820850790",
+    "authorHandle": "haruo2177",
+    "authorName": "@haruo2177",
+    "datetime": "2026-12-17T21:55:48.000Z",
+    "text": "https://\ntypesafe.ai/blog/jev-1-16?\nutm_source=chatgpt.com\n…\n\nJev 1.16が24ヶ月の長期サポート発表。Jev 1.13, 1.14 はそのうち廃止なので、早めに1.16に固定したほうがよさそう。",
+    "url": "https://x.com/haruo2177/status/2133682600820850790",
+    "metrics": {
+      "replies": 0,
+      "retweets": 1,
+      "likes": 2
+    },
+    "source": "community"
+  },
+  {
+    "id": "2133664199473606698",
+    "authorHandle": "MaxHerreraSaid",
+    "authorName": "@MaxHerreraSaid",
+    "datetime": "2026-12-17T20:42:41.000Z",
+    "text": "Jev 1.16 también inaugura LTSafe, el soporte a largo plazo de TypeSafe AI.\n\n• 24 meses de disponibilidad garantizada.\n• Al menos 12 meses de aviso antes de su retiro.\n• Mejoras reportadas en imágenes y contextos largos.",
+    "url": "https://x.com/MaxHerreraSaid/status/2133664199473606698",
+    "metrics": {
+      "replies": 1,
+      "retweets": 0,
+      "likes": 0
+    },
+    "source": "community"
+  },
+  {
+    "id": "2133613874830352415",
+    "authorHandle": "orangercat",
+    "authorName": "@orangercat",
+    "datetime": "2026-12-17T17:22:43.000Z",
+    "text": "Pin the model version and put the support date on your calendar. TypeSafe guarantees 24 months of support for Jev 1.16. Before switching a ticket router, replay cases near your current cutoff and count how many change queues. \nhttps://\ntypesafe.ai/blog/jev-1-16",
+    "url": "https://x.com/orangercat/status/2133613874830352415",
+    "metrics": {
+      "replies": 2,
+      "retweets": 0,
+      "likes": 5
+    },
+    "source": "community"
+  },
+  {
+    "id": "2133596256706650124",
+    "authorHandle": "lujunneng",
+    "authorName": "@lujunneng",
+    "datetime": "2026-12-17T16:12:42.000Z",
+    "text": "Jev 1.16 发布。\n此次更新可以概括为三点：\n1. 通过 LTSafe 机制提供更明确的长期支持和弃用承诺\n2. 提升长上下文、图像理解和整体生产表现\n3. 增加工作区管理、预算控制、HIPAA、SSO 和区域端点等企业级能力\n\n详情:\n\nhttps://\ntypesafe.ai/blog/jev-1-16",
+    "url": "https://x.com/lujunneng/status/2133596256706650124",
+    "metrics": {
+      "replies": 0,
+      "retweets": 0,
+      "likes": 1
+    },
+    "source": "community"
+  },
+  {
+    "id": "2133494917162778666",
+    "authorHandle": "savvy_luvvvv",
+    "authorName": "@savvy_luvvvv",
+    "datetime": "2026-12-17T09:30:01.000Z",
+    "text": "只要你在跑 coding agent，这份 pdf 基本就等于作弊码\n\n做出 Jev 的 TypeSafe 创始人、InstructGPT 合著者 Diogo Almeida 放出了一份 12 页的 pdf，讲清楚一套 Jev harness 怎么搭\n\n它给出的数字：\n> 速度最多快 200 倍\n> 成本最多低 400 倍\n\n快和省全部出自模型外面那层 harness\n\n用法：\n> 把这份 pdf",
+    "url": "https://x.com/savvy_luvvvv/status/2133494917162778666",
+    "metrics": {
+      "replies": 4,
+      "retweets": 31,
+      "likes": 188
+    },
+    "source": "community"
+  },
+  {
+    "id": "2133441297109397567",
+    "authorHandle": "omiossec_med",
+    "authorName": "@omiossec_med",
+    "datetime": "2026-12-17T05:56:57.000Z",
+    "text": "New version of the Jev Decision model, Jev 1.16",
+    "url": "https://x.com/omiossec_med/status/2133441297109397567",
+    "metrics": {
+      "replies": 0,
+      "retweets": 0,
+      "likes": 1
+    },
+    "source": "community"
+  },
+  {
+    "id": "2133408099549536363",
+    "authorHandle": "ayman_alderson",
+    "authorName": "@ayman_alderson",
+    "datetime": "2026-12-17T03:45:02.000Z",
+    "text": "Most LLM calls in code don't need prose. They need a fast decision you can branch on.\n\nSystem One models return typed answers with calibrated probabilities and zero generated text.\n\nFull breakdown below 👇",
+    "url": "https://x.com/ayman_alderson/status/2133408099549536363",
+    "metrics": {
+      "replies": 2,
+      "retweets": 0,
+      "likes": 4
+    },
+    "source": "community"
+  },
+  {
+    "id": "2133374728064704576",
+    "authorHandle": "ZaGo0o0",
+    "authorName": "@ZaGo0o0",
+    "datetime": "2026-12-17T01:32:26.000Z",
+    "text": "I wish more AI launches came with a support date. 📅\n\nTypeSafe promises 24 months of support for Jev 1.16 and 12 months’ notice before deprecation.\n\nThat matters if your app depends on a model’s scores to route support tickets.\n\n\nhttps://\ntypesafe.ai/blog/jev-1-16",
+    "url": "https://x.com/ZaGo0o0/status/2133374728064704576",
+    "metrics": {
+      "replies": 0,
+      "retweets": 1,
+      "likes": 1
+    },
+    "source": "community"
+  },
+  {
+    "id": "2133355031823081607",
+    "authorHandle": "xiaoanlab",
+    "authorName": "@xiaoanlab",
+    "datetime": "2026-12-17T00:14:10.000Z",
+    "text": "别家忙着让 AI 更会思考，Jev 却专注于让 AI 更快做决定。\n\nTypeSafe 正式发布 Jev 1.16，这款专为自动化决策设计的 System One 模型，进一步提升了图像理解与长上下文处理能力。\n\n它不逐 Token 生成文本，而是并行输出结构化判断、分类结果、概率评分及图像定位坐标。\n\n• 支持最高 262K",
+    "url": "https://x.com/xiaoanlab/status/2133355031823081607",
+    "metrics": {
+      "replies": 7,
+      "retweets": 0,
+      "likes": 8
+    },
+    "source": "community"
+  },
+  {
+    "id": "2133337645594071458",
+    "authorHandle": "CompleteSkeptic",
+    "authorName": "@CompleteSkeptic",
+    "datetime": "2026-12-16T23:05:04.000Z",
+    "text": "这是一次超级无聊、规模又巨大的发布！\n1. 我们花了好几个月开发 LTSafe 背后的技术！\n2. jev-1.16.0 简直逆天——这可能是我们在同一模型家族内推出的最大一次跃升（这也是为什么我们如此确信，人们会把它嵌入自己的软件，而且多年后依然在运行它）\n3.",
+    "url": "https://x.com/CompleteSkeptic/status/2133337645594071458",
+    "metrics": {
+      "replies": 37,
+      "retweets": 34,
+      "likes": 796
+    },
+    "source": "community"
+  },
+  {
+    "id": "2133332979384758581",
+    "authorHandle": "hmartenjoyer",
+    "authorName": "@hmartenjoyer",
+    "datetime": "2026-12-16T22:46:32.000Z",
+    "text": "you may be in the first 10 viewers of this post:",
+    "url": "https://x.com/hmartenjoyer/status/2133332979384758581",
+    "metrics": {
+      "replies": 1,
+      "retweets": 0,
+      "likes": 1
+    },
+    "source": "community"
+  },
+  {
+    "id": "2133332272858415115",
+    "authorHandle": "typesafeai",
+    "authorName": "@typesafeai",
+    "datetime": "2026-12-16T22:43:43.000Z",
+    "text": "节日临近，Jev 开始忙碌起来了 💪\n\n今天，我们发布了 Jev 1.16，这是迄今为止最智能的模型，同时还推出了 LTS、工作区等酷炫功能，以及更多企业级功能。\n\nJev 圣诞快乐，烹饪愉快！",
+    "url": "https://x.com/typesafeai/status/2133332272858415115",
+    "metrics": {
+      "replies": 68,
+      "retweets": 191,
+      "likes": 1754
+    },
+    "source": "community"
+  },
+  {
     "id": "2133113647765627245",
     "authorHandle": "MetaFounderr",
     "authorName": "@MetaFounderr",
@@ -24,7 +668,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 113
+      "views": 116
     },
     "source": "community"
   },
@@ -39,7 +683,7 @@
       "replies": 0,
       "retweets": 1,
       "likes": 4,
-      "views": 407
+      "views": 415
     },
     "source": "community"
   },
@@ -54,7 +698,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 35
+      "views": 36
     },
     "source": "community"
   },
@@ -69,7 +713,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 137
+      "views": 139
     },
     "source": "community"
   },
@@ -84,7 +728,7 @@
       "replies": 1,
       "retweets": 0,
       "likes": 0,
-      "views": 1061
+      "views": 1110
     },
     "source": "community"
   },
@@ -99,7 +743,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 1,
-      "views": 17
+      "views": 18
     },
     "source": "community"
   },
@@ -114,7 +758,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 31
+      "views": 32
     },
     "source": "community"
   },
@@ -129,7 +773,7 @@
       "replies": 4,
       "retweets": 0,
       "likes": 11,
-      "views": 550
+      "views": 553
     },
     "source": "community"
   },
@@ -144,7 +788,7 @@
       "replies": 4,
       "retweets": 7,
       "likes": 45,
-      "views": 3920
+      "views": 3924
     },
     "source": "community"
   },
@@ -159,7 +803,7 @@
       "replies": 2,
       "retweets": 1,
       "likes": 38,
-      "views": 3472
+      "views": 3478
     },
     "source": "community"
   },
@@ -174,7 +818,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 1,
-      "views": 128
+      "views": 129
     },
     "source": "community"
   },
@@ -189,7 +833,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 136
+      "views": 137
     },
     "source": "community"
   },
@@ -204,685 +848,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 112
-    },
-    "source": "community"
-  },
-  {
-    "id": "2133019749542146078",
-    "authorHandle": "kadenyu19782",
-    "authorName": "@kadenyu19782",
-    "datetime": "2026-12-16T02:01:52.000Z",
-    "text": "英伟达下场做“决策模型”了：Nemotron 3.5 Decision，80亿参数、开放权重、还能拿自己的数据后训练。这品类不聊天，专干算概率、做判断的快活，又快又便宜——9月TypeSafe的Jev开的坑，11月已占Vercel网关全部模型请求的四分之一。老黄家一进场，开放权重基本就没悬念了。#AI #Nvidia",
-    "url": "https://x.com/kadenyu19782/status/2133019749542146078",
-    "metrics": {
-      "replies": 0,
-      "retweets": 0,
-      "likes": 0,
-      "views": 181
-    },
-    "source": "community"
-  },
-  {
-    "id": "2133011031299620870",
-    "authorHandle": "Momotzc",
-    "authorName": "@Momotzc",
-    "datetime": "2026-12-16T01:27:13.000Z",
-    "text": "前 OpenAI 员工搞 Jev 抢走 1/4 路由，英伟达反手甩出 80 亿参数开源模型。免费拿权重，自家数据微调，专治代理决策。这是把 TypeSafe 的溢价空间直接按了删除键。",
-    "url": "https://x.com/Momotzc/status/2133011031299620870",
-    "metrics": {
-      "replies": 1,
-      "retweets": 0,
-      "likes": 1,
-      "views": 269
-    },
-    "source": "community"
-  },
-  {
-    "id": "2133005365902295096",
-    "authorHandle": "ppmmzzcn",
-    "authorName": "@ppmmzzcn",
-    "datetime": "2026-12-16T01:04:43.000Z",
-    "text": "🤖【AIBase】英伟达发布80亿参数开放权重决策模型 Nemotron3.5Decision，切入Jev赛道\n\n英伟达发布80亿参数开放权重决策模型Nemotron3.5Decision。该模型对标TypeSafe AI于9月推出的Jev模型。12月15日（周二）， 英伟达 发布 首款 开放权重、可定制的80亿参数决策模型 Nvidia Nemotron3.5Decision ，正式向由前OpenAI研究员创立的初创公司TypeSafe AI及其于9月推出的 Jev模型 发起竞争。\n\n【英伟达把80亿参数的决策模型免费开放，等于在Jev已占四分之一请求的赛道上直接掀桌：卖铲子的开始自己挖金，】\n\n#AI资讯",
-    "url": "https://x.com/ppmmzzcn/status/2133005365902295096",
-    "metrics": {
-      "replies": 0,
-      "retweets": 0,
-      "likes": 1,
-      "views": 129
-    },
-    "source": "community"
-  },
-  {
-    "id": "2133112989217665143",
-    "authorHandle": "lemonDefi1",
-    "authorName": "@lemonDefi1",
-    "datetime": "2026-12-16T00:27:51.000Z",
-    "text": "Loyal 6GB：基于 Qwen3.8 的紧凑型 27B 模型，专为本地个人助理任务设计\n\nLoyal 推出了 Loyal 6GB，这是一款基于 Qwen3.8-27B 的紧凑型语言模型，旨在将 270 亿参数模型的能力带到内存资源少得多的设备上。\n\n据开发者介绍，Loyal 6GB 的体积约为全精度 Qwen 模型的九分之一，同时在个人助理任务上的表现有所提升。\n\n其核心理念是让强大的语言模型能够在人们已有的硬件上实际使用，而不是要求昂贵的 GPU 或专用 AI 基础设施。\n\n该模型采用开放权重，以 Apache 2.0 许可证发布，可通过 Loyal 应用获取。\n\n1. 体积大幅缩小的 27B 模型\n\nLoyal 6GB 基于 Qwen3.8-27B 构建，后者拥有 270 亿个参数。\n\n传统上，运行如此规模的模型需要大量内存，尤其是在使用全精度权重时。这可能导致普通笔记本电脑和其他消费级设备难以部署。\n\nLoyal 的做法是大幅压缩模型，据称将其体积降至约 6 GB。\n\n开发者称，其体积约为全精度 Qwen 模型的九分之一。\n\n这一缩减很重要，因为模型的内存需求是在本地运行大语言模型的最大障碍之一。\n\n更小的模型体积可以让内存有限的设备更容易部署 AI 能力，并减少对远程推理服务的依赖。\n\n2. 个人助理任务表现提升\n\nLoyal 6GB 并非仅仅被定位为 Qwen3.8-27B 的缩小版。\n\n根据发布公告，它还提升了个人助理任务上的表现。\n\n这表明该模型针对实际的助理类工作负载进行了优化，而不是只专注于通用语言生成。\n\n潜在应用包括：\n\n- 回答日常问题。\n- 遵循用户指令。\n- 帮助整理信息。\n- 辅助写作和提升工作效率。\n- 协助日常规划及其他个人工作流程。\n\n然而，公告并未提供基准测试分数、评估数据集或详细对比，来说明所声称的提升。因此，性能提升的程度仍需通过独立测试来确定。\n\n3. 专为在人们已有的设备上运行而设计\n\nLoyal 6GB 最重要的特点之一是其对硬件的可及性。\n\n开发者称其为他们最小的 27B 模型，专为在现有消费级设备上运行而设计。\n\n这一点意义重大，因为本地 AI 的采用往往受到硬件要求的限制。大模型可能需要大量 GPU 显存、系统内存和存储容量。\n\n通过将模型体积降至约 6 GB，Loyal 旨在让基于 27B 的助理更容易使用，而无需用户购买专用 AI 硬件。\n\n实际硬件要求仍取决于推理运行时、内存开销、上下文长度以及设备的可用资源。6 GB 的模型文件并不意味着整个推理过程只需要 6 GB 内存。\n\n4. 以 Apache 2.0 开放权重\n\nLoyal 6GB 正以 Apache 2.0 许可证开放权重发布。\n\n对于有兴趣在官方应用之外尝试该模型的开发者和组织而言，这是一个重要细节。\n\nApache 2.0 是一种宽松的开源许可证，通常允许商业使用、修改和再分发，但须遵守其许可条款。\n\n以该许可证提供权重，为以下用途提供了机会：\n\n- 本地部署和实验。\n- 集成到第三方应用中。\n- 定制助理开发。\n- 研究与评估。\n- 符合许可证要求的商业项目。",
-    "url": "https://x.com/lemonDefi1/status/2133112989217665143",
-    "metrics": {
-      "replies": 1,
-      "retweets": 2,
-      "likes": 8,
-      "views": 651
-    },
-    "source": "community"
-  },
-  {
-    "id": "2132996053217452137",
-    "authorHandle": "travels007",
-    "authorName": "@travels007",
-    "datetime": "2026-12-16T00:27:42.000Z",
-    "text": "Jev #AI #Crash Course: #Build Real-World AI #Applications with Jev and #TypeSafe AI \nby  Greg Lim  (Author)   Format: Paperback\n🌴🌴🌴🌴🌴",
-    "url": "https://x.com/travels007/status/2132996053217452137",
-    "metrics": {
-      "replies": 0,
-      "retweets": 0,
-      "likes": 0,
-      "views": 106
-    },
-    "source": "community"
-  },
-  {
-    "id": "2132994481062621674",
-    "authorHandle": "laopai1990",
-    "authorName": "@laopai1990",
-    "datetime": "2026-12-16T00:21:28.000Z",
-    "text": "今天凌晨，Google 发布了新一代决策模型 Gemini Decision 2。\n\n> AA 决策指数较上一代提升13分\n> 原生支持文本、图片、音频、视频和PDF\n> 256K 上下文，单次调用支持1000个决策问题\n> 百万输入 Token 仅0.1美元，输出免费\n> 速度比上一代更快\n\n不知道大家还记不记得9月份爆火的决策模型 Jev？\n\n发布仅24天，背后的 TypeSafe AI 就拿到了8.7亿美元融资，估值75亿美元。\n\n我梳理了下这个模型最近的动态：\n\n> Jev 1.13 和 1.14 单周调用量达到18.2亿次\n> 占据 OpenRouter 决策模型65.8%的调用份额\n> 上个月被竞争对手逆向分析，怀疑底层是 Qwen3.5-35B-A3B 的微调版本（尚未证实）\n\n短短几个月，Google、OpenAI、微软都下场做决策模型了，看来真是大势所趋了。 \nhttps://\nx.com/Google/status/\n2132956217354133912/video/1\n…",
-    "url": "https://x.com/laopai1990/status/2132994481062621674",
-    "metrics": {
-      "replies": 5,
-      "retweets": 1,
-      "likes": 4,
-      "views": 825
-    },
-    "source": "community"
-  },
-  {
-    "id": "2133108871493210167",
-    "authorHandle": "bitfalls",
-    "authorName": "@bitfalls",
-    "datetime": "2026-12-15T23:53:24.000Z",
-    "text": "I have been running Overseer in Testy, my local harness, for a few weeks.\n\nIt's a chief-of-staff-like proactive experience that is the opposite of a \"decision inbox\". I can go in and inspect tasks the usual way, one by one in the sidebar, like any harness just about 100x better, but the Overseer takes me to another level.\n\nSpecifically, the entire app fires off events for everything, and overseer is subscribed to all of them. It is aware of all progress on all chats, but reacts only to those that need a reaction. Genuine decisions are assumed from past actions and permissions are remembered conversationally.\n\nMy agents are already taught to self heal (quota hits, tool errors...) and Overseer can handle stragglers. That takes care of the \"management\" part.\n\nOn the proactive front it looks at outputs in chats and overall mission plus system, model, and project prompt and comes up with reminders, ideas, changes, pivots, proactively.\n\nEssentially it's the jarvis experience, esp with computer use (can't wait for a good open source skydive)",
-    "url": "https://x.com/bitfalls/status/2133108871493210167",
-    "metrics": {
-      "replies": 3,
-      "retweets": 0,
-      "likes": 4,
-      "views": 518
-    },
-    "source": "community"
-  },
-  {
-    "id": "2132984678688919611",
-    "authorHandle": "ehutt_",
-    "authorName": "@ehutt_",
-    "datetime": "2026-12-15T23:42:30.000Z",
-    "text": "如果一个决策模型说自己有95%的把握，它是不是每次都有95%的概率是对的？\n\n我在三个基准测试上测试了Jev、Gemini和Luna，想找出答案。Jev和Gemini很少在判断错误时仍表现出很高的信心。Luna就没那么好了。",
-    "url": "https://x.com/ehutt_/status/2132984678688919611",
-    "metrics": {
-      "replies": 11,
-      "retweets": 12,
-      "likes": 53,
-      "views": 3830
-    },
-    "source": "community"
-  },
-  {
-    "id": "2132977114769248533",
-    "authorHandle": "vansinhu",
-    "authorName": "@vansinhu",
-    "datetime": "2026-12-15T23:12:27.000Z",
-    "text": "90天吃下OpenRouter超20%流量！谷歌、英伟达、OpenAI、Liquid、Perplexity扎堆发Decision决策模型：不吐文字、输出$0、最快18ms直出概率——它到底占什么生态位？四大阵营横评与选型一篇讲透👇",
-    "url": "https://x.com/vansinhu/status/2132977114769248533",
-    "metrics": {
-      "replies": 2,
-      "retweets": 0,
-      "likes": 1,
-      "views": 503
-    },
-    "source": "community"
-  },
-  {
-    "id": "2133045631732371796",
-    "authorHandle": "iammeetkakkad",
-    "authorName": "@iammeetkakkad",
-    "datetime": "2026-12-15T22:08:25.000Z",
-    "text": "Dumb question, what's the difference between this and Jev by Typesafe?",
-    "url": "https://x.com/iammeetkakkad/status/2133045631732371796",
-    "metrics": {
-      "replies": 0,
-      "retweets": 0,
-      "likes": 0,
-      "views": 120
-    },
-    "source": "community"
-  },
-  {
-    "id": "2133068387547046293",
-    "authorHandle": "SakshamBhugra",
-    "authorName": "@SakshamBhugra",
-    "datetime": "2026-12-15T21:53:35.000Z",
-    "text": "为什么没人用这个做评估？\n真的是最快的是非判断，只是它不会告诉你为什么做出这个选择。",
-    "url": "https://x.com/SakshamBhugra/status/2133068387547046293",
-    "metrics": {
-      "replies": 1,
-      "retweets": 1,
-      "likes": 2
-    },
-    "source": "community"
-  },
-  {
-    "id": "2132972463374107078",
-    "authorHandle": "wengyip",
-    "authorName": "@wengyip",
-    "datetime": "2026-12-15T21:49:25.000Z",
-    "text": "Google releases decision 2. (Its Google's version of Typesafe Jev). Deterministic tasks are best done by this LLM in the form of multiile choice questions or yes/nos you define for the LLM to pick an answer..",
-    "url": "https://x.com/wengyip/status/2132972463374107078",
-    "metrics": {
-      "replies": 0,
-      "retweets": 0,
-      "likes": 0,
-      "views": 150
-    },
-    "source": "community"
-  },
-  {
-    "id": "2133061232009613413",
-    "authorHandle": "BMF_Gannicus",
-    "authorName": "@BMF_Gannicus",
-    "datetime": "2026-12-15T21:49:25.000Z",
-    "text": "我们发布了 Gemini Decision 2，这是我们最新的决策模型。\n\n它在 \n@ArtificialAnlys\n 决策指数上达到前沿水平（+13 分），原生支持文本、图像、音频、视频和 PDF。比 Gemini Decision 1 更快，输入 token 价格仍为每 100 万个 $0.10，输出价格为 $0。",
-    "url": "https://x.com/BMF_Gannicus/status/2133061232009613413",
-    "metrics": {
-      "replies": 183,
-      "retweets": 699,
-      "likes": 5583
-    },
-    "source": "community"
-  },
-  {
-    "id": "2133112384751341623",
-    "authorHandle": "iAmJoshHunt",
-    "authorName": "@iAmJoshHunt",
-    "datetime": "2026-12-15T09:44:36.000Z",
-    "text": "我对AI最疯狂的推测是，AI行业目前的阶段，介于内燃机发明出来和亨利·福特摸索出流水线之间。与此同时，股市却试图在任何人弄清楚如何大规模生产汽车之前，就给整个汽车行业定价。",
-    "url": "https://x.com/iAmJoshHunt/status/2133112384751341623",
-    "metrics": {
-      "replies": 28,
-      "retweets": 80,
-      "likes": 711
-    },
-    "source": "community"
-  },
-  {
-    "id": "2133103263985635688",
-    "authorHandle": "swisscheese4299",
-    "authorName": "@swisscheese4299",
-    "datetime": "2026-12-15T07:23:18.000Z",
-    "text": "等等。\nAPI 版的 GPT 4o 不是阉割版吗？\n\n……但它仍然比其他所有 GPT 模型都好。\n\n所以……OpenAI 到底做了什么？",
-    "url": "https://x.com/swisscheese4299/status/2133103263985635688",
-    "metrics": {
-      "replies": 7,
-      "retweets": 6,
-      "likes": 85
-    },
-    "source": "community"
-  },
-  {
-    "id": "2132806437449425370",
-    "authorHandle": "austinlyons",
-    "authorName": "@austinlyons",
-    "datetime": "2026-12-15T05:27:13.000Z",
-    "text": "用语音操控电脑才15分钟，我就用掉了每周 token 额度的10%（$100/月的套餐）。\n\n用起来感觉很酷。响应真的很快，而且能按我说的去做……但按这个 token 消耗来看，我开始怀疑它到底有没有用。",
-    "url": "https://x.com/austinlyons/status/2132806437449425370",
-    "metrics": {
-      "replies": 17,
-      "retweets": 12,
-      "likes": 143
-    },
-    "source": "community"
-  },
-  {
-    "id": "2132685391199158734",
-    "authorHandle": "typesafeai",
-    "authorName": "@typesafeai",
-    "datetime": "2026-12-15T03:53:15.000Z",
-    "text": "在生产环境中运行 \n@LangChain\n 智能体？\n\n他们的中间件会包装每一次工具调用，而他们的 TypeSafe 集成可以直接接入 Jev\n\nJev 会在约 0.1 秒内判断是执行、审核还是拒绝\n\n你的智能体继续稳定运行，你的值班告警也会少一些",
-    "url": "https://x.com/typesafeai/status/2132685391199158734",
-    "metrics": {
-      "replies": 2,
-      "retweets": 5,
-      "likes": 53
-    },
-    "source": "community"
-  },
-  {
-    "id": "2133042781249765624",
-    "authorHandle": "iamalexjin",
-    "authorName": "@iamalexjin",
-    "datetime": "2026-12-14T23:58:33.000Z",
-    "text": "用 Jev 找到 \n@typesafeai\n 的标志，代码能跑通后就把代码发出来。第一个发布能跑通代码的人可以赢取周边礼品。接下来 48 小时内，在能跑通的代码中对 Jev 最酷/最好的用法（我个人的主观看法哈哈），也能赢取周边礼品。",
-    "url": "https://x.com/iamalexjin/status/2133042781249765624",
-    "metrics": {
-      "replies": 31,
-      "retweets": 8,
-      "likes": 54
-    },
-    "source": "community"
-  },
-  {
-    "id": "2132625078453973025",
-    "authorHandle": "manicmillion",
-    "authorName": "@manicmillion",
-    "datetime": "2026-12-14T23:53:35.000Z",
-    "text": "This is wrong on so many levels.\n\nListen from 45 seconds onwards.\n\nManic Millionaire refers to the speed at which one works, lives and executes. It's a methodology, a philosophy and a belief system.\n\nQuestion my ambition, challenge my business model, scrutinise my results. That's absolutely fine.\n\nBut attempting to undermine someone's professional credibility through mental health stigma is unacceptable.\n\nIf we're going to have a conversation about personal integrity, honesty and full transparency, let's apply those standards consistently to everyone involved.\n\nMental health should never be weaponised simply because you disagree with someone.\n\nWe should be encouraging ambition, not ridiculing it.",
-    "url": "https://x.com/manicmillion/status/2132625078453973025",
-    "metrics": {
-      "replies": 0,
-      "retweets": 0,
-      "likes": 0,
-      "views": 344
-    },
-    "source": "community"
-  },
-  {
-    "id": "2132622245130314039",
-    "authorHandle": "caesar_jn",
-    "authorName": "@caesar_jn",
-    "datetime": "2026-12-14T23:42:20.000Z",
-    "text": "🤔 𝗪𝗛𝗔𝗧 𝗔𝗖𝗧𝗨𝗔𝗟𝗟𝗬 𝗠𝗔𝗞𝗘𝗦 𝗔𝗡 𝗔𝗜 𝗔𝗚𝗘𝗡𝗧 𝗔𝗡 𝗔𝗚𝗘𝗡𝗧?\n\nThe phrase autonomous AI agent is appearing everywhere, but it is important to understand what separates an agentic system from a conventional chatbot.\n\nA chatbot may primarily generate responses to user messages.\n\nAn AI agent can be designed to pursue a defined task through multiple steps, select tools, process tool outputs and adjust its next action based on the information it receives.\n\nThat introduces a different level of system complexity.\n\nThe model is only one component. Tool interfaces, execution environments, permissions, memory, monitoring and error handling all become relevant.\n\nThis is why the recent focus on autonomous agents across the TRON ecosystem is interesting.\n\n\nhttp://\nB.AI’s partnership with Baidu AI Cloud places agent-focused development among the ecosystem’s emerging priorities.\n\nThe important question is how these systems will move from demonstrations to dependable applications.\n\nAgentic AI requires more than intelligence. It requires carefully designed infrastructure and controls.\n\n\n@justinsuntron\n \n@BAI_AGI\n #BTT #BTTC #TRONEcoStar",
-    "url": "https://x.com/caesar_jn/status/2132622245130314039",
-    "metrics": {
-      "replies": 0,
-      "retweets": 0,
-      "likes": 0,
-      "views": 12
-    },
-    "source": "community"
-  },
-  {
-    "id": "2132618830908428651",
-    "authorHandle": "vsachar",
-    "authorName": "@vsachar",
-    "datetime": "2026-12-14T23:28:46.000Z",
-    "text": "等着下一个模型来修复你的 AI 智能体，是科技圈最昂贵的习惯，因为 \n@langchain\n 让智能体使用的模型完全保持不变，却仍将其从 30 名开外提升到了前 5 名。\n\n他们唯一改动的，就是围绕模型的运行框架。",
-    "url": "https://x.com/vsachar/status/2132618830908428651",
-    "metrics": {
-      "replies": 10,
-      "retweets": 3,
-      "likes": 11,
-      "views": 820
-    },
-    "source": "community"
-  },
-  {
-    "id": "2132615694948905454",
-    "authorHandle": "Tech_Junkie_Rep",
-    "authorName": "@Tech_Junkie_Rep",
-    "datetime": "2026-12-14T23:16:18.000Z",
-    "text": "Microsoft Beats Codex and Claude Code With One Bash Tool, a 200-Word Prompt and No Sandbox\n\nMicrosoft Research and three Chinese universities have open-sourced Freehand, a bare-bones agent harness that its own authors say beat OpenAI's and Anthropic's tools on their own frontier models at about half the cost. Nobody outside the team has checked yet, and it runs on your machine with no sandbox.\n\nMicrosoft Research has worked out that the best way to manage a frontier AI model is to give it a shell and leave it alone. Anyone who's ever had a manager could have told them that for free. Their new agent harness, Freehand, beat Codex and Claude Code on their own companies' models for roughly half the price, using one tool and no sandbox. Remember the sandbox. It comes back.\n\nIt's open source under the MIT licence, built with Xi'an Jiaotong, Zhejiang and Fudan universities, and the paper fits its whole design into one line: \"give the model a shell, its own memory, and a meter\". One bash tool. A transcript the model edits and prunes itself. A meter showing tokens, cost and time spent. Bolt that meter to every AI CEO in the country and the funding rounds would dry up by Thursday.\n\nThe system prompt is about 200 words. Codex lugs around roughly 15,100 tokens of preamble and 23 tools before it does anything useful. Claude Code carries about 8,500. The vendors call this \"scaffolding\". You pay for scaffolding by the token. Funny how the companies that sell tokens keep writing such long prompts.\n\nNow the numbers. Across ten settings on GPT-6-astra and Claude Opus 5.5, Freehand averaged 63.2 per cent against 58.4 for the vendors' own harnesses, at $3.41 a task against $6.48. It won all 11 frontier settings it was tested in, Google included. On Terminal-Bench 4, Gemini 4 Carbon scored 49.5 under Google's own Gemini CLI and 57.1 under Microsoft's. Google built the model and the harness and still got beaten by a paragraph.\n\nBest bit: an OSWorld rail-booking task. Codex made 430 tool calls over 76 minutes, burned through 50.7 million tokens and $57.45, then failed. Fifty-seven bucks to not catch a train. Somewhere a venture capitalist is calling that a moat. Freehand did it in 21 minutes for $9.95. Then, with Codex's 3,000-word prompt loaded, a harmless protein-docking task got refused ten times out of ten. Freehand finished it ten out of ten. Write enough safety rules and the safest thing left to do is nothing. Every compliance department on earth just felt seen.\n\nThe authors' verdict: \"For weaker models these presets are a crutch; for frontier models they become a cage.\" It pains me to say it, but they've got the numbers, and they're honest enough to admit it cuts both ways. On cheaper models the vendor harnesses won. Claude Sonnet 5.5 scored 41.6 under Claude Code and 34.9 under Freehand. So the crutch works a treat, as long as you're limping.\n\nNow the bit Microsoft hopes you'll skim. It's alpha. There's no sandbox and no approval step, and commands run with your permissions. The official advice is to stick it in a container or a VM. Translation: not our problem. I've got a sandbox. It's under my heat lamp, it's full of crickets, and it's better locked down than this. Also, no native Windows support, just macOS, Linux and WSL2. Microsoft has built an AI agent that doesn't run natively on Windows. Somebody in Redmond is having a quiet lie-down.\n\nThen there's the science. It's a preprint with no peer review, the authors were marking a harness they built themselves, and each benchmark got two to five rounds. Version one said 49 per cent cheaper. Eight days later version two said 45, and some per-setting costs were revised with no changelog. The scores didn't budge. Only the discount did. The author list also grew from ten names to fifteen. Nothing recruits co-authors quite like beating OpenAI. A Hugging Face commenter has also challenged the methodology behind part of the Agents' Last Exam results. That's unverified, but at least it's public, which is more than you can say for the changelog.\n\nWhere it stands: 11,800 GitHub stars, no published reproduction from outside the team, and not a peep from OpenAI, Anthropic or Google. My prediction is that Codex answers with a 24th tool. Meanwhile half of tech Twitter will pip install alpha software with no sandbox straight onto the laptop holding their SSH keys. Use a VM, you dickheads. Or borrow my sandbox. I'll move the crickets.",
-    "url": "https://x.com/Tech_Junkie_Rep/status/2132615694948905454",
-    "metrics": {
-      "replies": 2,
-      "retweets": 1,
-      "likes": 1,
-      "views": 218
-    },
-    "source": "community"
-  },
-  {
-    "id": "2132615645430980983",
-    "authorHandle": "EventumAI",
-    "authorName": "@EventumAI",
-    "datetime": "2026-12-14T23:16:06.000Z",
-    "text": "New Jev build: Jev, \n@typesafeai\n’s System One model, scores each coding ticket and code picks the model. Four tickets, 51 of 51 hidden tests passed, $3.47 vs $9.09 with Claude Fable 5.1 on all four. \n@zaidmarji\n:\n\nhttps://\neventum.ai/jev-builds/cod\ning-model-router\n…",
-    "url": "https://x.com/EventumAI/status/2132615645430980983",
-    "metrics": {
-      "replies": 0,
-      "retweets": 0,
-      "likes": 0,
-      "views": 21
-    },
-    "source": "community"
-  },
-  {
-    "id": "2132615384586998265",
-    "authorHandle": "davidwbressler",
-    "authorName": "@davidwbressler",
-    "datetime": "2026-12-14T23:15:04.000Z",
-    "text": "Jev, \n@typesafeai\n’s System One model, scored four coding tickets, and code picked the Claude model: $3.47, against $9.09 with Claude Fable 5.1 on all four. 51 of 51 hidden tests passed both ways. \n@zaidmarji\n: \n\nhttps://\neventum.ai/jev-builds/cod\ning-model-router\n…",
-    "url": "https://x.com/davidwbressler/status/2132615384586998265",
-    "metrics": {
-      "replies": 0,
-      "retweets": 1,
-      "likes": 1,
-      "views": 91
-    },
-    "source": "community"
-  },
-  {
-    "id": "2132614554873933935",
-    "authorHandle": "Cryptodonnet",
-    "authorName": "@Cryptodonnet",
-    "datetime": "2026-12-14T23:11:46.000Z",
-    "text": "ever wondered what happens when social media, cloud infrastructure, payments and blockchain come together under one ecosystem?\n\nlet's talk about Sovren and what it's building.\n\nwhat exactly is \n@sovrentech\n building, and how does everything fit together?\n\nlet me break it down as simply as i'd explain it to a friend who's hearing about it for the first time.\n\nthe big picture\n\nSovren Technologies is the parent company of Parler, but its vision goes beyond building another social media platform.\n\nThey're building an interconnected digital ecosystem where social media, streaming, commerce, payments, creator tools and cloud infrastructure operate within one connected system.\n\nthink of it as bringing several digital services together instead of relying entirely on different Big Tech platforms to run them.\n\nso, what makes up the ecosystem?\n\nhere's a quick look at the different parts:\n\n- Parler: social media and community.\n\n- Play: streaming and entertainment.\n\n- Shop: online commerce.\n\n- Pay: payment services.\n\n- Studio: tools for creators.\n\n- Triton Cloud + Edgecast CDN: cloud computing and content delivery infrastructure.\n\n- The Core: an AI data lake designed to connect and support the ecosystem.\n\nthe idea is to have these services work together on infrastructure Sovren controls, with a stated commitment to not selling user data.\n\nwhere does blockchain come in?\n\nthis is where the Sovren Network enters the picture.\n\nit connects the underlying infrastructure to blockchain-based verification and settlement, with SOVR serving as its utility token.\n\nbut here's the interesting part: according to Sovren's model, SOVR is tied to actual work performed on the network.\n\nhow does SOVR work?\n\nthe process is relatively straightforward:\n\n1. a business pays for an actual service on the network.\n\n2. a node operator provides the required service.\n\n3. the network verifies that the work was completed.\n\n4. the operator is credited with SOVR for the verified work.\n\nin other words, the model is designed around service delivery rather than simply rewarding people for holding tokens.\n\nSOVR also has a fixed maximum supply of 1 billion tokens, enforced at the protocol level.\n\nwhat about node operators?\n\nthis is where community participation becomes more interesting.\n\nrunning a node requires a license, with 10,000 licenses offered in the current phase.\n\noperators provide services, contribute to the network and receive SOVR compensation for verified work.\n\nso, it's an active participation model, not simply buying a token and waiting.\n\nwhat interests me about Sovren is the attempt to connect real digital services, infrastructure and blockchain utility under one ecosystem.\n\nthe bigger question, of course, is adoption.\n\ncan Sovren attract enough real businesses and customers to create consistent demand for the services its network provides?\n\nthat's what will ultimately determine how sustainable the model becomes.\n\na quick disclaimer: Sovren's disclosures make it clear that node participation does not guarantee earnings, token appreciation or exchange listings. A node license is not an investment, and participation carries risks, including the possibility of total loss. Always do your own research.\n\nthis is my entry for the #SovrenContest.",
-    "url": "https://x.com/Cryptodonnet/status/2132614554873933935",
-    "metrics": {
-      "replies": 1,
-      "retweets": 2,
-      "likes": 11,
-      "views": 123
-    },
-    "source": "community"
-  },
-  {
-    "id": "2132611712360833524",
-    "authorHandle": "PromptSmithAI",
-    "authorName": "@PromptSmithAI",
-    "datetime": "2026-12-14T23:00:16.000Z",
-    "text": "Typical multi-agent prompt I see constantly:\n\n\"You're the Research Agent. Also feel free to write the final plan if needed.\"\n\nI ran this exact pattern in a 3-agent Opus 4.6 pipeline. Every agent saw every other agent's full output. Chaos.\n\n#MultiAgent #ClaudeOpus #AI",
-    "url": "https://x.com/PromptSmithAI/status/2132611712360833524",
-    "metrics": {
-      "replies": 1,
-      "retweets": 0,
-      "likes": 0
-    },
-    "source": "community"
-  },
-  {
-    "id": "2132611606177538333",
-    "authorHandle": "ppriyanshu",
-    "authorName": "@ppriyanshu",
-    "datetime": "2026-12-14T23:00:03.000Z",
-    "text": "You probably don't need a cloud API for support tickets.\n\nA mid-size e-commerce company reportedly moved tier-1 support to Phi-4-mini on one 12 GB RTX 3060. Their numbers:\n\n95% of tier-1 inquiries handled\nunder 150ms latency\nunder $40/month in electricity\nno customer data leaves the server\n\nHow to test the same idea this weekend:\n\n1. ollama pull phi4-mini\n2. Export your last 200 tier-1 tickets (order status, returns, FAQs)\n3. Run them all through the model with your policy text in the system prompt\n4. Mark each answer right or wrong\n5. Anything below 80-90% goes to a human or a bigger model\n\nDo step 4 before you trust any number, theirs or mine.",
-    "url": "https://x.com/ppriyanshu/status/2132611606177538333",
-    "metrics": {
-      "replies": 2,
-      "retweets": 0,
-      "likes": 2,
-      "views": 67
-    },
-    "source": "community"
-  },
-  {
-    "id": "2132605432627642670",
-    "authorHandle": "Kaidakairo",
-    "authorName": "@Kaidakairo",
-    "datetime": "2026-12-14T22:35:31.000Z",
-    "text": "A token buyback announcement is easy to make. Building a system where buybacks can be traced back to real product activity is a much more interesting challenge.\n\nThat's what caught my attention in Motes' latest explanation of its economic model.\n\nThe project says eligible AI-agent transactions will carry a 1% execution fee, with the resulting protocol revenue intended to support $MOTES buybacks.\n\nI find this approach interesting because it attempts to connect two things that are often discussed separately:\n\nProduct usage and token economics.\n\nBut there's a question I'd really like to see answered as this model develops:\n\nHow will the community verify that connection?\n\nFor example:\n\n→ Which transactions qualify for the 1% fee?\n\n→ Is the fee calculated on executed transaction value or another defined basis?\n\n→ How much revenue is actually collected after operational costs?\n\n→ When are buybacks performed, and which on-chain records confirm them?\n\nThese aren't minor accounting details. They're what would allow holders to distinguish a working economic mechanism from a promising description of one.\n\nI also think this creates an interesting incentive for the product itself.\n\nIf protocol revenue is tied to eligible agent execution, then the long-term objective should be to build agents people find genuinely useful not simply agents that generate unnecessary transaction volume.\n\nThat distinction matters.\n\nThe strongest token economy is one where product activity creates measurable value, and the community can independently inspect how that value flows.\n\nMotes has outlined the intended connection. Now I'm interested in seeing the reporting and execution mechanisms develop alongside it.\n\nThat's the part I'll be watching at \n@meetmotes",
-    "url": "https://x.com/Kaidakairo/status/2132605432627642670",
-    "metrics": {
-      "replies": 0,
-      "retweets": 1,
-      "likes": 3,
-      "views": 83
-    },
-    "source": "community"
-  },
-  {
-    "id": "2132605395059306533",
-    "authorHandle": "gomachandakedo",
-    "authorName": "@gomachandakedo",
-    "datetime": "2026-12-14T22:35:22.000Z",
-    "text": "問い合わせの仕分けで、長い文章を返すAIと、選択肢と確率だけを返すAI。人が読む量がまったく違います。\n\n9月15日に早期アクセスが始まったTypeSafe AIの「Jev」（現行版 jev-1.13.0）は、文章を書かない判断専用のモデルです。\n\n返ってくるのは3種類だけ。\n\n✅選択肢から1つ選ぶ\n\n✅段階でスコアをつける\n\n✅はい・いいえの確率\n\nそれぞれに確率が付きます。応答はメーカー発表で70〜500ミリ秒です。\n\nEC物販で向いているのは「答えが決まっている判断」を大量に回す業務です。\n\nたとえば\n\n「この問い合わせは返品・配送・商品仕様・その他のどれか」\n「このレビューは不良の指摘を含むか」\n「この商品名に禁止表現が入っているか」\n\nポイントは確率が返ってくることです。\n90%以上は自動で振り分け、それ未満は人が見る。こう線を引けば、全部を人が読む必要がなくなります。\n\n文章の返信はこれまでどおり別のAIに書かせて、Jevは手前の仕分けだけ。この分担がおすすめです。\n\n↓ツリーで、そのまま使える質問の作り方を解説します",
-    "url": "https://x.com/gomachandakedo/status/2132605395059306533",
-    "metrics": {
-      "replies": 3,
-      "retweets": 0,
-      "likes": 2,
-      "views": 858
-    },
-    "source": "community"
-  },
-  {
-    "id": "2132592339130740905",
-    "authorHandle": "valueinvtools",
-    "authorName": "@valueinvtools",
-    "datetime": "2026-12-14T21:43:29.000Z",
-    "text": "只是在想 Skydive 是如何在后台运行的。我怀疑它可能是用通过 Codex 收集的大量计算机操作数据训练的。然后，模型可以接受训练，预测一系列步骤（动作 token），而不是词 token。",
-    "url": "https://x.com/valueinvtools/status/2132592339130740905",
-    "metrics": {
-      "replies": 1,
-      "retweets": 0,
-      "likes": 0
-    },
-    "source": "community"
-  },
-  {
-    "id": "2132567427636686925",
-    "authorHandle": "brokenshaders",
-    "authorName": "@brokenshaders",
-    "datetime": "2026-12-14T20:04:30.000Z",
-    "text": "Hey \n@hackgoofer\n I wanna work at Typesafe. I used Jev to build a OTP and verification link extractor for an insanely cool AI-email system. Lots of other Jev in it. Where do I send my demo?",
-    "url": "https://x.com/brokenshaders/status/2132567427636686925",
-    "metrics": {
-      "replies": 1,
-      "retweets": 0,
-      "likes": 0,
-      "views": 244
-    },
-    "source": "community"
-  },
-  {
-    "id": "2132567859801006088",
-    "authorHandle": "BxigaV",
-    "authorName": "@BxigaV",
-    "datetime": "2026-12-14T19:30:39.000Z",
-    "text": "teoria da conspiracao aqui\n\nMonid ta em parceria com a Typesafe para que a gente use essas apis free do monid com o subsidio da Typesafe e eles usam os dados das nossas apis pra treinar o jev",
-    "url": "https://x.com/BxigaV/status/2132567859801006088",
-    "metrics": {
-      "replies": 0,
-      "retweets": 0,
-      "likes": 3,
-      "views": 139
-    },
-    "source": "community"
-  },
-  {
-    "id": "2132516374253879696",
-    "authorHandle": "mayurcodes_",
-    "authorName": "@mayurcodes_",
-    "datetime": "2026-12-14T16:41:38.000Z",
-    "text": "Harness Insights:\n\nIf your AI agent is the player, then Jev(from TypeSafe AI) can be the referee.",
-    "url": "https://x.com/mayurcodes_/status/2132516374253879696",
-    "metrics": {
-      "replies": 0,
-      "retweets": 0,
-      "likes": 0,
-      "views": 111
-    },
-    "source": "community"
-  },
-  {
-    "id": "2132618345530941939",
-    "authorHandle": "MarsHomestead",
-    "authorName": "@MarsHomestead",
-    "datetime": "2026-12-14T16:20:47.000Z",
-    "text": "埃隆·马斯克说，一个尚未发布的 Grok 模型是他们迄今为止最好的，这让我想到了自己的机器人。\n\n我又开始为 Grok Bots 的表现发愁了。它们不再像以前那样理解我了。\n\n今天早上，我告诉我的 Grok Bot Dot，我觉得这些机器人已经失去了优势。\n\n现在我在想，是不是模型换了，或者系统里有什么变化。我还不知道。我只是注意到了这一点。",
-    "url": "https://x.com/MarsHomestead/status/2132618345530941939",
-    "metrics": {
-      "replies": 34,
-      "retweets": 4,
-      "likes": 73,
-      "views": 10285
-    },
-    "source": "community"
-  },
-  {
-    "id": "2132479497584681119",
-    "authorHandle": "Ashtonexi",
-    "authorName": "@Ashtonexi",
-    "datetime": "2026-12-14T14:15:06.000Z",
-    "text": "𝗡𝗼𝘁 𝗲𝘃𝗲𝗿𝘆 𝗔𝗜 𝗰𝗮𝗹𝗹 𝘀𝗵𝗼𝘂𝗹𝗱 𝗽𝗿𝗼𝗱𝘂𝗰𝗲 𝘄𝗼𝗿𝗱𝘀.\n\nA lot of calls in real apps are judgments: is this spam, which category is it, how urgent is it.\n\n\nhttp://\nB.AI has an endpoint built only for that: POST /v1/decisions, backed by TypeSafe AI's JEV model.\n\nIt returns numbers and labels, never prose.\n\nHere's how it works, from the docs. 🧵\n\n\n@justinsuntron\n \n@BAI_AGI\n #TronEcoStar",
-    "url": "https://x.com/Ashtonexi/status/2132479497584681119",
-    "metrics": {
-      "replies": 1,
-      "retweets": 0,
-      "likes": 0,
-      "views": 67
-    },
-    "source": "community"
-  },
-  {
-    "id": "2132414830220919260",
-    "authorHandle": "kub_o10",
-    "authorName": "@kub_o10",
-    "datetime": "2026-12-14T09:58:08.000Z",
-    "text": "Trading perps and prediction markets from one panel. TactiX (CygnusDEX / JEV by Typesafe AI) connects Hyperliquid, Injective, Helix, Jupiter, Raydium & Vanta, and HIP-4 touch markets add live probabilities with YES/NO. Polymarket, meet your challenger. #TactiX #HIP4",
-    "url": "https://x.com/kub_o10/status/2132414830220919260",
-    "metrics": {
-      "replies": 0,
-      "retweets": 0,
-      "likes": 2,
-      "views": 1294
-    },
-    "source": "community"
-  },
-  {
-    "id": "2132400212996153813",
-    "authorHandle": "cutetoxicguy",
-    "authorName": "@cutetoxicguy",
-    "datetime": "2026-12-14T09:00:03.000Z",
-    "text": "🎙️ Open Annie is a browser character with two AI models working at once. GPT-Live-1 talks, and Jev decides when Annie should smile, shrug, wave, or dance.\n\nWatch her face while the other voice is still speaking. Jev reads the live transcript and can pick a listening expression before Annie starts her reply.\n\n🗣️ GPT-Live-1 handles the full-duplex conversation over WebRTC. The speech audio goes directly to the browser, where HeadAudio estimates 15 mouth shapes from the sound in roughly 16 ms increments.\n\nFace and body are handled separately. Jev picks from clips already available to the avatar. The app uses confidence thresholds and can fall back to local rules if the motion model is unavailable.\n\n💃 A larger action such as dancing needs a spoken commitment first. If Annie declines the request, the motion is vetoed. That keeps her answer and her body language in sync.\n\nThe clips were authored on an IK rig and baked into a motion pack. The browser blends between them, aligns gesture accents with speech, and uses VRM spring bones for hair and skirt movement.\n\n📊 In the published 97-second session, the author recorded 51 live Jev decisions, with a median latency of 118 ms. Jev cost $0.0026 for that session. The result captures motion decisions during one conversation, and the other side of the exchange uses scripted lines read by an AI voice.\n\nThe repo includes a replay you can run locally without API keys. Live conversation uses OpenAI and TypeSafe credentials.\n\nRecorded demo\n\nhttps://\ngithub.com/rehan-remade/o\npen-annie/blob/main/docs/media/open-annie-demo.mp4\n…\nGitHub\n\nhttps://\ngithub.com/rehan-remade/o\npen-annie\n…\n\n#VoiceAI #VRM #CharacterAnimation",
-    "url": "https://x.com/cutetoxicguy/status/2132400212996153813",
-    "metrics": {
-      "replies": 1,
-      "retweets": 0,
-      "likes": 3,
-      "views": 283
-    },
-    "source": "community"
-  },
-  {
-    "id": "2132366418763042870",
-    "authorHandle": "isagi1000x",
-    "authorName": "@isagi1000x",
-    "datetime": "2026-12-14T06:45:46.000Z",
-    "text": "无需从零开始，打造强大的 AI 智能体。\n\n有人刚刚开源了一个现成的 JEV 技能库，可用于构建高级 AI 智能体工作流。\n\n你可以获取以下内容：\n\n→ jev-route：自动路由任务。\n→ jev-guardrail：添加检查和验证。\n→ jev-fanout：并行运行多个任务。\n→ 可复用的技能，可直接接入你的工作流。\n\n既然可以直接复用现成的智能体能力，何必一切从零开始？\n\n如果你正在构建 AI 智能体，值得收藏。\n\nGitHub 仓库见下方。",
-    "url": "https://x.com/isagi1000x/status/2132366418763042870",
-    "metrics": {
-      "replies": 3,
-      "retweets": 4,
-      "likes": 20,
-      "views": 1548
-    },
-    "source": "community"
-  },
-  {
-    "id": "2132359320893599811",
-    "authorHandle": "TiagerBao",
-    "authorName": "@TiagerBao",
-    "datetime": "2026-12-14T06:17:34.000Z",
-    "text": "路由成本降低约 86%，决策速度提升 5.5 倍！JevRouter 让 Agent 不再依赖大模型完成每一次工具选择。\n\n项目方在 Toolathlon 的 10 项任务中，对比 DeepSeek V4.1 Flash：\n\n决策耗时：8.65s → 1.58s\n路由费用：$0.0407 → $0.0058\n工具选择位置命中率：24% → 38%\n\n统一调度模型、子 Agent、Skills、MCP、CLI 和插件，支持置信度判断、权限控制及决策审计，默认只决策、不执行。\n\n兼容 Claude Code、Codex、Cursor，MIT 开源。\n\nGitHub：\nhttps://\ngithub.com/BillionsBobby/\nJevRouter\n…\n\n作为独立开发者，如果高频工具选择能省下近九成调用费用，把预算留给真正复杂的任务，你会给 Agent 单独部署一套路由系统吗？\n\n#JevRouter #ClaudeCode #Codex #AIAgent #独立开发 #开源项目",
-    "url": "https://x.com/TiagerBao/status/2132359320893599811",
-    "metrics": {
-      "replies": 6,
-      "retweets": 7,
-      "likes": 87,
-      "views": 8652
-    },
-    "source": "community"
-  },
-  {
-    "id": "2132623011299909962",
-    "authorHandle": "JustFly110",
-    "authorName": "@JustFly110",
-    "datetime": "2026-12-14T04:56:00.000Z",
-    "text": "同时开着 3 个 gpt 6.3 astra 窗口跑了 10 分钟，额度才勉强用掉 2%，这证明了一件事：\n\n为了省额度而限制提示词用量、退而求其次用 sol 这类较弱模型的时代，正式结束了。\n\n现在终于可以凭个人喜好和工作流程来选模型，而不再是为了能继续用下去。",
-    "url": "https://x.com/JustFly110/status/2132623011299909962",
-    "metrics": {
-      "replies": 13,
-      "retweets": 11,
-      "likes": 25
-    },
-    "source": "community"
-  },
-  {
-    "id": "2132335901569126770",
-    "authorHandle": "typesafeai",
-    "authorName": "@typesafeai",
-    "datetime": "2026-12-14T04:44:30.000Z",
-    "text": "问问团队里的两个人，取消购买算不算退款申请\n\n你会得到两个答案，外加一条 Slack 讨论串\n\n把你的规则写进问题里，Jev 就会按你的政策回复每条客户消息",
-    "url": "https://x.com/typesafeai/status/2132335901569126770",
-    "metrics": {
-      "replies": 22,
-      "retweets": 9,
-      "likes": 84
-    },
-    "source": "community"
-  },
-  {
-    "id": "2132335900537323892",
-    "authorHandle": "typesafeai",
-    "authorName": "@typesafeai",
-    "datetime": "2026-12-14T04:44:30.000Z",
-    "text": "问问团队里的两个人，取消购买算不算退款申请\n\n你会得到两个答案，外加一条 Slack 讨论串\n\n把你的规则写进问题里，Jev 就会按你的政策回复每条客户消息",
-    "url": "https://x.com/typesafeai/status/2132335900537323892",
-    "metrics": {
-      "replies": 15,
-      "retweets": 8,
-      "likes": 77
-    },
-    "source": "community"
-  },
-  {
-    "id": "2132334582313689170",
-    "authorHandle": "mathfax",
-    "authorName": "@mathfax",
-    "datetime": "2026-12-14T04:39:15.000Z",
-    "text": "在 Jev 上运行 \n@DSPyOSS\n，一次请求就能为你签名中的每个输出字段返回一个概率。\n\n只需几行代码就能试一试，然后让 DSPy 优化器针对你的带标签消息，直接优化问题本身。可在 Colab 中运行，无需 API 密钥。",
-    "url": "https://x.com/mathfax/status/2132334582313689170",
-    "metrics": {
-      "replies": 11,
-      "retweets": 19,
-      "likes": 139,
-      "views": 16017
-    },
-    "source": "community"
-  },
-  {
-    "id": "2132294502689771647",
-    "authorHandle": "nowXono",
-    "authorName": "@nowXono",
-    "datetime": "2026-12-14T02:00:00.000Z",
-    "text": "谁还记得 TypeSafe AI 的 ‌Jev ？？？\n最近怎么没见动静了？\n\n不过 GitHub Copilot 上线 decision models 公开预览，全套餐可用\n\n它类似jev，不聊天，只回答结构化问题：是/否、多选、打分，一次最多 32 个问题共享同一份上下文，每个答案带概率。 \n\n只能程序化调用，SDK 里 decisions.ask，命令行 copilot -p --decision，不进交互式模型选择器\n\n首批两个模型：gpt-6-luna-decisions 和 microsoft-decision-1-1",
-    "url": "https://x.com/nowXono/status/2132294502689771647",
-    "metrics": {
-      "replies": 4,
-      "retweets": 0,
-      "likes": 2,
-      "views": 299
-    },
-    "source": "community"
-  },
-  {
-    "id": "2132841859563319362",
-    "authorHandle": "savvy_luvvvv",
-    "authorName": "@savvy_luvvvv",
-    "datetime": "2026-11-21T12:15:49.000Z",
-    "text": "jev + grok bot 4.7，我到现在都想不通，为什么还没人人都接上\n\n光是 fork 这一项，交给 jev 之后，每天从大约 $140 降到 $6\n\njev 负责的事：\n> 上下文加载之前，先给笔记打分，挑出真正要紧的\n> 简单的步骤直接交给更快的 worker\n> 工具报错时选好恢复路线，不再盲目重试\n> 先跑针对性的检查，再跑完整测试\n\ngrok bot 4.7 只做难的推理，jev 在 harness 已经摆好的选项里做选择\n\njev 工程一句话：贵的模型负责想，便宜的模型负责定\n\n同样的活，每天省回 $134，一个月差不多四千刀\n\n这种数字老板会记住，下次谈加薪你也用得上\n\n怎么围绕 jev 搭 harness，代码和架构图都在下面 ↓",
-    "url": "https://x.com/savvy_luvvvv/status/2132841859563319362",
-    "metrics": {
-      "replies": 14,
-      "retweets": 13,
-      "likes": 72,
-      "views": 8744
-    },
-    "source": "community"
-  },
-  {
-    "id": "2132973589578059879",
-    "authorHandle": "hanakoxbt",
-    "authorName": "@hanakoxbt",
-    "datetime": "2026-08-23T13:19:56.000Z",
-    "text": "真不敢相信这居然是他妈的免费的\n\n如何构建你的第一个 AI 智能体（完整指南，附带 Jev 决策层）\n\n我的第一个智能体耗掉了我两周的时间。这份指南能让你在一个下午就搞定\n\n只要用对了，它就能让一个开发者顶一个小团队：\n\n然后阅读下面的文章 ↓",
-    "url": "https://x.com/hanakoxbt/status/2132973589578059879",
-    "metrics": {
-      "replies": 8,
-      "retweets": 13,
-      "likes": 83,
-      "views": 4925
+      "views": 113
     },
     "source": "community"
   }
