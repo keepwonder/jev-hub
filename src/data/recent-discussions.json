@@ -10,7 +10,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 126
+      "views": 129
     },
     "source": "community"
   },
@@ -39,7 +39,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 19
+      "views": 21
     },
     "source": "community"
   },
@@ -54,7 +54,7 @@
       "replies": 0,
       "retweets": 1,
       "likes": 0,
-      "views": 49
+      "views": 54
     },
     "source": "community"
   },
@@ -69,7 +69,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 19
+      "views": 20
     },
     "source": "community"
   },
@@ -84,7 +84,7 @@
       "replies": 1,
       "retweets": 1,
       "likes": 1,
-      "views": 251
+      "views": 284
     },
     "source": "community"
   },
@@ -113,7 +113,7 @@
       "replies": 3,
       "retweets": 2,
       "likes": 4,
-      "views": 351
+      "views": 373
     },
     "source": "community"
   },
@@ -127,7 +127,7 @@
     "metrics": {
       "replies": 2,
       "retweets": 4,
-      "likes": 12
+      "likes": 20
     },
     "source": "community"
   },
@@ -141,8 +141,8 @@
     "metrics": {
       "replies": 2,
       "retweets": 2,
-      "likes": 7,
-      "views": 1195
+      "likes": 9,
+      "views": 1417
     },
     "source": "community"
   },
@@ -157,7 +157,7 @@
       "replies": 1,
       "retweets": 4,
       "likes": 4,
-      "views": 3028
+      "views": 3814
     },
     "source": "community"
   },
@@ -166,13 +166,13 @@
     "authorHandle": "Oluwaphilemon1",
     "authorName": "@Oluwaphilemon1",
     "datetime": "2026-12-19T02:03:53.000Z",
-    "text": "Training a 35B-parameter AI model on a GPU with just 8GB of VRAM sounds almost impossible.\n\nBut Unsloth is pushing the hardware requirements much lower with its latest Qwen4 training optimisations.\n\nAccording to Unsloth, its updated training workflow makes Qwen4 fine-tuning up to 3× faster while reducing VRAM requirements by approximately 80%, without sacrificing accuracy in its reported tests.\n\nAnd there’s a free Google Colab notebook available to try it yourself.\n\nHow does it work?\n\nThe key is parameter-efficient fine-tuning using LoRA.\n\nInstead of updating all 35 billion parameters, LoRA introduces small trainable adapter matrices while keeping the original model weights frozen.\n\nThis dramatically reduces the amount of memory required for training.\n\nUnsloth combines this approach with memory-efficient training techniques and optimisations designed to make large models more accessible on consumer hardware.\n\nThe result is a workflow that can reportedly fine-tune Qwen4-35B using only 8GB of GPU memory.\n\nWhy is the 80% VRAM reduction important?\n\nTraditional fine-tuning can require substantial memory for model weights, gradients, optimiser states, and activations.\n\nReducing those requirements opens the door for people who don’t own expensive GPUs.\n\nAn 8GB graphics card could potentially be enough to customise a 35B-class model for specialised tasks, depending on the training configuration and available system memory.\n\nWhat about the 3× speed improvement?\n\nUnsloth also reports up to 3× faster training.\n\nThat means less waiting during fine-tuning experiments and potentially lower compute costs when adapting models for specific workflows.\n\nThe claimed zero accuracy loss is also worth highlighting, although it should be understood in the context of Unsloth’s tested configurations and benchmarks rather than as a guarantee for every dataset or training task.\n\nOne important clarification:\n\nThis does not mean all 35 billion parameters are being trained on an 8GB GPU.\n\nThe workflow uses LoRA-based fine-tuning, where the base model remains frozen and only a relatively small number of additional parameters are updated. System RAM, offloading, quantisation, and other memory optimisations may also be involved.\n\nThat distinction matters, but it doesn’t make the achievement any less interesting.\n\nTry it yourself:\n\nUnsloth has provided a free Colab notebook and documentation for getting started.\n\nThe barrier to experimenting with large-model fine-tuning continues to fall. You no longer necessarily need a multi-GPU workstation to adapt a powerful open-weight model to your own tasks.",
+    "text": "在显存仅有 8GB 的 GPU 上训练一个拥有 350 亿参数的 AI 模型，听起来几乎不可能。\n\n但 Unsloth 通过最新的 Qwen4 训练优化，大幅降低了硬件要求。\n\n据 Unsloth 介绍，其更新后的训练流程可将 Qwen4 微调速度提升至原来的 3 倍，同时将显存需求降低约 80%，而且在其报告的测试中没有牺牲准确率。\n\n此外，还有一个免费的 Google Colab 笔记本，你可以亲自试用。\n\n它是如何实现的？\n\n关键在于使用 LoRA 进行参数高效微调。\n\nLoRA 不会更新全部 350 亿个参数，而是在保持原始模型权重冻结的同时，引入小型可训练适配矩阵。\n\n这大幅减少了训练所需的内存。\n\nUnsloth 将这种方法与节省内存的训练技术相结合，并针对让大型模型更易于在消费级硬件上使用进行了优化。\n\n最终形成的训练流程据称只需 8GB 显存，就能微调 Qwen4-35B。\n\n显存需求降低 80% 为什么重要？\n\n传统微调可能需要大量内存来存储模型权重、梯度、优化器状态和激活值。\n\n降低这些需求，让没有昂贵 GPU 的人也能参与进来。\n\n根据训练配置和可用的系统内存，一块 8GB 显存的显卡可能就足以定制一个 350 亿参数级别的模型，使其适应特定任务。\n\n训练速度提升 3 倍又意味着什么？\n\nUnsloth 还报告称，训练速度最高可提升至原来的 3 倍。\n\n这意味着在微调实验中等待的时间更短，在为特定工作流程调整模型时，计算成本也可能更低。\n\n其声称的零准确率损失也值得关注，不过应将其理解为在 Unsloth 测试过的配置和基准测试条件下的结果，而不是对每个数据集或训练任务的保证。\n\n有一点需要特别澄清：\n\n这并不意味着全部 350 亿个参数都在一块 8GB 显存的 GPU 上训练。\n\n该流程采用基于 LoRA 的微调，基础模型保持冻结，只有相对少量的新增参数会得到更新。其中还可能涉及系统内存、卸载、量化及其他内存优化手段。\n\n这一区别很重要，但并不影响这项成果的吸引力。\n\n亲自试试：\n\nUnsloth 提供了免费的 Colab 笔记本和入门文档。\n\n尝试大模型微调的门槛正在不断降低。你不再一定需要一台多 GPU 工作站，就能将强大的开放权重模型调整为适合自己任务的模型。",
     "url": "https://x.com/Oluwaphilemon1/status/2134119619958886829",
     "metrics": {
       "replies": 0,
       "retweets": 2,
       "likes": 2,
-      "views": 330
+      "views": 367
     },
     "source": "community"
   },
@@ -186,8 +186,8 @@
     "metrics": {
       "replies": 1,
       "retweets": 0,
-      "likes": 22,
-      "views": 1490
+      "likes": 23,
+      "views": 1635
     },
     "source": "community"
   },
@@ -201,8 +201,8 @@
     "metrics": {
       "replies": 0,
       "retweets": 0,
-      "likes": 10,
-      "views": 398
+      "likes": 13,
+      "views": 432
     },
     "source": "community"
   },
@@ -217,7 +217,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 47
+      "views": 49
     },
     "source": "community"
   },
@@ -232,7 +232,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 51
+      "views": 54
     },
     "source": "community"
   },
@@ -261,7 +261,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 2,
-      "views": 165
+      "views": 177
     },
     "source": "community"
   },
@@ -276,7 +276,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 1,
-      "views": 109
+      "views": 110
     },
     "source": "community"
   },
@@ -290,7 +290,7 @@
     "metrics": {
       "replies": 7,
       "retweets": 5,
-      "likes": 55
+      "likes": 57
     },
     "source": "community"
   },
@@ -302,9 +302,9 @@
     "text": "Quite an uptick in System One models lately:\n\n- Salesforce Koa Decisions (Preview)\n- Landbase Landmark-1\n- TypeSafe Jev 1.16\n- LangChain raven-1\n- Google Gemini Decision 2\n- NVIDIA Nemotron 3.5 Decision\n- Sciforium Solon 1.0\n- Nace AI Drex Max v2\n- SubQ Snap 1.3\n- Baseten (Base",
     "url": "https://x.com/naveenkashyap/status/2133951222298071497",
     "metrics": {
-      "replies": 1,
+      "replies": 2,
       "retweets": 0,
-      "likes": 3
+      "likes": 5
     },
     "source": "community"
   },
@@ -316,10 +316,10 @@
     "text": "Quite an uptick in System One models lately:\n\n- Salesforce Koa Decisions (Preview)\n- Landbase Landmark-1\n- TypeSafe Jev 1.16\n- LangChain raven-1\n- Google Gemini Decision 2\n- NVIDIA Nemotron 3.5 Decision\n- Sciforium Solon 1.0\n- Nace AI Drex Max v2\n- SubQ Snap 1.3\n- Baseten (Base Labs) bison-1 & groundhog-1\n- Baseten (Base Labs) elephant-1 & mammoth-1",
     "url": "https://x.com/naveenkashyap/status/2133950797528330559",
     "metrics": {
-      "replies": 1,
+      "replies": 2,
       "retweets": 0,
-      "likes": 3,
-      "views": 227
+      "likes": 5,
+      "views": 243
     },
     "source": "community"
   },
@@ -334,7 +334,7 @@
       "replies": 4,
       "retweets": 0,
       "likes": 1,
-      "views": 240
+      "views": 241
     },
     "source": "community"
   },
@@ -347,7 +347,7 @@
     "url": "https://x.com/bbailey39/status/2134116701746643257",
     "metrics": {
       "replies": 26,
-      "retweets": 116,
+      "retweets": 117,
       "likes": 436
     },
     "source": "community"
@@ -363,7 +363,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 63
+      "views": 64
     },
     "source": "community"
   },
@@ -378,7 +378,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 172
+      "views": 176
     },
     "source": "community"
   },
@@ -393,22 +393,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 69
-    },
-    "source": "community"
-  },
-  {
-    "id": "2133898198628389230",
-    "authorHandle": "philippehervier",
-    "authorName": "@philippehervier",
-    "datetime": "2026-12-15T21:48:31.000Z",
-    "text": "Depuis la sortie de JEV il y a trois mois, les modèles de décision sont devenus incontournables, tous les grands acteurs de l'IA ont le leur. Typesafe a créé un standard, pas sûr qu'il puisse en tirer une rente.",
-    "url": "https://x.com/philippehervier/status/2133898198628389230",
-    "metrics": {
-      "replies": 0,
-      "retweets": 0,
-      "likes": 0,
-      "views": 40
+      "views": 70
     },
     "source": "community"
   },
@@ -444,12 +429,12 @@
     "id": "2133746298188931464",
     "authorHandle": "BugNaR0k",
     "authorName": "@BugNaR0k",
-    "datetime": "2026-12-18T02:08:55.000Z",
-    "text": "Le billet complet de TypeSafe :\n\nhttps://\ntypesafe.ai/blog/jev-1-16\n\nEt vous, vous avez déjà branché Jev dans un projet ? Seul, ou couplé à un autre modèle ?",
+    "datetime": "2026-12-18T02:08:04.000Z",
+    "text": "Merry Jev-mas! 🎄\n\nPetit saut de numéro, gros saut en prod : \n@typesafeai\n sort Jev 1.16, et lance au passage son support long terme, le LTSafe.\n\nPerso, j'utilisais déjà la première version de Jev, couplée à \n@deepseek_ai\n .\n\nCe qui change vraiment en reply 👇\n\n#IA",
     "url": "https://x.com/BugNaR0k/status/2133746298188931464",
     "metrics": {
-      "replies": 0,
-      "retweets": 0,
+      "replies": 3,
+      "retweets": 1,
       "likes": 0
     },
     "source": "community"
@@ -873,6 +858,21 @@
       "retweets": 0,
       "likes": 0,
       "views": 113
+    },
+    "source": "community"
+  },
+  {
+    "id": "2133898198628389230",
+    "authorHandle": "philippehervier",
+    "authorName": "@philippehervier",
+    "datetime": "2026-12-15T21:48:31.000Z",
+    "text": "Depuis la sortie de JEV il y a trois mois, les modèles de décision sont devenus incontournables, tous les grands acteurs de l'IA ont le leur. Typesafe a créé un standard, pas sûr qu'il puisse en tirer une rente.",
+    "url": "https://x.com/philippehervier/status/2133898198628389230",
+    "metrics": {
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "views": 40
     },
     "source": "community"
   }
