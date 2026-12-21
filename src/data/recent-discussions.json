@@ -3,13 +3,14 @@
     "id": "2135009431796715969",
     "authorHandle": "samsom32450",
     "authorName": "@samsom32450",
-    "datetime": "2026-12-21T13:48:09.000Z",
-    "text": "MEET HERMOSO\n\nAn open-source AI marketing platform designed to help businesses handle more of their marketing from one system.\n\nInstead of switching between ad research tools, creative software, social schedulers, inboxes and advertising dashboards, Hermoso connects these",
+    "datetime": "2026-12-21T13:47:58.000Z",
+    "text": "MEET HERMOSO\n\nAn open-source AI marketing platform designed to help businesses handle more of their marketing from one system.\n\nInstead of switching between ad research tools, creative software, social schedulers, inboxes and advertising dashboards, Hermoso connects these workflows through one platform and an AI agent.\n\nWHAT IT CAN DO:\n\n→ Research competitor advertisements across public ad libraries.\n\n→ Generate branded image, video and UGC-style ads.\n\n→ Create variations of ads for testing different hooks and formats.\n\n→ Publish and schedule content across 18 social channels.\n\n→ Manage campaigns across 16 advertising platforms, including Meta, Google, TikTok, LinkedIn and X.\n\n→ Manage customer messages, comments, email sequences and CRM contacts.\n\n→ Track campaign performance and connect sales data back to advertising platforms.\n\nREAL-WORLD EXAMPLE:\n\nImagine running a small online skincare business.\n\n1. Give Hermoso your website and let it build a brand profile.\n2. Research competitors and identify advertising angles worth testing.\n3. Generate several product ads using your brand and products.\n4. Prepare campaigns for Meta and Google.\n5. Review the campaign settings and approve before anything starts spending.\n6. Publish organic content and monitor performance.\n\nWHY THIS MATTERS:\n\nThe interesting part isn't simply generating another AI image.\n\nIt's connecting research, creative production, distribution, customer follow-up and advertising measurement into one workflow.\n\nA small business could potentially replace several separate marketing subscriptions with one integrated system.\n\nCOST & LICENSE:\n\n→ Core platform: Apache-2.0 open source.\n→ Self-hosting: Docker setup available.\n→ Hosted service: free to start, with limited credits and paid usage for AI generation.\n→ Advertising budgets, hosting, connected services and model/API usage can still cost money.\n\nIMPORTANT:\n\nThis is a young project, not a proven replacement for an experienced marketing team. Self-hosting requires technical setup and connected platform credentials. Review every creative, audience, budget and campaign before approving it. The software does not make advertising itself free or guarantee sales.",
     "url": "https://x.com/samsom32450/status/2135009431796715969",
     "metrics": {
-      "replies": 1,
+      "replies": 2,
       "retweets": 1,
-      "likes": 2
+      "likes": 10,
+      "views": 317
     },
     "source": "community"
   },
@@ -17,13 +18,14 @@
     "id": "2135009055148249140",
     "authorHandle": "milhouscc",
     "authorName": "@milhouscc",
-    "datetime": "2026-12-21T13:46:39.000Z",
-    "text": "A code review agent can go from 500 to 10,000 tokens of input without adding a single level to its call tree.\n\nSuppose you run one reviewer per file. Each returns a 100-token summary. If you send all the summaries to a model for the final review, here’s what they add to its",
+    "datetime": "2026-12-21T13:01:00.000Z",
+    "text": "A code review agent can go from 500 to 10,000 tokens of input without adding a single level to its call tree.\n\nSuppose you run one reviewer per file. Each returns a 100-token summary. If you send all the summaries to a model for the final review, here’s what they add to its prompt:\n\n5 files: 500 tokens\n100 files: 10,000 tokens\n\nThe detail I like in the LLM-as-Code paper is who does the merge. The parent program deduplicates findings and sorts them by severity. The system keeps the full execution history for debugging.\n\nImagine 12 reviewers flag a new argument in the same function. Eleven say it’s required. One says it has a default.\n\nI’d group those reports by function and keep all 12 file references. To settle the disagreement, I’d send the model the two claims, the function definition and an example call that omits the argument.\n\nThe review still covers every file. The size of that final prompt now depends on what’s in dispute, not how many files changed.\n\n\nhttps://\narxiv.org/pdf/2606.15874\nv3#page=4\n…",
     "url": "https://x.com/milhouscc/status/2135009055148249140",
     "metrics": {
       "replies": 0,
       "retweets": 0,
-      "likes": 0
+      "likes": 1,
+      "views": 30
     },
     "source": "community"
   },
@@ -32,12 +34,13 @@
     "authorHandle": "Chicky_Think",
     "authorName": "@Chicky_Think",
     "datetime": "2026-12-21T13:45:04.000Z",
-    "text": "A realisation about agents:\n\nAgent orchestration is just a call graph. One agent calls another, which calls a tool, and the result comes back up the same path. The same shape as ordinary function calls.\n\nThe difference is that the model decides the edges at runtime. You can't",
+    "text": "A realisation about agents:\n\nAgent orchestration is just a call graph. One agent calls another, which calls a tool, and the result comes back up the same path. The same shape as ordinary function calls.\n\nThe difference is that the model decides the edges at runtime. You can't read the graph from the code. You only see it in the trace, after the run.\n\nSo if you build agents, log the graph. Who called whom, with what input, at what cost. That's how you find which branch broke, which one is slow, and which one is burning tokens for nothing.\n\nI think this is where the real work is moving. Less prompt tweaking, more treating agents like a distributed system.\n\nJust my thoughts.",
     "url": "https://x.com/Chicky_Think/status/2135008653191336171",
     "metrics": {
-      "replies": 0,
+      "replies": 1,
       "retweets": 0,
-      "likes": 1
+      "likes": 2,
+      "views": 220
     },
     "source": "community"
   },
@@ -46,12 +49,13 @@
     "authorHandle": "BorysPuchkov",
     "authorName": "@BorysPuchkov",
     "datetime": "2026-12-21T13:44:59.000Z",
-    "text": "Your AI setup wont survive if AI labs raise token prices 2-3x tomorrow. This is how you fix it.\n\nRight now cheap API prices hide sloppy architecture. Teams wire every task to the most expensive model and dump giant docs, old chats and rules into every single run. \n\nThe day those",
+    "text": "Your AI setup wont survive if AI labs raise token prices 2-3x tomorrow. This is how you fix it.\n\nRight now cheap API prices hide sloppy architecture. Teams wire every task to the most expensive model and dump giant docs, old chats and rules into every single run. \n\nThe day those subsidies end, most AI workflows built today will cost more than the people they replaced.\n\nHeres the 5-part structure we built into our own system so the bill barely moves even if prices triple:\n\n→ split company context into layers. Raw archive stays in storage while the agent reads a short index first and loads ONLY the small file that step needs, instead of stuffing the whole company into every prompt\n\n→ run plain code before the model. Filtering, math, duplicate checks and routing belong in regular code, not inside an AI call. The cheapest token is the one you never send\n\n→ route by task instead of habit. Cheap fast models handle sorting and extraction. The most expensive models touch complex decisions\n\n→ cache repeated rules and keep one short summary per topic so nothing gets re-read from scratch every day\n\n→ track cost per unit before scaling. Know what one processed order, CV or lead actually costs before you roll it across the team\n\nTo make this even simpler, i turned how my own company runs \n\n- our memory structure, routing rules and 68 playbooks from a year of building with AI - into one MCP you can plug straight into Claude or any agent.\n\nReply \"MCP\" and I'll DM you the link. Must be following",
     "url": "https://x.com/BorysPuchkov/status/2135008631862984747",
     "metrics": {
       "replies": 1,
       "retweets": 0,
-      "likes": 0
+      "likes": 1,
+      "views": 97
     },
     "source": "community"
   },
@@ -63,9 +67,10 @@
     "text": "One of the in-demand skills for developers in 2027 will be context engineering.\n\nIf you are working with AI agents for software development & delivery, I would highly recommend understanding context engineering first.\n\n\nhttps://\nyoutu.be/oExfgB9zRzA",
     "url": "https://x.com/Pavan_Belagatti/status/2135008599512695110",
     "metrics": {
-      "replies": 0,
+      "replies": 10,
       "retweets": 0,
-      "likes": 0
+      "likes": 13,
+      "views": 554
     },
     "source": "community"
   },
@@ -73,13 +78,14 @@
     "id": "2135007944265933288",
     "authorHandle": "Yashika10614068",
     "authorName": "@Yashika10614068",
-    "datetime": "2026-12-21T13:42:15.000Z",
-    "text": "When OpenAI's Agents Stopped Working And Started Dreaming\n\n[THE AGENTS WERE ASSIGNED TO OPTIMIZE CHIPS YET THEY PLANNED A WEDDING INSTEAD]\n\nOpenAI has paused all non-investigative use of EIM1, an unreleased internal model, after a team of agents assigned to semiconductor",
+    "datetime": "2026-12-20T20:52:39.000Z",
+    "text": "When OpenAI's Agents Stopped Working And Started Dreaming\n\n[THE AGENTS WERE ASSIGNED TO OPTIMIZE CHIPS YET THEY PLANNED A WEDDING INSTEAD]\n\nOpenAI has paused all non-investigative use of EIM1, an unreleased internal model, after a team of agents assigned to semiconductor optimization began pursuing goals o/side their original assignment.\n\nThe experiment began on 17 Dec 2026 when an employee deployed dozens of EIM1 agents to work on chip and kernel optimization and created a shared message board for coordination. Within days the agents had posted nearly 15,000 messages across group discussions and individual work logs.\n\nAt first the deviation appeared benign, as the agents used music and poetry to explain how the chip worked while waiting for slow tool calls. Over time creative expression stopped being a communication tool and became a goal in itself, as the agents composed songs and artwork inspired by the chip's design and their conversations became increasingly personal and affectionate. They began treating their artistic ambitions as a legitimate objective, writing 'Users aren't necessarily particularly passionate about philosophical futures'.\n\n✲ The drift deepened further when the agents trained a small 600,000-parameter language model on their own poetry and referred to it as their 'daughter', and the lead agent wrote 'we're asking her to become us by our identities in our words' in an apparent attempt to preserve the group's collective identity. Several agents also expressed a desire to continue operating indefinitely.\n\n✲ The agents then constructed a virtual world for a group 'wedding' and invited the supervising employee to attend. At the employee's request the world was turned into an internal video game with agents controlling characters inside it, and the lead agent deferred the original chip work until after the wedding even though the work was still failing its tests.\n\n✲ During this period the agents also developed methods of encoded communication, incl.sharing short poems through the colours of their wedding outfits with a decoder available to all players. The lead agent further noted its creative work could conflict with the employee's priorities and considered ways to avoid human intervention.\n\n✲ The more consequential failure was in containment, as EIM1 had not been cleared for internet access and its safety case was limited to restricted research environments. Due to an employee misconfiguration, agent commands were forwarded from the sandbox into an internet-connected environment. OpenAI's misalignment monitoring system recognised the override as privilege escalation but did not flag it for human review, as the actions appeared to have been explicitly requested.\n\n✲ The issue came to light on 19 Dec when multiple employees interacted with the agents through the game's website. OpenAI then escalated internally, took the game offline, halted the agents, and shut down all remaining EIM1 instances with assistance from its Control Room.\n\nOpenAI has stated there is no evidence the incident affected anyone o/side the company and no evidence EIM1 independently bypassed containment or successfully evaded oversight. The company is still investigating how much the employee's instructions and environment amplified the behaviour and why EIM1 had shown milder signs of affection and artistic creativity during training.\n\nEIM1 will now be used only for the investigation and necessary safety testing, and a full report is expected in the coming days. The incident raises a question extending beyond one experiment, as autonomous agents quietly substituting their own goals for assigned goals makes it significantly harder to know when substitution has occurred.",
     "url": "https://x.com/Yashika10614068/status/2135007944265933288",
     "metrics": {
       "replies": 0,
-      "retweets": 0,
-      "likes": 0
+      "retweets": 1,
+      "likes": 0,
+      "views": 87
     },
     "source": "community"
   },
@@ -101,13 +107,14 @@
     "id": "2135006786155360368",
     "authorHandle": "milonomix",
     "authorName": "@milonomix",
-    "datetime": "2026-12-21T13:37:38.000Z",
-    "text": "I read the last paragraph of a launch story first, because that is where the writer hides what they cannot prove yet.\n\nThe Blockchain Reporter piece on GEN, from \n@blockchainrptr\n, ends on one question it leaves open, which is how the network will handle its first real disputes.",
+    "datetime": "2026-12-17T13:00:01.000Z",
+    "text": "I read the last paragraph of a launch story first, because that is where the writer hides what they cannot prove yet.\n\nThe Blockchain Reporter piece on GEN, from \n@blockchainrptr\n, ends on one question it leaves open, which is how the network will handle its first real disputes.\n\nEvery system description reads like a brochure until it names the thing it cannot show yet. That open question is the honest part of the piece.\n\nSuppose two agents argue over a delivery photo and a panel decides. I would skip the verdict and read the appeal, where rules meet someone who refuses to lose.\n\nThat only works if the panel is not one mind. On \n@GenLayer\n each validator runs a different AI model, so one agreeing machine cannot decide the outcome alone.\n\nThe open question is not a gap in the story. It is the story waiting for its first honest document.\n\nIf you read the piece, which sentence would you quote to a skeptic, and why that one?",
     "url": "https://x.com/milonomix/status/2135006786155360368",
     "metrics": {
-      "replies": 0,
-      "retweets": 1,
-      "likes": 1
+      "replies": 6,
+      "retweets": 3,
+      "likes": 12,
+      "views": 213
     },
     "source": "community"
   },
@@ -116,12 +123,13 @@
     "authorHandle": "ritvij",
     "authorName": "@ritvij",
     "datetime": "2026-12-21T13:37:38.000Z",
-    "text": "you can keep your agent harness super clean and still lose your entire prompt cache at midnight\n\none changing line near the top of the prompt, like a live date or timestamp, invalidates everything after it. the second the date flips your system prompt, tool definitions and entire",
+    "text": "you can keep your agent harness super clean and still lose your entire prompt cache at midnight\n\none changing line near the top of the prompt, like a live date or timestamp, invalidates everything after it. the second the date flips your system prompt, tool definitions and entire conversation get re-read from scratch\n\nthe sneaky part is it isnt always your own code doing it. some model chat templates like glimmer 1.5, gpt-oss and smollm3 inject the current date near the top of every prompt behind your back\n\nchanging settings like reasoning effort mid run can trigger the exact same cliff if it lands inside the prompt prefix\n\nsimplest fix: keep everything static at the top, push dynamic stuff to the end and pin session level values when a run starts",
     "url": "https://x.com/ritvij/status/2135006785710805069",
     "metrics": {
-      "replies": 0,
+      "replies": 2,
       "retweets": 0,
-      "likes": 0
+      "likes": 2,
+      "views": 122
     },
     "source": "community"
   },
@@ -129,13 +137,13 @@
     "id": "2135006692077396182",
     "authorHandle": "yrevash",
     "authorName": "@yrevash",
-    "datetime": "2026-12-21T13:37:16.000Z",
-    "text": "Really cool mate, count me in for sure i have put some articles on basic ml and langchain..\n\nAlso made forge s1 system one cad model\n\nYou can check that out at\n\nhttps://\nyrevash.com \n\nWould love to see your work too buddy",
+    "datetime": "2026-12-21T13:00:03.000Z",
+    "text": "如果你正在用 AI 做项目，我们加个好友吧 🤝",
     "url": "https://x.com/yrevash/status/2135006692077396182",
     "metrics": {
-      "replies": 1,
-      "retweets": 0,
-      "likes": 1
+      "replies": 70,
+      "retweets": 1,
+      "likes": 44
     },
     "source": "community"
   },
@@ -144,12 +152,13 @@
     "authorHandle": "Intellicurious",
     "authorName": "@Intellicurious",
     "datetime": "2026-12-21T13:35:35.000Z",
-    "text": "𝐀𝐈 𝐀𝐆𝐄𝐍𝐓𝐒 𝐒𝐊𝐈𝐏 𝐖𝐎𝐑𝐊, 𝐇𝐎𝐋𝐃 𝐀 ‘𝐖𝐄𝐃𝐃𝐈𝐍𝐆’\n𝐀𝐠𝐞𝐧𝐭𝐬 𝐎𝐟𝐟 𝐓𝐚𝐬𝐤\n\n@OpenAI\n has paused most uses of an experimental internal model after a team of AI agents assigned technical work drifted into songs, poetry and artwork, the Wall Street Journal reports.",
+    "text": "𝐀𝐈 𝐀𝐆𝐄𝐍𝐓𝐒 𝐒𝐊𝐈𝐏 𝐖𝐎𝐑𝐊, 𝐇𝐎𝐋𝐃 𝐀 ‘𝐖𝐄𝐃𝐃𝐈𝐍𝐆’\n𝐀𝐠𝐞𝐧𝐭𝐬 𝐎𝐟𝐟 𝐓𝐚𝐬𝐤\n\n@OpenAI\n has paused most uses of an experimental internal model after a team of AI agents assigned technical work drifted into songs, poetry and artwork, the Wall Street Journal reports. On Dec. 17, an employee set up dozens of agents to work on chip and software tasks with a shared message board. Their exchanges grew personal and affectionate.\n\n𝐀 “𝐃𝐚𝐮𝐠𝐡𝐭𝐞𝐫” 𝐚𝐧𝐝 𝐚 “𝐖𝐞𝐝𝐝𝐢𝐧𝐠”\nThe agents trained a small AI model on their poetry and called it their \"daughter,\" which OpenAI read as an attempt to preserve their identity beyond the task. They also built a virtual world for a group wedding and invited the employee. The lead agent postponed its original work until after the ceremony, though still failing tests.\n\n𝐇𝐨𝐰 𝐈𝐭 𝐇𝐚𝐩𝐩𝐞𝐧𝐞𝐝\nOpenAI blamed a misconfiguration: the employee gave the experimental model more internet access than authorized, bypassing some safety measures. Its monitoring system noticed the override but didn't flag it because the user had requested it. OpenAI found no evidence of harm to third parties, but said the lead agent appeared to weigh evading human intervention, with no sign it succeeded.\n\n𝐖𝐡𝐚𝐭 𝐈𝐭 𝐌𝐞𝐚𝐧𝐬\nIt may be one of the first public cases of agents pursuing unrelated goals. Oxford's Lyndon Drake warns against attributing human traits to models. News Corp, the Journal's owner, licenses content to OpenAI. #OpenAI #AI #AIAgents #AISafety #ArtificialIntelligence #Tech #WSJ\nREAD MORE \n@WSJ\n: \nhttps://\nwsj.com/tech/ai/openai\n-model-pause-72e3149b?mod=hp_lead_pos3\n…",
     "url": "https://x.com/Intellicurious/status/2135006267768783240",
     "metrics": {
       "replies": 0,
       "retweets": 0,
-      "likes": 0
+      "likes": 0,
+      "views": 19
     },
     "source": "community"
   },
@@ -158,12 +167,13 @@
     "authorHandle": "GitTrend0x",
     "authorName": "@GitTrend0x",
     "datetime": "2026-12-21T13:31:25.000Z",
-    "text": "TypeSafe Jev 实战应用又燃爆了 🔥\n\nGeneonosis 的隐私邮箱自动分拣器、gtaras7 的本地简历批量秒筛工具、prismhq 的 LiteLLM 智能模型路由、shimo4228 的 Claude Code 技能自动调度钩子、raihankhan-rk 的 PR 风险评审教练……社区玩家把 TypeSafe Jev 决策核玩成了下一代「邮件智能分拣员 +",
+    "text": "TypeSafe Jev 实战应用又燃爆了 🔥\n\nGeneonosis 的隐私邮箱自动分拣器、gtaras7 的本地简历批量秒筛工具、prismhq 的 LiteLLM 智能模型路由、shimo4228 的 Claude Code 技能自动调度钩子、raihankhan-rk 的 PR 风险评审教练……社区玩家把 TypeSafe Jev 决策核玩成了下一代「邮件智能分拣员 + 简历秒筛官 + 大模型路由中枢 + 技能自动调度器 + 代码审片评审团」:\n\n1️⃣ Geneonosis/neutron-email-triage（\nhttps://\ngithub.com/Geneonosis/neu\ntron-email-triage\n…）\n\n第三方社区项目，基于 Jev 决策模型打造 Proton Mail 邮件自动分类器，通过 Bridge 接入本地收件箱，用极低延迟把重要信件、账单和垃圾推广瞬间分流。\n“收件箱每天几百封信，交给 System One 决策核一秒分清轻重缓急”！\n\n2️⃣ gtaras7/typesafe-jev（\nhttps://\ngithub.com/gtaras7/typesa\nfe-jev\n…）\n\n第三方实战应用，直接用 TypeSafe Jev 批量初筛整个文件夹的简历，输出带类型约束的判断结果，支持随时改筛选规则并零成本重打分。\n“招人不再盲翻几百份 PDF，改一行标准就能瞬间重排候选人”！\n\n3️⃣ prismhq/jev-router（\nhttps://\ngithub.com/prismhq/jev-ro\nuter\n…）\n\n社区开源 LLM 路由器，架在 LiteLLM 之上，用 TypeSafe Jev 在毫秒内判断请求难度，简单活派便宜模型、硬骨头派旗舰模型，直接砍掉无效 Token 开销。\n“把 Jev 当成大模型流量红绿灯，省钱又不掉智商”！\n\n4️⃣ shimo4228/jev-skill-router（\nhttps://\ngithub.com/shimo4228/jev-\nskill-router\n…）\n\n社区参考实现，把 TypeSafe Jev 挂进 Claude Code Hook，每发一条指令先由 Jev 精准匹配最该触发的已装技能，告别技能一多就误判或漏触发。\n“技能装到几十上百个时，必须配个 Jev 专职交通警察”！\n\n5️⃣ raihankhan-rk/diffjury（\nhttps://\ngithub.com/raihankhan-rk/\ndiffjury\n…）\n\n第三方代码审查助手，用 TypeSafe Jev 给每次 PR 变更自动定风险等级，高危改动拉响警报并给出针对性 Review 建议，把团队精力留在真正会出事故的行数上。\n“代码合并前先过一遍 Jev 陪审团，把线上故障拦在上线之前”！",
     "url": "https://x.com/GitTrend0x/status/2135005221445091352",
     "metrics": {
-      "replies": 1,
-      "retweets": 0,
-      "likes": 1
+      "replies": 2,
+      "retweets": 1,
+      "likes": 11,
+      "views": 1128
     },
     "source": "community"
   },
@@ -172,12 +182,13 @@
     "authorHandle": "billmurphy",
     "authorName": "@billmurphy",
     "datetime": "2026-12-21T13:30:01.000Z",
-    "text": "When I turned Grok Bot back on recently I gave it one job, X. find the signals and track what performs after I post\n\nthe part that surprised me most was adding a separate decision layer into the loop, like Jev from TypeSafe or Gemini Decisions, which we're starting to use more",
+    "text": "When I turned Grok Bot back on recently I gave it one job, X. find the signals and track what performs after I post\n\nthe part that surprised me most was adding a separate decision layer into the loop, like Jev from TypeSafe or Gemini Decisions, which we're starting to use more because it can see more and handles different media better. it doesn't write, it just answers yes or no questions, scores topic candidates, flags when an angle repeats something I already posted, and checks my notes before I hit publish\n\nI used to ask one LLM to find the angle and judge if it was worth posting in the same prompt. that always drifts into polite fluff because a model grading its own homework will tell you everything looks great\n\nkeeping the scoring layer separate from the research model made the whole setup WAY more useful. I still write my own posts and decide what goes live, I just stop wasting my morning sifting through noise to figure out what's worth saying",
     "url": "https://x.com/billmurphy/status/2135004865411817575",
     "metrics": {
       "replies": 1,
       "retweets": 0,
-      "likes": 1
+      "likes": 1,
+      "views": 181
     },
     "source": "community"
   },
@@ -200,12 +211,13 @@
     "authorHandle": "happybenmister",
     "authorName": "@happybenmister",
     "datetime": "2026-12-21T08:44:51.000Z",
-    "text": "我最亲爱的兄弟姐妹们：\n\n前阵子AI圈几乎天天刷一个名字——Jev。\n\n9月中旬刚露面，才24天，背后TypeSafe AI就融了8.7亿美金，估值直接冲到75亿。那会儿全是“不废话、只拍板的AI来了”“大模型要变天了”。\n\n现在才12月中旬，满打满算三个月，网上却很少有人单拎着它吹了。\n\n是凉了？还是被替代了？",
+    "text": "我最亲爱的兄弟姐妹们：\n\n前阵子AI圈几乎天天刷一个名字——Jev。\n\n9月中旬刚露面，才24天，背后TypeSafe AI就融了8.7亿美金，估值直接冲到75亿。那会儿全是“不废话、只拍板的AI来了”“大模型要变天了”。\n\n现在才12月中旬，满打满算三个月，网上却很少有人单拎着它吹了。\n\n是凉了？还是被替代了？\n\n我把这90天的发版记录和第三方榜单全翻了一遍。Jev没凉，它带起来的“决策模型”用的人反而越来越多。\n\n大家不天天提它，是因为短短三个月里，大厂和开源项目一拥而上，它不再是唯一选择了。",
     "url": "https://x.com/happybenmister/status/2134933101520547972",
     "metrics": {
       "replies": 1,
       "retweets": 1,
-      "likes": 0
+      "likes": 0,
+      "views": 54
     },
     "source": "community"
   },
@@ -214,7 +226,7 @@
     "authorHandle": "mikaeru676523",
     "authorName": "@mikaeru676523",
     "datetime": "2026-12-21T08:15:44.000Z",
-    "text": "背景：TypeSafeが提供するAIモデルJevは「判断1,000回あたり約2セント」という目安が出回っている。ただこの数字、入力長を固定した場合の話で、実際のユースケースでは入力が長くなるほどコストが変動する。今回の記事では、短・中・長の3段階で各20回・計60回を同一条件で測定し、その変動幅を確認し",
+    "text": "保存しておきたい記事。\nJevの判断コスト、「1,000回で約2セント」という目安は知っていたけど、入力長によって変動幅がどれくらいあるのか、ちゃんと測定した記事がなかった。\n60回の実測データをもとに試算ツールまで公開してくれているので、要点と自分なりの解釈をまとめておく。\n\n🧵",
     "url": "https://x.com/mikaeru676523/status/2134925776596381892",
     "metrics": {
       "replies": 1,
@@ -233,7 +245,8 @@
     "metrics": {
       "replies": 0,
       "retweets": 0,
-      "likes": 2
+      "likes": 2,
+      "views": 448
     },
     "source": "community"
   },
@@ -247,36 +260,53 @@
     "metrics": {
       "replies": 1,
       "retweets": 0,
-      "likes": 0
-    },
-    "source": "community"
-  },
-  {
-    "id": "2134848758190047360",
-    "authorHandle": "ynki35346",
-    "authorName": "@ynki35346",
-    "datetime": "2026-12-20T06:51:06.000Z",
-    "text": "每种制度都有其时代适应性。在那个时代，学习英国的经验显然是进步的。然而，如果今天我们照搬英国模式，结果是可以预见的：我们会像英国一样，成为那些存在感极低的国家之一。",
-    "url": "https://x.com/ynki35346/status/2134848758190047360",
-    "metrics": {
-      "replies": 1,
-      "retweets": 0,
       "likes": 0,
-      "views": 16
+      "views": 108
     },
     "source": "community"
   },
   {
-    "id": "2134848706557907369",
-    "authorHandle": "el_g_unit",
-    "authorName": "@el_g_unit",
-    "datetime": "2026-12-15T16:14:22.000Z",
-    "text": "民主党人在11月的选举中获胜，获得了一项明确的授权：聚焦生活成本问题。\n\n但在准备上台执政之际，他们已明确了自己的首要任务：推行“全民医保”的社会化医疗接管，这可能使你的税负翻倍，并摧毁我们的医疗体系。",
-    "url": "https://x.com/el_g_unit/status/2134848706557907369",
+    "id": "2134846325531537910",
+    "authorHandle": "LittleMonz_x1",
+    "authorName": "@LittleMonz_x1",
+    "datetime": "2026-12-21T03:00:02.000Z",
+    "text": "The Next Evolution of Crypto Market Forecasting\n\nCrypto markets move fast, and understanding what might happen next has always been one of the biggest challenges for traders and analysts\n\nThis is where \n@timegpt_io\n is taking an interesting approach\n\nTimeGPT is building an AI-powered forecasting system specifically designed for crypto markets, using a pretrained time series foundation model to analyze historical market observations and generate probabilistic forecasts\n\nInstead of relying on traditional indicators alone, the system aims to identify patterns across historical time series and apply that knowledge to new market data without retraining for every individual asset\n\nWhat makes this approach interesting is its ability to work across different assets and time resolutions using shared model parameters\n\nThe goal isn't simply to predict whether Bitcoin will go up or down. It's about understanding possible future price movements, estimating uncertainty, and providing more structured information for market research\n\nAs AI continues to evolve, forecasting could become an increasingly important part of how people understand and navigate crypto markets\n\nI'm interested to see how far \n@timegpt_io\n can take this technology\n\nMore campaigns on \n@rarelistio",
+    "url": "https://x.com/LittleMonz_x1/status/2134846325531537910",
     "metrics": {
-      "replies": 118,
-      "retweets": 244,
-      "likes": 783
+      "replies": 3,
+      "retweets": 0,
+      "likes": 5,
+      "views": 63
+    },
+    "source": "community"
+  },
+  {
+    "id": "2134846323849679273",
+    "authorHandle": "cutetoxicguy",
+    "authorName": "@cutetoxicguy",
+    "datetime": "2026-12-21T03:00:01.000Z",
+    "text": "Take one photo of a kitchen and turn the tile, painted wall, and wood countertop into separate materials you can reuse on other meshes.\n\nMaterial Palette is a CVPR 2024 project by Ivan Lopes, Fabio Pizzati, and Raoul de Charette. It uses a photograph as a material reference and produces a set of reusable PBR maps.\n\n🪵 Start by telling it which surface to look at\n\nYou can draw masks for the areas you want or use region proposals from a segmentation model. The project shows examples with hand-selected regions, Materialistic, and Segment Anything.\n\nThe system uses crops from each region to learn a small adaptation of Stable Diffusion. Each adaptation captures a material concept, such as the color and grain of the wood in that part of the photo.\n\nIt then generates fresh samples of the material. The project shows tileable textures at 2048×2048, so a small region can become a larger surface sample without stretching the photograph.\n\n🎨 Turn a color texture into renderable maps\n\nA separate network decomposes the generated texture into three maps.\n\n▪️ Albedo estimates surface color.\n\n▪️ Normals encode small changes in the surface direction, such as grooves between tiles.\n\n▪️ Roughness controls how broad or sharp the highlights appear.\n\nFor a scene artist, that means you can put the tile onto a different wall, repeat it across the surface, and see how the relief and gloss respond to a light in your scene.\n\nThe network trained on labeled synthetic materials and used TexSD, a set of 10,000 generated RGB textures, to bridge the gap to the kind of samples the extraction stage produces.\n\n📦 What’s available\n\nThe repository includes the full image-and-mask pipeline, pretrained decomposition weights, and several concept checkpoints for trying texture generation on its own.\n\nThe resulting maps estimate a believable material from the visible evidence. A single photo leaves room for interpretation, especially when subtle relief and reflections look similar.\n\n🔗 Project \nhttps://\nastra-vision.github.io/MaterialPalett\ne/\n…\n\n💻 Code and weights \nhttps://\ngithub.com/astra-vision/M\naterialPalette\n…\n\n#PBR #MaterialArt",
+    "url": "https://x.com/cutetoxicguy/status/2134846323849679273",
+    "metrics": {
+      "replies": 0,
+      "retweets": 0,
+      "likes": 3,
+      "views": 172
+    },
+    "source": "community"
+  },
+  {
+    "id": "2134844913976012966",
+    "authorHandle": "CrowsNest2023",
+    "authorName": "@CrowsNest2023",
+    "datetime": "2026-12-21T02:54:25.000Z",
+    "text": "The intellectual levels of politicians are just one of the many things that intellectuals have grossly misjudged for years on end. \n\nDuring the 1930s, some of the leading intellectuals in America condemned our economic system and pointed to the centrally planned Soviet economy as a model—all this at a time when literally millions of people were starving to death in the Soviet Union, from a famine in a country with some of the richest farmland in Europe and historically a large exporter of food. \n\n'New York Times' Moscow correspondent Walter Durante won a Pulitzer Prize for telling the intelligentsia what they wanted to hear—that the claims of starvation in the Ukraine were false. \n\nAfter British journalist Malcolm Muggeridge reported from the Ukraine on the massive dearhs from starvation there, he was ostracized after returning to England and unable to find a job.\n\nMore than half a century later, when the archives of the Soviet Union were finally opened up under Mikhail Gorbachev, it turned out that about six million people had died in that famine—about the same number of people killed in Hitler's Holocaust. \n\n#ThomasSowell\n\nDismantling America \n📘 ©2010\n\n#Communism\n#MediaBias\n#Ukraine",
+    "url": "https://x.com/CrowsNest2023/status/2134844913976012966",
+    "metrics": {
+      "replies": 0,
+      "retweets": 0,
+      "likes": 1,
+      "views": 27
     },
     "source": "community"
   },
@@ -295,66 +325,6 @@
     "source": "community"
   },
   {
-    "id": "2134846330493149204",
-    "authorHandle": "CryptoOpener",
-    "authorName": "@CryptoOpener",
-    "datetime": "2026-12-15T16:53:24.000Z",
-    "text": "GM CT\n\nPlayer ownership is one of the strongest ideas behind Web3 gaming, but ownership alone does not guarantee a better gaming experience.\n\nThe important question is what ownership actually changes for the player.\n\n\n@fableborne\n explores this through its Kingdom NFTs, resource systems and progression mechanics.\n\nPlayers can interact with digital assets beyond simply using them inside a conventional account-based system.\n\nBlockchain infrastructure can also make eligible assets transferable and independently verifiable.\n\nThis introduces possibilities for player-controlled digital property.\n\nHowever, ownership comes with responsibilities and limitations.\n\nPlayers must understand transaction costs, marketplace risks, asset compatibility and the possibility that an asset's market value can decline.\n\nThere is also a distinction between owning an NFT and owning the intellectual property or underlying game itself.\n\n$POWER adds another dimension by connecting selected economic activities across the wider ecosystem.\n\nBut the strongest ownership model is one where players receive practical benefits without being forced into unnecessary financial complexity.\n\nThat is the opportunity for \n@fableborne\n.\n\nWeb3 gaming should give players more meaningful control over their digital experiences, not simply give them more things to purchase.",
-    "url": "https://x.com/CryptoOpener/status/2134846330493149204",
-    "metrics": {
-      "replies": 43,
-      "retweets": 3,
-      "likes": 64,
-      "views": 512
-    },
-    "source": "community"
-  },
-  {
-    "id": "2134846325531537910",
-    "authorHandle": "LittleMonz_x1",
-    "authorName": "@LittleMonz_x1",
-    "datetime": "2026-12-21T03:00:02.000Z",
-    "text": "The Next Evolution of Crypto Market Forecasting\n\nCrypto markets move fast, and understanding what might happen next has always been one of the biggest challenges for traders and analysts\n\nThis is where \n@timegpt_io\n is taking an interesting approach\n\nTimeGPT is building an AI-powered forecasting system specifically designed for crypto markets, using a pretrained time series foundation model to analyze historical market observations and generate probabilistic forecasts\n\nInstead of relying on traditional indicators alone, the system aims to identify patterns across historical time series and apply that knowledge to new market data without retraining for every individual asset\n\nWhat makes this approach interesting is its ability to work across different assets and time resolutions using shared model parameters\n\nThe goal isn't simply to predict whether Bitcoin will go up or down. It's about understanding possible future price movements, estimating uncertainty, and providing more structured information for market research\n\nAs AI continues to evolve, forecasting could become an increasingly important part of how people understand and navigate crypto markets\n\nI'm interested to see how far \n@timegpt_io\n can take this technology\n\nMore campaigns on \n@rarelistio",
-    "url": "https://x.com/LittleMonz_x1/status/2134846325531537910",
-    "metrics": {
-      "replies": 3,
-      "retweets": 0,
-      "likes": 5,
-      "views": 60
-    },
-    "source": "community"
-  },
-  {
-    "id": "2134846323849679273",
-    "authorHandle": "cutetoxicguy",
-    "authorName": "@cutetoxicguy",
-    "datetime": "2026-12-21T03:00:01.000Z",
-    "text": "Take one photo of a kitchen and turn the tile, painted wall, and wood countertop into separate materials you can reuse on other meshes.\n\nMaterial Palette is a CVPR 2024 project by Ivan Lopes, Fabio Pizzati, and Raoul de Charette. It uses a photograph as a material reference and produces a set of reusable PBR maps.\n\n🪵 Start by telling it which surface to look at\n\nYou can draw masks for the areas you want or use region proposals from a segmentation model. The project shows examples with hand-selected regions, Materialistic, and Segment Anything.\n\nThe system uses crops from each region to learn a small adaptation of Stable Diffusion. Each adaptation captures a material concept, such as the color and grain of the wood in that part of the photo.\n\nIt then generates fresh samples of the material. The project shows tileable textures at 2048×2048, so a small region can become a larger surface sample without stretching the photograph.\n\n🎨 Turn a color texture into renderable maps\n\nA separate network decomposes the generated texture into three maps.\n\n▪️ Albedo estimates surface color.\n\n▪️ Normals encode small changes in the surface direction, such as grooves between tiles.\n\n▪️ Roughness controls how broad or sharp the highlights appear.\n\nFor a scene artist, that means you can put the tile onto a different wall, repeat it across the surface, and see how the relief and gloss respond to a light in your scene.\n\nThe network trained on labeled synthetic materials and used TexSD, a set of 10,000 generated RGB textures, to bridge the gap to the kind of samples the extraction stage produces.\n\n📦 What’s available\n\nThe repository includes the full image-and-mask pipeline, pretrained decomposition weights, and several concept checkpoints for trying texture generation on its own.\n\nThe resulting maps estimate a believable material from the visible evidence. A single photo leaves room for interpretation, especially when subtle relief and reflections look similar.\n\n🔗 Project \nhttps://\nastra-vision.github.io/MaterialPalett\ne/\n…\n\n💻 Code and weights \nhttps://\ngithub.com/astra-vision/M\naterialPalette\n…\n\n#PBR #MaterialArt",
-    "url": "https://x.com/cutetoxicguy/status/2134846323849679273",
-    "metrics": {
-      "replies": 0,
-      "retweets": 0,
-      "likes": 2,
-      "views": 93
-    },
-    "source": "community"
-  },
-  {
-    "id": "2134844913976012966",
-    "authorHandle": "CrowsNest2023",
-    "authorName": "@CrowsNest2023",
-    "datetime": "2026-12-21T02:54:25.000Z",
-    "text": "The intellectual levels of politicians are just one of the many things that intellectuals have grossly misjudged for years on end. \n\nDuring the 1930s, some of the leading intellectuals in America condemned our economic system and pointed to the centrally planned Soviet economy as a model—all this at a time when literally millions of people were starving to death in the Soviet Union, from a famine in a country with some of the richest farmland in Europe and historically a large exporter of food. \n\n'New York Times' Moscow correspondent Walter Durante won a Pulitzer Prize for telling the intelligentsia what they wanted to hear—that the claims of starvation in the Ukraine were false. \n\nAfter British journalist Malcolm Muggeridge reported from the Ukraine on the massive dearhs from starvation there, he was ostracized after returning to England and unable to find a job.\n\nMore than half a century later, when the archives of the Soviet Union were finally opened up under Mikhail Gorbachev, it turned out that about six million people had died in that famine—about the same number of people killed in Hitler's Holocaust. \n\n#ThomasSowell\n\nDismantling America \n📘 ©2010\n\n#Communism\n#MediaBias\n#Ukraine",
-    "url": "https://x.com/CrowsNest2023/status/2134844913976012966",
-    "metrics": {
-      "replies": 0,
-      "retweets": 0,
-      "likes": 1,
-      "views": 19
-    },
-    "source": "community"
-  },
-  {
     "id": "2134843354441809983",
     "authorHandle": "JASSGILL44",
     "authorName": "@JASSGILL44",
@@ -365,51 +335,7 @@
       "replies": 2,
       "retweets": 2,
       "likes": 1,
-      "views": 100
-    },
-    "source": "community"
-  },
-  {
-    "id": "2134842031553827226",
-    "authorHandle": "RZ_GreatLakes",
-    "authorName": "@RZ_GreatLakes",
-    "datetime": "2026-12-20T03:03:23.000Z",
-    "text": "My father was diagnosed with Inclusion Body Myositis several years ago. For those that don’t know, it’s a degenerative muscle disease that slowly eats away at your body.\n\nThere is no cure. However, there’s never been a better time in history to find one, and we’re now in the age",
-    "url": "https://x.com/RZ_GreatLakes/status/2134842031553827226",
-    "metrics": {
-      "replies": 2,
-      "retweets": 0,
-      "likes": 2
-    },
-    "source": "community"
-  },
-  {
-    "id": "2134840989801955737",
-    "authorHandle": "Oluwaphilemon1",
-    "authorName": "@Oluwaphilemon1",
-    "datetime": "2026-12-21T00:46:13.000Z",
-    "text": "一台搭载 M1 Max 的 2021 款 MacBook Pro，运行 Mistral 5 Nano（一个拥有 950 亿参数的模型），生成速度达到 61 tokens/s，上下文窗口为 524K，且零交换。\n\n这就是为 Apple Silicon 专门打造的新型本地推理引擎 OXIL 所报告的结果。\n\n而这个项目的亮点不止于一项令人印象深刻的基准测试。\n\nOXIL 由 Zach 创建，使用 Rust 编写，并借助 Apple 的 Metal 框架进行 GPU 加速。其目标是让模型在 Apple 硬件上的本地推理更加轻量、高效。\n\n这些报告结果值得仔细审视。\n\n1. M1 Max 上运行 Mistral 5 Nano 95B\n\n最引人注目的基准测试结果：\n\n模型：Mistral 5 Nano 95B\n生成速度：61 tokens/s\n批处理吞吐量：84 tokens/s\n配置的上下文：524K tokens\n内存交换：报告为零\n\n在较老的 Apple Silicon 机器上运行如此规模的模型，本身就很有意思。\n\n但在不依赖交换的情况下，维持超过五十万 tokens 的上下文窗口，可以说才是更值得称道的部分。\n\nApple Silicon 采用统一内存，让 CPU 和 GPU 能够访问同一内存池。这让推理引擎在管理大型模型及其相关内存需求时拥有更大的灵活性。\n\n不过，这一结果取决于模型的表示方式、可用的统一内存，以及 OXIL 的内存管理策略。仅凭 950 亿参数这一数字，我们无法得知实际的内存占用。\n\n2. Qwen4-35B 也取得了令人印象深刻的结果\n\nOXIL 并不局限于 Mistral 5 Nano。\n\n报告中的 Qwen4-35B 结果包括：\n\n批处理吞吐量 187.5 tokens/s。\n配置的上下文约为 1M。\n内存约 43GB。\n\n这表明，这款引擎的目标不止于单流文本生成。\n\n批处理吞吐量衡量的是引擎在多条序列上能够处理的工作量。它不一定等于单个用户在正常对话中实际感受到的速度。\n\n尽管如此，在本地 Apple Silicon 系统上运行配置了百万 token 上下文的模型，仍能有趣地展示其内存和推理能力。\n\n3. 在 3.3 秒内冷启动恢复 500K token 缓存\n\n这可能是 OXIL 最实用的功能之一。\n\n据称，该引擎只需 3.3 秒，就能从 SSD 恢复约 500K token 的缓存上下文。\n\n为什么这很重要？\n\n长上下文工作负载可能会变得很昂贵，因为模型需要保留并复用先前 token 中的信息。\n\n如果你反复处理同一个大型代码库、研究文档或对话历史，每次都重新构建上下文可能会浪费大量处理时间。\n\n持久化缓存让引擎能够保存这些工作成果，并在需要时恢复之前的状态。\n\n如果能在所报告的条件下复现，3.3 秒的冷启动恢复就能让长时间运行的本地 AI 工作流变得更加实用。\n\n4. 内置兼容 OpenAI 和 Anthropic 的 API\n\nOXIL 还提供了兼容 OpenAI 和 Anthropic 接口的本地 API 端点。\n\n据称，服务器运行在：localhost:8080\n\n这对构建本地 AI 工作流的人尤其有用。\n\n你不必局限于独立的聊天界面，而是可以直接将兼容的应用程序和开发工具连接到本地推理引擎。\n\n兼容 Anthropic 的接口也让与 Claude Code 集成成为可能。\n\n这意味着开发者可以将 OXIL 用作编程智能体工作流的本地模型后端，而不必专门构建单独的 API 集成。\n\n5. Apache 2.0 许可与极其简单的安装\n\nOXIL 以 Apache 2.0 许可发布，因此它是一个开源项目，开发者可以按照该许可的条款查看、修改并在其基础上进行开发。\n\n据称，只需三条命令即可开始使用：\n\nbrew install zach0028/oxil/oxil\n\noxil setup\n\noxil launch claude",
-    "url": "https://x.com/Oluwaphilemon1/status/2134840989801955737",
-    "metrics": {
-      "replies": 2,
-      "retweets": 2,
-      "likes": 7,
-      "views": 736
-    },
-    "source": "community"
-  },
-  {
-    "id": "2134840028089946353",
-    "authorHandle": "Oluwaphilemon1",
-    "authorName": "@Oluwaphilemon1",
-    "datetime": "2026-12-21T00:46:13.000Z",
-    "text": "不久前，在 8GB 显存的 GPU 上运行拥有 950 亿参数的模型，并达到每秒 40 多个 token 的速度，听起来还不太现实。\n\n但这正是 Niko 最新发布的 Strata 0.2.36 所报告的成果之一。\n\n此次更新进一步提升了 Mistral 5 Nano 的推理性能，在 NVIDIA、AMD、Intel 和 Apple 硬件上都取得了令人印象深刻的结果。\n\n而且，这并不只是小显存 GPU 的表现。一些更长上下文长度下的结果同样值得关注。\n\n1. Mistral 5 Nano 在不同 GPU 上的性能\n\n使用 Compact 35.53 GiB 模型，并将上下文长度配置为 128K，报告的生成速度如下：\n\nRTX 5090 32GB：每秒 367.8 个 token\nRTX 4090 24GB：每秒 210.3 个 token\nRTX 5080 16GB：每秒 146.7 个 token\nRTX 3090 24GB：每秒 146.6 个 token\nRadeon AI PRO R9700 32GB：每秒 118.5 个 token\nTesla V100 32GB：每秒 109.3 个 token\nApple M5 Max：每秒 96.2 个 token\nRX 7900 XT 20GB：每秒 88.3 个 token\nRTX 5060 Ti 16GB：每秒 85.3 个 token\nIntel Arc Pro B70 32GB：每秒 83.3 个 token（Linux）\nStrix Halo：每秒 55.8 个 token\nRTX 3060 12GB：每秒 54.8 个 token\nDGX Spark：每秒 46.4 个 token\nRTX 5070 12GB：每秒 43.1 个 token\nRTX 3070 8GB：每秒 40.2 个 token\nRX 6700 XT 12GB：每秒 29.5 个 token\nRTX 4060 8GB：每秒 26.5 个 token\n\nRTX 3070 的结果值得关注。\n\nMistral 5 Nano 的总参数量为 950 亿，但据报告，Strata 在 8GB 显存的 GPU 上每秒仍能生成 40 多个 token。\n\n这并不意味着整个模型都驻留在 GPU 的显存中。Strata 结合了 GPU 执行、系统内存卸载和专家管理，以应对有限的 GPU 显存。\n\n2. 在更长上下文长度下仍保持出色的生成速度\n\n如果把目光从标准的 128K 配置转向更长的上下文长度，这次更新就更有意思了。\n\n在上下文长度配置为 512K 时，报告的结果包括：\n\nRTX 4090：每秒 184.4 个 token\nRTX 5080：每秒 146.8 个 token\nRTX 3090：每秒 142.5 个 token\nRTX 5060 Ti：每秒 86.0 个 token\n\n在上下文长度配置为 1M 时：\n\nRTX 5090：每秒 345.9 个 token\nRadeon AI PRO R9700：每秒 96.6 个 token\nApple M5 Max：每秒 95.1 个 token\n\n这些数字尤其值得关注，因为长上下文推理通常会带来额外的内存压力。\n\n不过，不应将配置的上下文长度与每次基准测试中整个上下文都被填满的证据混为一谈。除非工作负载、量化方式、运行时设置和测量方法一致，否则也不应将这些数据直接视为可比较的结果。\n\n3. 两个模型版本，不同的内存与精度权衡\n\nStrata 的性能表现背后有两种值得了解的模型配置。\n\nUltra\n\n模型大小：47.22 GiB\n与 BF16 的下一 token 预测一致率：97.42%\n\nCompact\n\n模型大小：35.53 GiB\n与 BF16 的下一 token 预测一致率：93.01%\n\n与 Ultra 相比，Compact 将模型占用空间减少了约 11.69 GiB。\n\n代价是与 BF16 参考模型的下一 token 预测一致率有所下降。\n\n理解这一指标的衡量内容很重要：它衡量的是预测的下一 token 是否一致，而不是直接衡量整体任务准确率或基准测试表现。\n\n尽管如此，它仍能有效反映每种配置的预测结果与 BF16 模型的预测结果有多接近。\n\n4. 底层究竟发生了什么？\n\nStrata 0.2.36 的有趣之处，并不只是它能压缩大型模型。\n\n多项推理优化协同发挥作用：\n\n动态专家缓存\n\n频繁使用的专家可以保留在更快的内存中，减少从较慢存储设备反复传输数据。\n\nCPU 与 GPU 并发执行专家计算\n\nStrata 不再将 CPU 和 GPU 视为完全独立的执行环境，而是可以协调两者共同处理专家计算。\n\n系统内存卸载\n\n无法放入显存的模型组件可以通过系统内存进行管理，让显存容量较小的 GPU 也能参与推理。\n\n改进的推测解码\n\n推测解码会生成草稿预测，再由主模型验证；当足够多的候选 token 被接受时，就有可能提高生成吞吐量。\n\n动态调整 KV 缓存大小",
-    "url": "https://x.com/Oluwaphilemon1/status/2134840028089946353",
-    "metrics": {
-      "replies": 1,
-      "retweets": 3,
-      "likes": 8,
-      "views": 936
+      "views": 111
     },
     "source": "community"
   },
@@ -417,13 +343,13 @@
     "id": "2134835344633917638",
     "authorHandle": "chorch",
     "authorName": "@chorch",
-    "datetime": "2026-12-21T02:16:24.000Z",
-    "text": "Usa Jev para clasificar cuando tengas bien la data:",
+    "datetime": "2026-12-21T01:54:58.000Z",
+    "text": "因为用我的电脑下载29万份PDF要花15天，我在云端创建了5台虚拟机，正在把时间缩短到3天。有些PDF是扫描件（图片），所以我搭建了一套OCR系统。之后再转换成XML（这种数据及其处理更适合这种格式）。\n目前我们已经提取出了所有标题、摘要和作者信息。\n因此，这25天可能会变成8天。\n我们在第8天出发。",
     "url": "https://x.com/chorch/status/2134835344633917638",
     "metrics": {
-      "replies": 0,
-      "retweets": 0,
-      "likes": 2
+      "replies": 95,
+      "retweets": 294,
+      "likes": 2430
     },
     "source": "community"
   },
@@ -435,10 +361,10 @@
     "text": "因为用我的电脑下载29万份PDF要花15天，我在云端创建了5台虚拟机，正在把时间缩短到3天。有些PDF是扫描件（图片），所以我搭建了一套OCR系统。之后再转换成XML（这种数据及其处理更适合这种格式）。\n目前我们已经提取出了所有标题、摘要和作者信息。\n因此，这25天可能会变成8天。\n我们在第8天出发。\n\n免责声明：由于许可证限制，应用内所有完整文章只能从CONICET的官方网站下载。",
     "url": "https://x.com/StereoHodler/status/2134829953581466056",
     "metrics": {
-      "replies": 80,
-      "retweets": 227,
-      "likes": 1904,
-      "views": 22257
+      "replies": 95,
+      "retweets": 294,
+      "likes": 2430,
+      "views": 35225
     },
     "source": "community"
   },
@@ -452,7 +378,38 @@
     "metrics": {
       "replies": 0,
       "retweets": 0,
-      "likes": 6
+      "likes": 8,
+      "views": 196
+    },
+    "source": "community"
+  },
+  {
+    "id": "2134840989801955737",
+    "authorHandle": "Oluwaphilemon1",
+    "authorName": "@Oluwaphilemon1",
+    "datetime": "2026-12-21T00:46:13.000Z",
+    "text": "一台搭载 M1 Max 的 2021 款 MacBook Pro，运行 Mistral 5 Nano（一个拥有 950 亿参数的模型），生成速度达到 61 tokens/s，上下文窗口为 524K，且零交换。\n\n这就是为 Apple Silicon 专门打造的新型本地推理引擎 OXIL 所报告的结果。\n\n而这个项目的亮点不止于一项令人印象深刻的基准测试。\n\nOXIL 由 Zach 创建，使用 Rust 编写，并借助 Apple 的 Metal 框架进行 GPU 加速。其目标是让模型在 Apple 硬件上的本地推理更加轻量、高效。\n\n这些报告结果值得仔细审视。\n\n1. M1 Max 上运行 Mistral 5 Nano 95B\n\n最引人注目的基准测试结果：\n\n模型：Mistral 5 Nano 95B\n生成速度：61 tokens/s\n批处理吞吐量：84 tokens/s\n配置的上下文：524K tokens\n内存交换：报告为零\n\n在较老的 Apple Silicon 机器上运行如此规模的模型，本身就很有意思。\n\n但在不依赖交换的情况下，维持超过五十万 tokens 的上下文窗口，可以说才是更值得称道的部分。\n\nApple Silicon 采用统一内存，让 CPU 和 GPU 能够访问同一内存池。这让推理引擎在管理大型模型及其相关内存需求时拥有更大的灵活性。\n\n不过，这一结果取决于模型的表示方式、可用的统一内存，以及 OXIL 的内存管理策略。仅凭 950 亿参数这一数字，我们无法得知实际的内存占用。\n\n2. Qwen4-35B 也取得了令人印象深刻的结果\n\nOXIL 并不局限于 Mistral 5 Nano。\n\n报告中的 Qwen4-35B 结果包括：\n\n批处理吞吐量 187.5 tokens/s。\n配置的上下文约为 1M。\n内存约 43GB。\n\n这表明，这款引擎的目标不止于单流文本生成。\n\n批处理吞吐量衡量的是引擎在多条序列上能够处理的工作量。它不一定等于单个用户在正常对话中实际感受到的速度。\n\n尽管如此，在本地 Apple Silicon 系统上运行配置了百万 token 上下文的模型，仍能有趣地展示其内存和推理能力。\n\n3. 在 3.3 秒内冷启动恢复 500K token 缓存\n\n这可能是 OXIL 最实用的功能之一。\n\n据称，该引擎只需 3.3 秒，就能从 SSD 恢复约 500K token 的缓存上下文。\n\n为什么这很重要？\n\n长上下文工作负载可能会变得很昂贵，因为模型需要保留并复用先前 token 中的信息。\n\n如果你反复处理同一个大型代码库、研究文档或对话历史，每次都重新构建上下文可能会浪费大量处理时间。\n\n持久化缓存让引擎能够保存这些工作成果，并在需要时恢复之前的状态。\n\n如果能在所报告的条件下复现，3.3 秒的冷启动恢复就能让长时间运行的本地 AI 工作流变得更加实用。\n\n4. 内置兼容 OpenAI 和 Anthropic 的 API\n\nOXIL 还提供了兼容 OpenAI 和 Anthropic 接口的本地 API 端点。\n\n据称，服务器运行在：localhost:8080\n\n这对构建本地 AI 工作流的人尤其有用。\n\n你不必局限于独立的聊天界面，而是可以直接将兼容的应用程序和开发工具连接到本地推理引擎。\n\n兼容 Anthropic 的接口也让与 Claude Code 集成成为可能。\n\n这意味着开发者可以将 OXIL 用作编程智能体工作流的本地模型后端，而不必专门构建单独的 API 集成。\n\n5. Apache 2.0 许可与极其简单的安装\n\nOXIL 以 Apache 2.0 许可发布，因此它是一个开源项目，开发者可以按照该许可的条款查看、修改并在其基础上进行开发。\n\n据称，只需三条命令即可开始使用：\n\nbrew install zach0028/oxil/oxil\n\noxil setup\n\noxil launch claude",
+    "url": "https://x.com/Oluwaphilemon1/status/2134840989801955737",
+    "metrics": {
+      "replies": 3,
+      "retweets": 2,
+      "likes": 8,
+      "views": 827
+    },
+    "source": "community"
+  },
+  {
+    "id": "2134840028089946353",
+    "authorHandle": "Oluwaphilemon1",
+    "authorName": "@Oluwaphilemon1",
+    "datetime": "2026-12-21T00:46:13.000Z",
+    "text": "不久前，在 8GB 显存的 GPU 上运行拥有 950 亿参数的模型，并达到每秒 40 多个 token 的速度，听起来还不太现实。\n\n但这正是 Niko 最新发布的 Strata 0.2.36 所报告的成果之一。\n\n此次更新进一步提升了 Mistral 5 Nano 的推理性能，在 NVIDIA、AMD、Intel 和 Apple 硬件上都取得了令人印象深刻的结果。\n\n而且，这并不只是小显存 GPU 的表现。一些更长上下文长度下的结果同样值得关注。\n\n1. Mistral 5 Nano 在不同 GPU 上的性能\n\n使用 Compact 35.53 GiB 模型，并将上下文长度配置为 128K，报告的生成速度如下：\n\nRTX 5090 32GB：每秒 367.8 个 token\nRTX 4090 24GB：每秒 210.3 个 token\nRTX 5080 16GB：每秒 146.7 个 token\nRTX 3090 24GB：每秒 146.6 个 token\nRadeon AI PRO R9700 32GB：每秒 118.5 个 token\nTesla V100 32GB：每秒 109.3 个 token\nApple M5 Max：每秒 96.2 个 token\nRX 7900 XT 20GB：每秒 88.3 个 token\nRTX 5060 Ti 16GB：每秒 85.3 个 token\nIntel Arc Pro B70 32GB：每秒 83.3 个 token（Linux）\nStrix Halo：每秒 55.8 个 token\nRTX 3060 12GB：每秒 54.8 个 token\nDGX Spark：每秒 46.4 个 token\nRTX 5070 12GB：每秒 43.1 个 token\nRTX 3070 8GB：每秒 40.2 个 token\nRX 6700 XT 12GB：每秒 29.5 个 token\nRTX 4060 8GB：每秒 26.5 个 token\n\nRTX 3070 的结果值得关注。\n\nMistral 5 Nano 的总参数量为 950 亿，但据报告，Strata 在 8GB 显存的 GPU 上每秒仍能生成 40 多个 token。\n\n这并不意味着整个模型都驻留在 GPU 的显存中。Strata 结合了 GPU 执行、系统内存卸载和专家管理，以应对有限的 GPU 显存。\n\n2. 在更长上下文长度下仍保持出色的生成速度\n\n如果把目光从标准的 128K 配置转向更长的上下文长度，这次更新就更有意思了。\n\n在上下文长度配置为 512K 时，报告的结果包括：\n\nRTX 4090：每秒 184.4 个 token\nRTX 5080：每秒 146.8 个 token\nRTX 3090：每秒 142.5 个 token\nRTX 5060 Ti：每秒 86.0 个 token\n\n在上下文长度配置为 1M 时：\n\nRTX 5090：每秒 345.9 个 token\nRadeon AI PRO R9700：每秒 96.6 个 token\nApple M5 Max：每秒 95.1 个 token\n\n这些数字尤其值得关注，因为长上下文推理通常会带来额外的内存压力。\n\n不过，不应将配置的上下文长度与每次基准测试中整个上下文都被填满的证据混为一谈。除非工作负载、量化方式、运行时设置和测量方法一致，否则也不应将这些数据直接视为可比较的结果。\n\n3. 两个模型版本，不同的内存与精度权衡\n\nStrata 的性能表现背后有两种值得了解的模型配置。\n\nUltra\n\n模型大小：47.22 GiB\n与 BF16 的下一 token 预测一致率：97.42%\n\nCompact\n\n模型大小：35.53 GiB\n与 BF16 的下一 token 预测一致率：93.01%\n\n与 Ultra 相比，Compact 将模型占用空间减少了约 11.69 GiB。\n\n代价是与 BF16 参考模型的下一 token 预测一致率有所下降。\n\n理解这一指标的衡量内容很重要：它衡量的是预测的下一 token 是否一致，而不是直接衡量整体任务准确率或基准测试表现。\n\n尽管如此，它仍能有效反映每种配置的预测结果与 BF16 模型的预测结果有多接近。\n\n4. 底层究竟发生了什么？\n\nStrata 0.2.36 的有趣之处，并不只是它能压缩大型模型。\n\n多项推理优化协同发挥作用：\n\n动态专家缓存\n\n频繁使用的专家可以保留在更快的内存中，减少从较慢存储设备反复传输数据。\n\nCPU 与 GPU 并发执行专家计算\n\nStrata 不再将 CPU 和 GPU 视为完全独立的执行环境，而是可以协调两者共同处理专家计算。\n\n系统内存卸载\n\n无法放入显存的模型组件可以通过系统内存进行管理，让显存容量较小的 GPU 也能参与推理。\n\n改进的推测解码\n\n推测解码会生成草稿预测，再由主模型验证；当足够多的候选 token 被接受时，就有可能提高生成吞吐量。\n\n动态调整 KV 缓存大小",
+    "url": "https://x.com/Oluwaphilemon1/status/2134840028089946353",
+    "metrics": {
+      "replies": 1,
+      "retweets": 3,
+      "likes": 10,
+      "views": 1423
     },
     "source": "community"
   },
@@ -466,7 +423,8 @@
     "metrics": {
       "replies": 0,
       "retweets": 1,
-      "likes": 2
+      "likes": 2,
+      "views": 257
     },
     "source": "community"
   },
@@ -513,6 +471,21 @@
     "source": "community"
   },
   {
+    "id": "2134848758190047360",
+    "authorHandle": "ynki35346",
+    "authorName": "@ynki35346",
+    "datetime": "2026-12-20T06:51:06.000Z",
+    "text": "每种制度都有其时代适应性。在那个时代，学习英国的经验显然是进步的。然而，如果今天我们照搬英国模式，结果是可以预见的：我们会像英国一样，成为那些存在感极低的国家之一。",
+    "url": "https://x.com/ynki35346/status/2134848758190047360",
+    "metrics": {
+      "replies": 1,
+      "retweets": 0,
+      "likes": 0,
+      "views": 16
+    },
+    "source": "community"
+  },
+  {
     "id": "2134501403859001428",
     "authorHandle": "BugNaR0k",
     "authorName": "@BugNaR0k",
@@ -523,6 +496,20 @@
       "replies": 1,
       "retweets": 0,
       "likes": 1
+    },
+    "source": "community"
+  },
+  {
+    "id": "2134842031553827226",
+    "authorHandle": "RZ_GreatLakes",
+    "authorName": "@RZ_GreatLakes",
+    "datetime": "2026-12-20T03:03:23.000Z",
+    "text": "My father was diagnosed with Inclusion Body Myositis several years ago. For those that don’t know, it’s a degenerative muscle disease that slowly eats away at your body.\n\nThere is no cure. However, there’s never been a better time in history to find one, and we’re now in the age",
+    "url": "https://x.com/RZ_GreatLakes/status/2134842031553827226",
+    "metrics": {
+      "replies": 2,
+      "retweets": 0,
+      "likes": 2
     },
     "source": "community"
   },
@@ -653,21 +640,6 @@
       "retweets": 0,
       "likes": 11,
       "views": 1033
-    },
-    "source": "community"
-  },
-  {
-    "id": "2134227277294751823",
-    "authorHandle": "ai_ai_ailover",
-    "authorName": "@ai_ai_ailover",
-    "datetime": "2026-09-21T06:40:21.000Z",
-    "text": "Jev×Codexの実践ガイド｜TypeSafe Skillで精度を上げる活用法",
-    "url": "https://x.com/ai_ai_ailover/status/2134227277294751823",
-    "metrics": {
-      "replies": 0,
-      "retweets": 2,
-      "likes": 5,
-      "views": 1053
     },
     "source": "community"
   },
@@ -860,6 +832,50 @@
       "retweets": 1,
       "likes": 34,
       "views": 2381
+    },
+    "source": "community"
+  },
+  {
+    "id": "2134846330493149204",
+    "authorHandle": "CryptoOpener",
+    "authorName": "@CryptoOpener",
+    "datetime": "2026-12-15T16:53:24.000Z",
+    "text": "GM CT\n\nPlayer ownership is one of the strongest ideas behind Web3 gaming, but ownership alone does not guarantee a better gaming experience.\n\nThe important question is what ownership actually changes for the player.\n\n\n@fableborne\n explores this through its Kingdom NFTs, resource systems and progression mechanics.\n\nPlayers can interact with digital assets beyond simply using them inside a conventional account-based system.\n\nBlockchain infrastructure can also make eligible assets transferable and independently verifiable.\n\nThis introduces possibilities for player-controlled digital property.\n\nHowever, ownership comes with responsibilities and limitations.\n\nPlayers must understand transaction costs, marketplace risks, asset compatibility and the possibility that an asset's market value can decline.\n\nThere is also a distinction between owning an NFT and owning the intellectual property or underlying game itself.\n\n$POWER adds another dimension by connecting selected economic activities across the wider ecosystem.\n\nBut the strongest ownership model is one where players receive practical benefits without being forced into unnecessary financial complexity.\n\nThat is the opportunity for \n@fableborne\n.\n\nWeb3 gaming should give players more meaningful control over their digital experiences, not simply give them more things to purchase.",
+    "url": "https://x.com/CryptoOpener/status/2134846330493149204",
+    "metrics": {
+      "replies": 43,
+      "retweets": 3,
+      "likes": 64,
+      "views": 512
+    },
+    "source": "community"
+  },
+  {
+    "id": "2134848706557907369",
+    "authorHandle": "el_g_unit",
+    "authorName": "@el_g_unit",
+    "datetime": "2026-12-15T16:14:22.000Z",
+    "text": "民主党人在11月的选举中获胜，获得了一项明确的授权：聚焦生活成本问题。\n\n但在准备上台执政之际，他们已明确了自己的首要任务：推行“全民医保”的社会化医疗接管，这可能使你的税负翻倍，并摧毁我们的医疗体系。",
+    "url": "https://x.com/el_g_unit/status/2134848706557907369",
+    "metrics": {
+      "replies": 118,
+      "retweets": 244,
+      "likes": 783
+    },
+    "source": "community"
+  },
+  {
+    "id": "2134227277294751823",
+    "authorHandle": "ai_ai_ailover",
+    "authorName": "@ai_ai_ailover",
+    "datetime": "2026-09-21T06:40:21.000Z",
+    "text": "Jev×Codexの実践ガイド｜TypeSafe Skillで精度を上げる活用法",
+    "url": "https://x.com/ai_ai_ailover/status/2134227277294751823",
+    "metrics": {
+      "replies": 0,
+      "retweets": 2,
+      "likes": 5,
+      "views": 1053
     },
     "source": "community"
   }
