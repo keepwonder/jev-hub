@@ -1,15 +1,57 @@
 [
   {
+    "id": "2135244021744460110",
+    "authorHandle": "CompleteSkeptic",
+    "authorName": "Diogo Almeida@CompleteSkeptic",
+    "datetime": "2026-12-22T05:20:20.000Z",
+    "text": "信不信由你，这是一个极其对用户友好的举措……\n\n结构化输出对用户来说是个巨大的坑，出错几乎总是更好的选择\n\n简单解释一下：如果模型输出的内容在语法上无效，那它（按定义）就是困惑的，而强迫它输出语法有效的内容，很可能只会让语义上的表现更差（而这才是大语言模型的全部意义所在）",
+    "url": "https://x.com/CompleteSkeptic/status/2135244021744460110",
+    "metrics": {
+      "replies": 58,
+      "retweets": 33,
+      "likes": 501
+    },
+    "source": "founder"
+  },
+  {
+    "id": "2135232454495809773",
+    "authorHandle": "CompleteSkeptic",
+    "authorName": "Diogo Almeida@CompleteSkeptic",
+    "datetime": "2026-12-22T04:34:22.000Z",
+    "text": "澄清一下，我们连“你是 Jev 吗？”→“是”这种简单的东西都不放进模型，是因为这样做会割裂智能，造成参差不齐\n\n我们非常非常非常在意让智能保持平滑、不参差不齐，所以我们不敢把这种偏见放进模型",
+    "url": "https://x.com/CompleteSkeptic/status/2135232454495809773",
+    "metrics": {
+      "replies": 19,
+      "retweets": 17,
+      "likes": 485
+    },
+    "source": "founder"
+  },
+  {
+    "id": "2135163643717407124",
+    "authorHandle": "CompleteSkeptic",
+    "authorName": "Diogo Almeida@CompleteSkeptic",
+    "datetime": "2026-12-22T00:00:56.000Z",
+    "text": "你是好人时会做的事",
+    "url": "https://x.com/CompleteSkeptic/status/2135163643717407124",
+    "metrics": {
+      "replies": 7,
+      "retweets": 8,
+      "likes": 349
+    },
+    "source": "founder"
+  },
+  {
     "id": "2134903838104854876",
     "authorHandle": "CompleteSkeptic",
     "authorName": "Diogo Almeida@CompleteSkeptic",
-    "datetime": "2026-12-20T20:08:58.000Z",
-    "text": "我们对这件事有几个假设：\n\n(1) 质量。用户很快就发现，在基准测试中刷高系统一/决策模型的分数有多容易：只要忽略噪声，就能真正判断模型的可靠性。这有点像现在的大语言模型（基准测试大多被忽视，大家更看重感觉），但可能发生得快得多。\n\n(2) 营销 / 品牌。要么是与质量无关的因素（“他们开创了这个领域，所以肯定是最强的”或“他们很爱开发者”），要么是与质量间接相关的因素（听说他们的模型特别好，但自己并没有直接用过）。\n\n(3) 粘性。与有人类参与其中的大语言模型不同，软件一旦跑起来，你真的不太想更新它，所以追逐基准测试的人应该会更少。\n\n(4) 速度！\n\n根据内部数据，(1) 似乎最有可能，但看到这个领域不断发展和了解更多，还是很令人兴奋！",
+    "datetime": "2026-12-21T06:48:34.000Z",
+    "text": "我们对这件事有几个假设：\n\n(1) 质量。用户很快就发现，在基准测试中刷高系统一/决策模型的分数有多容易：只要忽略噪声，就能真正判断模型的可靠性。这有点像现在的大语言模型（基准测试大多被忽视，大家更看重感觉），但可能发生得快得多。\n\n(2) 营销 /",
     "url": "https://x.com/CompleteSkeptic/status/2134903838104854876",
     "metrics": {
       "replies": 29,
       "retweets": 10,
-      "likes": 174,
+      "likes": 175,
       "views": 23815
     },
     "source": "founder"
@@ -24,7 +66,7 @@
     "metrics": {
       "replies": 12,
       "retweets": 3,
-      "likes": 70
+      "likes": 71
     },
     "source": "founder"
   },
@@ -74,13 +116,14 @@
     "id": "2133435039685943762",
     "authorHandle": "CompleteSkeptic",
     "authorName": "Diogo Almeida@CompleteSkeptic",
-    "datetime": "2026-12-17T05:32:05.000Z",
-    "text": "还忘了说，我们打五折，鼓励大家试试我们迄今为止最好的模型！（我一直不喜欢实验室搞促销价，所以我们这次想试试看，因为大家似乎挺喜欢的！）\n\n我们经常被问到一个问题：我们怎么判断它更好了／它应该在哪些方面更好！（1）我们讨厌（公开的智能）基准测试，（2）我们不会按简单的领域来衡量能力",
+    "datetime": "2026-12-16T23:05:04.000Z",
+    "text": "还忘了说，我们打五折，鼓励大家试试我们迄今为止最好的模型！（我一直不喜欢实验室搞促销价，所以我们这次想试试看，因为大家似乎挺喜欢的！）\n\n我们经常被问到一个问题：我们怎么判断它更好了／它应该在哪些方面更好！（1）我们讨厌（公开的智能）基准测试，（2）我们不会按简单的领域来衡量能力\n\n我们不认为智能就是完成提取／工具调用／相关性这类任务，或是安全／法律／医疗这类领域的任务，而是看它在缺乏稳健性时会出现哪些类型的错误（也就是说，我们会找到根本问题并解决它们）\n\n它应该是整体更顺畅、更好的智能（也就是更少参差不齐），这种提升会让人感受到，而不是靠测量出来！",
     "url": "https://x.com/CompleteSkeptic/status/2133435039685943762",
     "metrics": {
       "replies": 12,
       "retweets": 5,
-      "likes": 109
+      "likes": 109,
+      "views": 15279
     },
     "source": "founder"
   },
@@ -88,13 +131,14 @@
     "id": "2133419219954122930",
     "authorHandle": "CompleteSkeptic",
     "authorName": "Diogo Almeida@CompleteSkeptic",
-    "datetime": "2026-12-17T04:29:13.000Z",
+    "datetime": "2026-12-17T01:28:09.000Z",
     "text": "最喜欢大家喜欢无聊的东西了 🫶",
     "url": "https://x.com/CompleteSkeptic/status/2133419219954122930",
     "metrics": {
       "replies": 2,
       "retweets": 0,
-      "likes": 32
+      "likes": 32,
+      "views": 7084
     },
     "source": "founder"
   },
@@ -108,7 +152,7 @@
     "metrics": {
       "replies": 37,
       "retweets": 33,
-      "likes": 797
+      "likes": 798
     },
     "source": "founder"
   },
@@ -116,13 +160,14 @@
     "id": "2133334888552317396",
     "authorHandle": "CompleteSkeptic",
     "authorName": "Diogo Almeida@CompleteSkeptic",
-    "datetime": "2026-12-16T22:54:07.000Z",
+    "datetime": "2026-12-16T22:14:15.000Z",
     "text": "他们不让我把它叫作 Jevery 播客",
     "url": "https://x.com/CompleteSkeptic/status/2133334888552317396",
     "metrics": {
       "replies": 5,
       "retweets": 4,
-      "likes": 66
+      "likes": 66,
+      "views": 10092
     },
     "source": "founder"
   },
@@ -130,13 +175,14 @@
     "id": "2133258879647821889",
     "authorHandle": "CompleteSkeptic",
     "authorName": "Diogo Almeida@CompleteSkeptic",
-    "datetime": "2026-12-16T17:52:05.000Z",
+    "datetime": "2026-12-16T17:44:49.000Z",
     "text": "我今天要直播做点什么（你知道肯定会很疯 💅）",
     "url": "https://x.com/CompleteSkeptic/status/2133258879647821889",
     "metrics": {
       "replies": 4,
       "retweets": 1,
-      "likes": 38
+      "likes": 38,
+      "views": 6868
     },
     "source": "founder"
   },
@@ -151,7 +197,7 @@
       "replies": 7,
       "retweets": 5,
       "likes": 159,
-      "views": 24517
+      "views": 24853
     },
     "source": "founder"
   },
@@ -392,51 +438,6 @@
       "retweets": 7,
       "likes": 231,
       "views": 30374
-    },
-    "source": "founder"
-  },
-  {
-    "id": "2125639844642832774",
-    "authorHandle": "CompleteSkeptic",
-    "authorName": "Diogo Almeida@CompleteSkeptic",
-    "datetime": "2026-11-25T17:16:46.000Z",
-    "text": "还有人跟我一样，希望詹森那件事发生在上个月吗？那样的话，万圣节装扮的创意空间简直太绝了。",
-    "url": "https://x.com/CompleteSkeptic/status/2125639844642832774",
-    "metrics": {
-      "replies": 7,
-      "retweets": 3,
-      "likes": 161,
-      "views": 18073
-    },
-    "source": "founder"
-  },
-  {
-    "id": "2125304053307781200",
-    "authorHandle": "CompleteSkeptic",
-    "authorName": "Diogo Almeida@CompleteSkeptic",
-    "datetime": "2026-11-24T19:02:27.000Z",
-    "text": "说实话，我喜欢叫AI“骰子”——需要更高的可靠性！",
-    "url": "https://x.com/CompleteSkeptic/status/2125304053307781200",
-    "metrics": {
-      "replies": 2,
-      "retweets": 0,
-      "likes": 26,
-      "views": 5577
-    },
-    "source": "founder"
-  },
-  {
-    "id": "2126131032026169553",
-    "authorHandle": "CompleteSkeptic",
-    "authorName": "Diogo Almeida@CompleteSkeptic",
-    "datetime": "2026-11-24T14:57:30.000Z",
-    "text": "超棒的解释：如何像工程师一样思考，与jev一起！！！\n\n逻辑应该在代码中，而不是在提示中！（主要是，特别是如果你想让你的软件在后台运行）",
-    "url": "https://x.com/CompleteSkeptic/status/2126131032026169553",
-    "metrics": {
-      "replies": 21,
-      "retweets": 20,
-      "likes": 542,
-      "views": 32516
     },
     "source": "founder"
   }

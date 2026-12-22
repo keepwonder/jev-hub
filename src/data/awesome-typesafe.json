@@ -1,12 +1,12 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-22T13:12:43.104Z",
+    "lastUpdated": "2026-12-22T22:39:59.696Z",
     "totalFound": 2163,
-    "shownCount": 506,
+    "shownCount": 507,
     "languages": [
       {
         "name": "Python",
-        "count": 223
+        "count": 224
       },
       {
         "name": "TypeScript",
@@ -100,8 +100,8 @@
       "owner": "jaredpalmer",
       "description": "Jev-like family of decision models built on top of Qwen3.5/3.8 you can train and run on your own",
       "url": "https://github.com/jaredpalmer/kev",
-      "stars": 10943,
-      "forks": 772,
+      "stars": 10947,
+      "forks": 773,
       "language": "Python",
       "topics": [
         "decision-model",
@@ -120,7 +120,7 @@
       "owner": "jev-chat",
       "description": "The chat decision assistant: before you reply, Jev reads the chat, judges intent and risk, and drafts replies you fill in with one tap. You press send. Android · Windows · macOS · iOS | 聊天辅助决策工具：先看懂对方",
       "url": "https://github.com/jev-chat/jev-chat-jarvis",
-      "stars": 8723,
+      "stars": 8726,
       "forks": 1369,
       "language": "Kotlin",
       "topics": [
@@ -146,15 +146,15 @@
       "owner": "tamaratran",
       "description": "Claude Code plugin that replaces the compaction summary with Jev decisions: every tool call and result is scored in one fast request, stale ones are dropped or truncated, everything kept stays verbati",
       "url": "https://github.com/tamaratran/fast-jev-compaction",
-      "stars": 8079,
-      "forks": 605,
+      "stars": 8078,
+      "forks": 604,
       "language": "TypeScript",
       "topics": [],
       "tags": [
         "Claude Code"
       ],
       "createdAt": "2026-09-17",
-      "updatedAt": "2026-12-21",
+      "updatedAt": "2026-12-22",
       "pushedAt": "2026-09-18"
     },
     {
@@ -178,8 +178,8 @@
       "owner": "dzhng",
       "description": "Find code by asking what it does. A CLI for coding agents that uses Jev to discover relevant files and source context.",
       "url": "https://github.com/dzhng/jevgrep",
-      "stars": 3391,
-      "forks": 255,
+      "stars": 3390,
+      "forks": 254,
       "language": "TypeScript",
       "topics": [
         "ai-sdk",
@@ -201,7 +201,7 @@
         "Search"
       ],
       "createdAt": "2026-09-26",
-      "updatedAt": "2026-12-21",
+      "updatedAt": "2026-12-22",
       "pushedAt": "2026-11-12"
     },
     {
@@ -210,7 +210,7 @@
       "description": "One AI trade decision every Monad block. Jev on Kuru MON-USDC.",
       "url": "https://github.com/jarrodwatts/jev-trader",
       "stars": 3182,
-      "forks": 601,
+      "forks": 602,
       "language": "TypeScript",
       "topics": [],
       "tags": [
@@ -241,7 +241,7 @@
       "owner": "yibie",
       "description": "A curated list of public projects, integrations, and discussions built on Jev — TypeSafe AI's System One model for typed decisions.",
       "url": "https://github.com/yibie/awesome-jev",
-      "stars": 2700,
+      "stars": 2701,
       "forks": 400,
       "language": "Python",
       "topics": [
@@ -278,8 +278,8 @@
       "owner": "nokia-applied-research",
       "description": "Turn any LLM into a Jev-style decision model: typed decisions, real probabilities, no training. (continue updating, welcome any issue and PR request)",
       "url": "https://github.com/nokia-applied-research/AnyJev",
-      "stars": 1745,
-      "forks": 193,
+      "stars": 1744,
+      "forks": 192,
       "language": "Python",
       "topics": [
         "calibration",
@@ -295,7 +295,7 @@
         "Search"
       ],
       "createdAt": "2026-09-21",
-      "updatedAt": "2026-12-21",
+      "updatedAt": "2026-12-22",
       "pushedAt": "2026-10-21"
     },
     {
@@ -303,7 +303,7 @@
       "owner": "ollaya-dev",
       "description": "Jev-compatible API server for open decision models. Ollama for decision models: pull and serve 29 model families (Laya, pplx-decider, Clef, Winnow, coba...) locally or self-hosted behind /v1/systemone",
       "url": "https://github.com/ollaya-dev/ollaya",
-      "stars": 1535,
+      "stars": 1539,
       "forks": 98,
       "language": "Rust",
       "topics": [
@@ -401,7 +401,7 @@
       "owner": "AgriciDaniel",
       "description": "Live SEO audit for any website from one homepage URL, judged by Jev. PDF, XLSX and Markdown reports.",
       "url": "https://github.com/AgriciDaniel/jev-seo",
-      "stars": 1133,
+      "stars": 1134,
       "forks": 158,
       "language": "Python",
       "topics": [],
@@ -409,7 +409,7 @@
         "Tool"
       ],
       "createdAt": "2026-09-22",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-22",
       "pushedAt": "2026-09-22"
     },
     {
@@ -417,7 +417,7 @@
       "owner": "heyjunpenn",
       "description": "A verified, community-maintained catalog of 997 open-source projects built with Jev.",
       "url": "https://github.com/heyjunpenn/awesome-jev",
-      "stars": 1120,
+      "stars": 1121,
       "forks": 86,
       "language": "Astro",
       "topics": [
@@ -524,7 +524,7 @@
       "owner": "mode-io",
       "description": "Native vLLM serving for Jev decision models",
       "url": "https://github.com/mode-io/vllm-jev",
-      "stars": 961,
+      "stars": 962,
       "forks": 30,
       "language": "Python",
       "topics": [],
@@ -540,7 +540,7 @@
       "owner": "Valen-Team",
       "description": "Open multimodal decision models, 0.8B to 27B, for text, images and video. Decide with probabilities over your own candidates and locate with bounding boxes, in place of generated text. Free API, ONNX,",
       "url": "https://github.com/Valen-Team/Valen",
-      "stars": 960,
+      "stars": 961,
       "forks": 87,
       "language": "Python",
       "topics": [
@@ -609,8 +609,8 @@
       "owner": "jev-chat",
       "description": "JevChat-Windows：聊天窗口旁挂的回复辅助。窗口截图 + 本地离线 OCR 读对方消息 → Jev 判断意图 → 3 条候选一键填入，发送永远手动",
       "url": "https://github.com/jev-chat/jev-chat-windows",
-      "stars": 923,
-      "forks": 208,
+      "stars": 925,
+      "forks": 209,
       "language": "Python",
       "topics": [
         "chat-assistant",
@@ -676,8 +676,8 @@
       "owner": "AnotiaWang",
       "description": "A curated list of decision models (System One / typed decision models): hosted APIs, open-weight models, runtimes, SDKs, applications, benchmarks, and papers.",
       "url": "https://github.com/AnotiaWang/awesome-decision-models",
-      "stars": 795,
-      "forks": 158,
+      "stars": 796,
+      "forks": 159,
       "language": "Python",
       "topics": [
         "ai-agents",
@@ -696,7 +696,7 @@
         "Agent"
       ],
       "createdAt": "2026-09-17",
-      "updatedAt": "2026-12-21",
+      "updatedAt": "2026-12-22",
       "pushedAt": "2026-12-21"
     },
     {
@@ -857,7 +857,7 @@
       "description": "MinusPod is a self-hosted server that removes ads before you ever hit play",
       "url": "https://github.com/ttlequals0/MinusPod",
       "stars": 647,
-      "forks": 72,
+      "forks": 74,
       "language": "Python",
       "topics": [
         "ad-remover",
@@ -921,6 +921,43 @@
       "pushedAt": "2026-12-21"
     },
     {
+      "name": "Flide",
+      "owner": "OmniJev",
+      "description": "🔥🔥 The extremely fast inference engine for Jev-style decision models, up to 9.5x faster than vLLM and SGLang",
+      "url": "https://github.com/OmniJev/Flide",
+      "stars": 628,
+      "forks": 47,
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "cuda",
+        "decision-making",
+        "decision-model",
+        "deterministic-inference",
+        "gemma",
+        "inference-engine",
+        "jev",
+        "kv-cache",
+        "llm",
+        "llm-agents",
+        "llm-as-a-judge",
+        "llm-inference",
+        "llm-serving",
+        "multimodal",
+        "prefix-caching",
+        "pytorch",
+        "qwen",
+        "system-one",
+        "triton"
+      ],
+      "tags": [
+        "Agent"
+      ],
+      "createdAt": "2026-10-24",
+      "updatedAt": "2026-12-22",
+      "pushedAt": "2026-12-18"
+    },
+    {
       "name": "awesome-typesafe-jev",
       "owner": "AbdelStark",
       "description": "Awesome Jev: a source-backed field guide to TypeSafe's System One model, with SDKs, live demos, agent tools, and independent evaluations.",
@@ -959,48 +996,11 @@
       "pushedAt": "2026-11-01"
     },
     {
-      "name": "Flide",
-      "owner": "OmniJev",
-      "description": "🔥🔥 The extremely fast inference engine for Jev-style decision models, up to 9.5x faster than vLLM and SGLang",
-      "url": "https://github.com/OmniJev/Flide",
-      "stars": 626,
-      "forks": 47,
-      "language": "Python",
-      "topics": [
-        "ai-agents",
-        "cuda",
-        "decision-making",
-        "decision-model",
-        "deterministic-inference",
-        "gemma",
-        "inference-engine",
-        "jev",
-        "kv-cache",
-        "llm",
-        "llm-agents",
-        "llm-as-a-judge",
-        "llm-inference",
-        "llm-serving",
-        "multimodal",
-        "prefix-caching",
-        "pytorch",
-        "qwen",
-        "system-one",
-        "triton"
-      ],
-      "tags": [
-        "Agent"
-      ],
-      "createdAt": "2026-10-24",
-      "updatedAt": "2026-12-22",
-      "pushedAt": "2026-12-18"
-    },
-    {
       "name": "ldraw-nova",
       "owner": "anteloc",
       "description": "Agent tooling for generative LEGO models building, built with Astra and Opus 5.5, powered by Jev",
       "url": "https://github.com/anteloc/ldraw-nova",
-      "stars": 622,
+      "stars": 623,
       "forks": 60,
       "language": "Python",
       "topics": [
@@ -1026,7 +1026,7 @@
       "owner": "rmalde",
       "description": "Astra planner and JEV controller for Minecraft, with native recording, tested routes, and run verification.",
       "url": "https://github.com/rmalde/minecraft-agent",
-      "stars": 615,
+      "stars": 614,
       "forks": 65,
       "language": "JavaScript",
       "topics": [],
@@ -1191,7 +1191,7 @@
       "owner": "walidboulanouar",
       "description": "Awesome list of TypeSafe AI Jev use cases: 74 demos ranked by likes, 150+ GitHub repos, limits, cost and API examples. CC0",
       "url": "https://github.com/walidboulanouar/awesome-jev-use-cases",
-      "stars": 532,
+      "stars": 533,
       "forks": 83,
       "language": null,
       "topics": [
@@ -1299,7 +1299,7 @@
       "owner": "fhshaik",
       "description": "A TypeSafe/Jev agent that plays Super Mario Bros. from structured emulator state.",
       "url": "https://github.com/fhshaik/typesafe-mario",
-      "stars": 468,
+      "stars": 467,
       "forks": 64,
       "language": "Python",
       "topics": [],
@@ -1308,7 +1308,7 @@
         "Games"
       ],
       "createdAt": "2026-09-16",
-      "updatedAt": "2026-12-21",
+      "updatedAt": "2026-12-22",
       "pushedAt": "2026-09-16"
     },
     {
@@ -1347,7 +1347,7 @@
       "description": "🔥🔥 Awesome Jev:  open-source models, projects, benchmarks, and independent evaluations for Jev and System One models.",
       "url": "https://github.com/OmniJev/awesome-jev-gallery",
       "stars": 453,
-      "forks": 47,
+      "forks": 48,
       "language": "Python",
       "topics": [
         "awesome",
@@ -1397,7 +1397,7 @@
       "owner": "moritzkremb",
       "description": "Control a real browser by voice. Jev (TypeSafe System One) decides intent + target in ~300 ms per spoken word; Playwright acts — often before you finish the sentence.",
       "url": "https://github.com/moritzkremb/jev-voice-browser",
-      "stars": 438,
+      "stars": 437,
       "forks": 72,
       "language": "JavaScript",
       "topics": [],
@@ -1405,7 +1405,7 @@
         "Browser"
       ],
       "createdAt": "2026-09-17",
-      "updatedAt": "2026-12-08",
+      "updatedAt": "2026-12-22",
       "pushedAt": "2026-12-08"
     },
     {
@@ -1444,7 +1444,7 @@
       "owner": "kitze",
       "description": "WXT browser extension: Jev-powered page clutter removal with reusable template rules.",
       "url": "https://github.com/kitze/unclutter",
-      "stars": 399,
+      "stars": 398,
       "forks": 49,
       "language": "TypeScript",
       "topics": [],
@@ -1452,8 +1452,8 @@
         "Browser"
       ],
       "createdAt": "2026-09-17",
-      "updatedAt": "2026-12-09",
-      "pushedAt": "2026-12-13"
+      "updatedAt": "2026-12-22",
+      "pushedAt": "2026-12-22"
     },
     {
       "name": "keel",
@@ -1539,6 +1539,29 @@
       "pushedAt": "2026-10-15"
     },
     {
+      "name": "Jeveration",
+      "owner": "Carol-lyh",
+      "description": "[arXiv] Jeveration: System One Models Now Generate. https://arxiv.org/abs/2611.24738",
+      "url": "https://github.com/Carol-lyh/Jeveration",
+      "stars": 368,
+      "forks": 30,
+      "language": "Python",
+      "topics": [
+        "dense-prediction",
+        "image-generation",
+        "image-to-image",
+        "pytorch",
+        "text-to-image",
+        "vision-language-model"
+      ],
+      "tags": [
+        "Tool"
+      ],
+      "createdAt": "2026-11-18",
+      "updatedAt": "2026-12-22",
+      "pushedAt": "2026-11-23"
+    },
+    {
       "name": "system-one-connector",
       "owner": "itsmostafa",
       "description": "System One MCP connector to evaluate anything fast and cheap. Give your AI agent direct access to models like: Jev, D1, CLM and Laya",
@@ -1559,42 +1582,22 @@
       "pushedAt": "2026-12-03"
     },
     {
-      "name": "Jeveration",
-      "owner": "Carol-lyh",
-      "description": "[arXiv] Jeveration: System One Models Now Generate. https://arxiv.org/abs/2611.24738",
-      "url": "https://github.com/Carol-lyh/Jeveration",
-      "stars": 365,
-      "forks": 30,
-      "language": "Python",
-      "topics": [
-        "dense-prediction",
-        "image-generation",
-        "image-to-image",
-        "pytorch",
-        "text-to-image",
-        "vision-language-model"
-      ],
-      "tags": [
-        "Tool"
-      ],
-      "createdAt": "2026-11-18",
-      "updatedAt": "2026-12-22",
-      "pushedAt": "2026-11-23"
-    },
-    {
       "name": "Qwen-Audio-Jev",
       "owner": "QwenAudio",
       "description": "Qwen-Audio-Jev turns audio, a natural-language question, and an explicit answer space into a structured decision. A dedicated decision head returns probabilities or a rating in one question-conditione",
       "url": "https://github.com/QwenAudio/Qwen-Audio-Jev",
       "stars": 364,
-      "forks": 37,
+      "forks": 38,
       "language": "Python",
       "topics": [
         "acoustic-scene-classification",
+        "audio",
         "audio-classification",
         "audio-language-model",
+        "audio-quality-assessment",
         "audio-question-answering",
         "audio-understanding",
+        "decision-model",
         "funasr",
         "instrument-classification",
         "pytorch",
@@ -1602,6 +1605,7 @@
         "qwen-audio",
         "sound-classification",
         "speaker-verification",
+        "speech-emotion-recognition",
         "speech-processing",
         "speech-quality",
         "vllm",
@@ -1611,8 +1615,8 @@
         "Tool"
       ],
       "createdAt": "2026-11-29",
-      "updatedAt": "2026-12-21",
-      "pushedAt": "2026-12-21"
+      "updatedAt": "2026-12-22",
+      "pushedAt": "2026-12-22"
     },
     {
       "name": "awesome-jev-live",
@@ -1717,8 +1721,8 @@
       "owner": "OmniJev",
       "description": "🚀🚀 A multimodal System One decision model that gives calibrated answers to typed questions about screens, photos, video and text in one forward pass.",
       "url": "https://github.com/OmniJev/OneJev",
-      "stars": 335,
-      "forks": 31,
+      "stars": 336,
+      "forks": 32,
       "language": "Python",
       "topics": [
         "calibration",
@@ -1750,7 +1754,7 @@
       "description": "VideoJev: System One Model for Video Understanding and Interaction",
       "url": "https://github.com/MCG-NJU/VideoJev",
       "stars": 335,
-      "forks": 14,
+      "forks": 15,
       "language": "Python",
       "topics": [],
       "tags": [
@@ -1802,7 +1806,7 @@
       "owner": "jiwidi",
       "description": "Small decision models (jev style) for latency critical scenarios",
       "url": "https://github.com/jiwidi/jiwo",
-      "stars": 325,
+      "stars": 326,
       "forks": 0,
       "language": "Python",
       "topics": [
@@ -1901,8 +1905,8 @@
       "owner": "MiaoWuNYA",
       "description": "安卓AI聊天端:开箱即聊，无损导入酒馆卡，专属RP模式，高定制主题，创造模式，RAG记忆，缓存强省用量，防空回，主动信息，前端卡支持，QQbot，AI群聊，插件系统，强兼容中转站。手机移动端原生支持，求 Star 收藏⭐Android AI Chatbox: lossless SillyTavern card import, aggressive cache optimization, Jev d",
       "url": "https://github.com/MiaoWuNYA/rikkahub-sillytavern-android",
-      "stars": 309,
-      "forks": 50,
+      "stars": 310,
+      "forks": 52,
       "language": "Kotlin",
       "topics": [
         "ai-chat",
@@ -2025,7 +2029,7 @@
       "description": "Self-hosted, versioned skills library for AI agents. MCP, scoped clients, and optional Jev recommendations.",
       "url": "https://github.com/kitze/skillbox",
       "stars": 290,
-      "forks": 27,
+      "forks": 28,
       "language": "TypeScript",
       "topics": [],
       "tags": [
@@ -2035,7 +2039,7 @@
       ],
       "createdAt": "2026-09-17",
       "updatedAt": "2026-12-22",
-      "pushedAt": "2026-12-13"
+      "pushedAt": "2026-12-22"
     },
     {
       "name": "herdr-jev",
@@ -2081,6 +2085,22 @@
       "pushedAt": "2026-11-04"
     },
     {
+      "name": "ten-levels-of-jev",
+      "owner": "disler",
+      "description": "Ten levels of Jev, from one smart if statement to a coding agent that reaches for Jev on its own",
+      "url": "https://github.com/disler/ten-levels-of-jev",
+      "stars": 281,
+      "forks": 74,
+      "language": "TypeScript",
+      "topics": [],
+      "tags": [
+        "Agent"
+      ],
+      "createdAt": "2026-09-27",
+      "updatedAt": "2026-12-22",
+      "pushedAt": "2026-09-27"
+    },
+    {
       "name": "laya-ultrafast",
       "owner": "ipenywis",
       "description": "Same as jev-ultrafast but using Laya",
@@ -2111,22 +2131,6 @@
       "createdAt": "2026-09-23",
       "updatedAt": "2026-12-22",
       "pushedAt": "2026-10-22"
-    },
-    {
-      "name": "ten-levels-of-jev",
-      "owner": "disler",
-      "description": "Ten levels of Jev, from one smart if statement to a coding agent that reaches for Jev on its own",
-      "url": "https://github.com/disler/ten-levels-of-jev",
-      "stars": 280,
-      "forks": 74,
-      "language": "TypeScript",
-      "topics": [],
-      "tags": [
-        "Agent"
-      ],
-      "createdAt": "2026-09-27",
-      "updatedAt": "2026-12-16",
-      "pushedAt": "2026-09-27"
     },
     {
       "name": "jev-dsh-decision",
@@ -2285,7 +2289,7 @@
       ],
       "createdAt": "2026-09-18",
       "updatedAt": "2026-12-22",
-      "pushedAt": "2026-12-01"
+      "pushedAt": "2026-12-22"
     },
     {
       "name": "awesome-jev",
@@ -2400,7 +2404,7 @@
         "Agent"
       ],
       "createdAt": "2026-09-17",
-      "updatedAt": "2026-12-18",
+      "updatedAt": "2026-12-22",
       "pushedAt": "2026-09-17"
     },
     {
@@ -2408,7 +2412,7 @@
       "owner": "agent-labs-dev",
       "description": "A fast browser agent: Jev picks each action from what is on the page, an LLM reads and plans, and every claim in an answer cites a quote from the page.",
       "url": "https://github.com/agent-labs-dev/fastbrowse",
-      "stars": 239,
+      "stars": 240,
       "forks": 34,
       "language": "Rust",
       "topics": [
@@ -2423,7 +2427,7 @@
         "Browser"
       ],
       "createdAt": "2026-09-17",
-      "updatedAt": "2026-12-18",
+      "updatedAt": "2026-12-22",
       "pushedAt": "2026-12-22"
     },
     {
@@ -2466,27 +2470,6 @@
       "pushedAt": "2026-12-22"
     },
     {
-      "name": "jev-trade",
-      "owner": "aowang-ai",
-      "description": "Live Jev trader on Hyperliquid",
-      "url": "https://github.com/aowang-ai/jev-trade",
-      "stars": 235,
-      "forks": 41,
-      "language": "TypeScript",
-      "topics": [
-        "hyperliquid",
-        "jev",
-        "quantitative-finance",
-        "typesafe"
-      ],
-      "tags": [
-        "Tool"
-      ],
-      "createdAt": "2026-09-17",
-      "updatedAt": "2026-12-22",
-      "pushedAt": "2026-12-14"
-    },
-    {
       "name": "awesome-jev",
       "owner": "fatwang2",
       "description": "A source-backed Jev project directory with a reusable Jev-only GitHub review workflow.",
@@ -2510,11 +2493,32 @@
       "pushedAt": "2026-12-11"
     },
     {
+      "name": "jev-trade",
+      "owner": "aowang-ai",
+      "description": "Live Jev trader on Hyperliquid",
+      "url": "https://github.com/aowang-ai/jev-trade",
+      "stars": 234,
+      "forks": 41,
+      "language": "TypeScript",
+      "topics": [
+        "hyperliquid",
+        "jev",
+        "quantitative-finance",
+        "typesafe"
+      ],
+      "tags": [
+        "Tool"
+      ],
+      "createdAt": "2026-09-17",
+      "updatedAt": "2026-12-22",
+      "pushedAt": "2026-12-14"
+    },
+    {
       "name": "awesome-jev",
       "owner": "hellogumbo",
       "description": "A community directory of projects built on Jev, TypeSafe AI's System One model.",
       "url": "https://github.com/hellogumbo/awesome-jev",
-      "stars": 232,
+      "stars": 233,
       "forks": 83,
       "language": "JavaScript",
       "topics": [
@@ -2529,7 +2533,7 @@
         "awesome-list"
       ],
       "createdAt": "2026-09-17",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-22",
       "pushedAt": "2026-12-22"
     },
     {
@@ -2757,7 +2761,7 @@
       ],
       "createdAt": "2026-09-18",
       "updatedAt": "2026-12-16",
-      "pushedAt": "2026-12-21"
+      "pushedAt": "2026-12-22"
     },
     {
       "name": "OpenJev",
@@ -2812,6 +2816,43 @@
       "pushedAt": "2026-09-24"
     },
     {
+      "name": "supercov",
+      "owner": "supercorp-ai",
+      "description": "Code verification for coding agents. A free, open-source CLI to measure coverage, find missing tests, and check whether your tests catch changes.",
+      "url": "https://github.com/supercorp-ai/supercov",
+      "stars": 187,
+      "forks": 11,
+      "language": "Rust",
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "code-coverage",
+        "code-quality",
+        "codex",
+        "coding-agents",
+        "coverage",
+        "gemini-cli-extension",
+        "go",
+        "javascript",
+        "jev",
+        "mcdc",
+        "python",
+        "ruby",
+        "rust",
+        "security",
+        "test-coverage",
+        "testing",
+        "typesafe",
+        "typescript"
+      ],
+      "tags": [
+        "Agent"
+      ],
+      "createdAt": "2026-08-23",
+      "updatedAt": "2026-12-22",
+      "pushedAt": "2026-12-22"
+    },
+    {
       "name": "system1-agents",
       "owner": "ThinkFlowLab",
       "description": "System 1 decision models (Jev, Laya, Cua-S1) as brain for agents: Browser use, computer use, games and robotics",
@@ -2843,43 +2884,6 @@
       "createdAt": "2026-09-22",
       "updatedAt": "2026-12-17",
       "pushedAt": "2026-12-16"
-    },
-    {
-      "name": "supercov",
-      "owner": "supercorp-ai",
-      "description": "Code verification for coding agents. A free, open-source CLI to measure coverage, find missing tests, and check whether your tests catch changes.",
-      "url": "https://github.com/supercorp-ai/supercov",
-      "stars": 186,
-      "forks": 10,
-      "language": "Rust",
-      "topics": [
-        "agent-skills",
-        "claude-code",
-        "code-coverage",
-        "code-quality",
-        "codex",
-        "coding-agents",
-        "coverage",
-        "gemini-cli-extension",
-        "go",
-        "javascript",
-        "jev",
-        "mcdc",
-        "python",
-        "ruby",
-        "rust",
-        "security",
-        "test-coverage",
-        "testing",
-        "typesafe",
-        "typescript"
-      ],
-      "tags": [
-        "Agent"
-      ],
-      "createdAt": "2026-08-23",
-      "updatedAt": "2026-12-20",
-      "pushedAt": "2026-12-22"
     },
     {
       "name": "neurolink",
@@ -3267,7 +3271,7 @@
       ],
       "createdAt": "2026-11-24",
       "updatedAt": "2026-12-22",
-      "pushedAt": "2026-12-21"
+      "pushedAt": "2026-12-22"
     },
     {
       "name": "sys1grep",
@@ -3542,22 +3546,6 @@
       "pushedAt": "2026-11-30"
     },
     {
-      "name": "open-jev",
-      "owner": "daseinlabs",
-      "description": "Open Jev implementation with custom finetuning",
-      "url": "https://github.com/daseinlabs/open-jev",
-      "stars": 138,
-      "forks": 27,
-      "language": "Python",
-      "topics": [],
-      "tags": [
-        "Tool"
-      ],
-      "createdAt": "2026-09-17",
-      "updatedAt": "2026-11-29",
-      "pushedAt": "2026-12-17"
-    },
-    {
       "name": "awesome-jev",
       "owner": "Promethe-us",
       "description": "A source-backed Jev / System One knowledge map: projects, papers, evaluations, robotics, and social discovery.",
@@ -3614,6 +3602,22 @@
       "createdAt": "2026-09-11",
       "updatedAt": "2026-12-01",
       "pushedAt": "2026-11-13"
+    },
+    {
+      "name": "open-jev",
+      "owner": "daseinlabs",
+      "description": "Open Jev implementation with custom finetuning",
+      "url": "https://github.com/daseinlabs/open-jev",
+      "stars": 137,
+      "forks": 27,
+      "language": "Python",
+      "topics": [],
+      "tags": [
+        "Tool"
+      ],
+      "createdAt": "2026-09-17",
+      "updatedAt": "2026-12-22",
+      "pushedAt": "2026-12-17"
     },
     {
       "name": "system-one-foundation-models",
@@ -3732,6 +3736,24 @@
       "createdAt": "2026-09-19",
       "updatedAt": "2026-12-21",
       "pushedAt": "2026-09-26"
+    },
+    {
+      "name": "lens",
+      "owner": "dyedd",
+      "description": "专为个人打造的轻量 LLM API 网关，统一管理多协议、多供应商，支持 Claude Code, Codex, OpenCode, OpenClaw, Grok Build, Hermes Agent、Pi 等 harness 调用，兼容 OpenAI（Chat、Responses、Embeddings、Images）、Anthropic、Gemini、Rerank、Jev 入口协议。",
+      "url": "https://github.com/dyedd/lens",
+      "stars": 130,
+      "forks": 13,
+      "language": "Python",
+      "topics": [],
+      "tags": [
+        "Agent",
+        "Claude Code",
+        "Search"
+      ],
+      "createdAt": "2026-04-09",
+      "updatedAt": "2026-12-22",
+      "pushedAt": "2026-12-22"
     },
     {
       "name": "jevlint",
@@ -3887,7 +3909,7 @@
       "owner": "nidhi-singh02",
       "description": "CLI that picks Cursor, Claude Code, Codex, or OpenCode + model/effort for a task, then launches it. Powered by Jev and Herdr",
       "url": "https://github.com/nidhi-singh02/agent-router",
-      "stars": 125,
+      "stars": 126,
       "forks": 15,
       "language": "TypeScript",
       "topics": [
@@ -3908,7 +3930,7 @@
         "Claude Code"
       ],
       "createdAt": "2026-09-17",
-      "updatedAt": "2026-12-04",
+      "updatedAt": "2026-12-22",
       "pushedAt": "2026-11-11"
     },
     {
@@ -3941,6 +3963,22 @@
       "createdAt": "2026-09-17",
       "updatedAt": "2026-12-20",
       "pushedAt": "2026-10-21"
+    },
+    {
+      "name": "jev-shell-history",
+      "owner": "mrnugget",
+      "description": "Fish-style zsh history autosuggestions ranked by Jev (TypeSafe)",
+      "url": "https://github.com/mrnugget/jev-shell-history",
+      "stars": 121,
+      "forks": 10,
+      "language": "TypeScript",
+      "topics": [],
+      "tags": [
+        "Tool"
+      ],
+      "createdAt": "2026-09-18",
+      "updatedAt": "2026-12-22",
+      "pushedAt": "2026-09-18"
     },
     {
       "name": "decision-cascade",
@@ -3976,24 +4014,8 @@
         "MCP"
       ],
       "createdAt": "2026-10-13",
-      "updatedAt": "2026-12-21",
-      "pushedAt": "2026-12-20"
-    },
-    {
-      "name": "jev-shell-history",
-      "owner": "mrnugget",
-      "description": "Fish-style zsh history autosuggestions ranked by Jev (TypeSafe)",
-      "url": "https://github.com/mrnugget/jev-shell-history",
-      "stars": 120,
-      "forks": 10,
-      "language": "TypeScript",
-      "topics": [],
-      "tags": [
-        "Tool"
-      ],
-      "createdAt": "2026-09-18",
-      "updatedAt": "2026-11-27",
-      "pushedAt": "2026-09-18"
+      "updatedAt": "2026-12-22",
+      "pushedAt": "2026-12-22"
     },
     {
       "name": "stanley-code",
@@ -4123,22 +4145,6 @@
       "pushedAt": "2026-09-21"
     },
     {
-      "name": "youtube-sponsor-detection",
-      "owner": "trungdq88",
-      "description": "Detect youtube sponsor segment with live audio and transcript powered by Jev",
-      "url": "https://github.com/trungdq88/youtube-sponsor-detection",
-      "stars": 119,
-      "forks": 16,
-      "language": "JavaScript",
-      "topics": [],
-      "tags": [
-        "Tool"
-      ],
-      "createdAt": "2026-09-17",
-      "updatedAt": "2026-12-08",
-      "pushedAt": "2026-09-18"
-    },
-    {
       "name": "ml-quant-trading",
       "owner": "initial-d",
       "description": "Reproducible PyTorch multi-factor research: 213 mask-aware factors, public-data validation, portfolio optimization, and cost-aware backtests.",
@@ -4175,6 +4181,22 @@
       "createdAt": "2025-06-05",
       "updatedAt": "2026-12-20",
       "pushedAt": "2026-12-20"
+    },
+    {
+      "name": "youtube-sponsor-detection",
+      "owner": "trungdq88",
+      "description": "Detect youtube sponsor segment with live audio and transcript powered by Jev",
+      "url": "https://github.com/trungdq88/youtube-sponsor-detection",
+      "stars": 118,
+      "forks": 16,
+      "language": "JavaScript",
+      "topics": [],
+      "tags": [
+        "Tool"
+      ],
+      "createdAt": "2026-09-17",
+      "updatedAt": "2026-12-22",
+      "pushedAt": "2026-09-18"
     },
     {
       "name": "OpenDecision",
@@ -4707,7 +4729,7 @@
       ],
       "createdAt": "2026-09-21",
       "updatedAt": "2026-12-21",
-      "pushedAt": "2026-12-15"
+      "pushedAt": "2026-12-22"
     },
     {
       "name": "typesafe-adblock",
@@ -4750,7 +4772,7 @@
       "description": "A list of System One models (also called decision models): Jev, the first, plus open and hosted alternatives, agents, tools, SDKs and benchmarks.",
       "url": "https://github.com/andyrewlee/awesome-system-one",
       "stars": 95,
-      "forks": 22,
+      "forks": 23,
       "language": null,
       "topics": [
         "awesome",
@@ -5114,7 +5136,7 @@
       ],
       "createdAt": "2026-07-17",
       "updatedAt": "2026-12-21",
-      "pushedAt": "2026-12-21"
+      "pushedAt": "2026-12-22"
     },
     {
       "name": "open-alternative-jev",
@@ -5765,22 +5787,6 @@
       "pushedAt": "2026-09-27"
     },
     {
-      "name": "mini-jev",
-      "owner": "r-ms",
-      "description": "mini-Jev: what a Jev-style typed-decision interface looks like on a frozen Qwen3-4B — read the option letter's logits instead of generating JSON. Preregistered experiment, results, teaching bench.",
-      "url": "https://github.com/r-ms/mini-jev",
-      "stars": 67,
-      "forks": 6,
-      "language": "Python",
-      "topics": [],
-      "tags": [
-        "Tool"
-      ],
-      "createdAt": "2026-09-17",
-      "updatedAt": "2026-12-15",
-      "pushedAt": "2026-09-18"
-    },
-    {
       "name": "computer-use",
       "owner": "zisshh",
       "description": "A blazing fast computer-use powered by JEV",
@@ -5795,6 +5801,22 @@
       "createdAt": "2026-09-22",
       "updatedAt": "2026-12-21",
       "pushedAt": "2026-09-30"
+    },
+    {
+      "name": "mini-jev",
+      "owner": "r-ms",
+      "description": "mini-Jev: what a Jev-style typed-decision interface looks like on a frozen Qwen3-4B — read the option letter's logits instead of generating JSON. Preregistered experiment, results, teaching bench.",
+      "url": "https://github.com/r-ms/mini-jev",
+      "stars": 67,
+      "forks": 6,
+      "language": "Python",
+      "topics": [],
+      "tags": [
+        "Tool"
+      ],
+      "createdAt": "2026-09-17",
+      "updatedAt": "2026-12-15",
+      "pushedAt": "2026-09-18"
     },
     {
       "name": "jev-design",
@@ -6190,6 +6212,34 @@
       "pushedAt": "2026-11-02"
     },
     {
+      "name": "JEV-WAM",
+      "owner": "primorLee",
+      "description": "JEV-WAM: In-Context Learning from Human Ego Demonstrations",
+      "url": "https://github.com/primorLee/JEV-WAM",
+      "stars": 58,
+      "forks": 13,
+      "language": "Python",
+      "topics": [
+        "cross-embodiment",
+        "embodied-ai",
+        "human-demonstrations",
+        "imitation-learning",
+        "in-context-learning",
+        "robot-manipulation",
+        "robotics",
+        "robotwin",
+        "vision-language-model",
+        "world-action-model",
+        "world-model"
+      ],
+      "tags": [
+        "Bot"
+      ],
+      "createdAt": "2026-12-02",
+      "updatedAt": "2026-12-22",
+      "pushedAt": "2026-12-15"
+    },
+    {
       "name": "jevline",
       "owner": "tsale",
       "description": "Jevline: start from one confirmed-malicious process; Jev links the rest of the incident into a timeline, execution chain and evidence table.",
@@ -6210,7 +6260,7 @@
       ],
       "createdAt": "2026-10-06",
       "updatedAt": "2026-12-12",
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-22"
     },
     {
       "name": "JevGuide",
@@ -6281,34 +6331,6 @@
       "createdAt": "2026-09-18",
       "updatedAt": "2026-12-10",
       "pushedAt": "2026-09-18"
-    },
-    {
-      "name": "JEV-WAM",
-      "owner": "primorLee",
-      "description": "JEV-WAM: In-Context Learning from Human Ego Demonstrations",
-      "url": "https://github.com/primorLee/JEV-WAM",
-      "stars": 55,
-      "forks": 13,
-      "language": "Python",
-      "topics": [
-        "cross-embodiment",
-        "embodied-ai",
-        "human-demonstrations",
-        "imitation-learning",
-        "in-context-learning",
-        "robot-manipulation",
-        "robotics",
-        "robotwin",
-        "vision-language-model",
-        "world-action-model",
-        "world-model"
-      ],
-      "tags": [
-        "Bot"
-      ],
-      "createdAt": "2026-12-02",
-      "updatedAt": "2026-12-22",
-      "pushedAt": "2026-12-15"
     },
     {
       "name": "jev-recruiter",
@@ -6592,6 +6614,22 @@
       "pushedAt": "2026-09-20"
     },
     {
+      "name": "open-jev",
+      "owner": "nico-martin",
+      "description": "open-jev is a browser-focused TypeScript library for typed decisions: one piece of text (the state) plus any number of typed questions go in, and one forward pass returns a calibrated probability dist",
+      "url": "https://github.com/nico-martin/open-jev",
+      "stars": 51,
+      "forks": 10,
+      "language": "TypeScript",
+      "topics": [],
+      "tags": [
+        "Browser"
+      ],
+      "createdAt": "2026-09-20",
+      "updatedAt": "2026-12-22",
+      "pushedAt": "2026-09-21"
+    },
+    {
       "name": "jev-cli",
       "owner": "shaharia-lab",
       "description": "Command-line tool for TypeSafe AI's Jev model. Ask yes/no, multiple-choice and rubric questions about any text and get calibrated probabilities back. Answers become exit codes for shells and CI, JSON ",
@@ -6678,22 +6716,6 @@
       "pushedAt": "2026-09-20"
     },
     {
-      "name": "open-jev",
-      "owner": "nico-martin",
-      "description": "open-jev is a browser-focused TypeScript library for typed decisions: one piece of text (the state) plus any number of typed questions go in, and one forward pass returns a calibrated probability dist",
-      "url": "https://github.com/nico-martin/open-jev",
-      "stars": 50,
-      "forks": 10,
-      "language": "TypeScript",
-      "topics": [],
-      "tags": [
-        "Browser"
-      ],
-      "createdAt": "2026-09-20",
-      "updatedAt": "2026-12-15",
-      "pushedAt": "2026-09-21"
-    },
-    {
       "name": "paper-radar",
       "owner": "Eliot5566",
       "description": "Turn research interests or paper links into a ranked reading list in Claude. Retrieve public abstracts, keep reasons and sources, and export HTML/CSV/JSON/RSS. Uploadable skill; no separate model API ",
@@ -6723,7 +6745,7 @@
       ],
       "createdAt": "2026-09-23",
       "updatedAt": "2026-12-21",
-      "pushedAt": "2026-12-21"
+      "pushedAt": "2026-12-22"
     },
     {
       "name": "Jev-as-Policy",
@@ -6740,6 +6762,32 @@
       "createdAt": "2026-09-21",
       "updatedAt": "2026-10-31",
       "pushedAt": "2026-09-21"
+    },
+    {
+      "name": "cookbook",
+      "owner": "Jev-Engineering",
+      "description": "Build typed Jev decisions with offline-first Jupyter notebook recipes for Choice, Noul, Score, and Box.",
+      "url": "https://github.com/Jev-Engineering/cookbook",
+      "stars": 49,
+      "forks": 9,
+      "language": "Jupyter Notebook",
+      "topics": [
+        "cookbook",
+        "jev",
+        "jupyter-notebook",
+        "library",
+        "python",
+        "system-one",
+        "tutorials",
+        "typed-decisions",
+        "typesafe"
+      ],
+      "tags": [
+        "Tutorial"
+      ],
+      "createdAt": "2026-10-06",
+      "updatedAt": "2026-12-22",
+      "pushedAt": "2026-12-22"
     },
     {
       "name": "OpenSourceJev",
@@ -6793,32 +6841,6 @@
       "createdAt": "2026-09-20",
       "updatedAt": "2026-12-11",
       "pushedAt": "2026-11-01"
-    },
-    {
-      "name": "cookbook",
-      "owner": "Jev-Engineering",
-      "description": "Build typed Jev decisions with offline-first Jupyter notebook recipes for Choice, Noul, Score, and Box.",
-      "url": "https://github.com/Jev-Engineering/cookbook",
-      "stars": 48,
-      "forks": 7,
-      "language": "Jupyter Notebook",
-      "topics": [
-        "cookbook",
-        "jev",
-        "jupyter-notebook",
-        "library",
-        "python",
-        "system-one",
-        "tutorials",
-        "typed-decisions",
-        "typesafe"
-      ],
-      "tags": [
-        "Tutorial"
-      ],
-      "createdAt": "2026-10-06",
-      "updatedAt": "2026-12-15",
-      "pushedAt": "2026-12-22"
     },
     {
       "name": "litjev",
@@ -7362,6 +7384,40 @@
       "pushedAt": "2026-09-17"
     },
     {
+      "name": "jevalt",
+      "owner": "mertkayacs",
+      "description": "Three 4B decision models for English, Turkish and German, with per-option probabilities, GGUF builds and the Jev API.",
+      "url": "https://github.com/mertkayacs/jevalt",
+      "stars": 41,
+      "forks": 10,
+      "language": "Python",
+      "topics": [
+        "calibration",
+        "decision-model",
+        "german",
+        "gguf",
+        "good-first-issue",
+        "help-wanted",
+        "jev",
+        "llama-cpp",
+        "local-llm",
+        "multilingual",
+        "open-weights",
+        "prompt-injection",
+        "python",
+        "small-language-model",
+        "text-classification",
+        "turkish",
+        "uncertainty-quantification"
+      ],
+      "tags": [
+        "Tool"
+      ],
+      "createdAt": "2026-10-01",
+      "updatedAt": "2026-12-22",
+      "pushedAt": "2026-12-21"
+    },
+    {
       "name": "gtm-engineer-starter",
       "owner": "SantaJordan",
       "description": "Start here: Jordan Crawford's GTM engineering method as Claude Code / Codex skills — foundation wiki, account dossiers, won/lost/10X, evidence packets scored with Jev.",
@@ -7521,40 +7577,6 @@
       "pushedAt": "2026-09-26"
     },
     {
-      "name": "jevalt",
-      "owner": "mertkayacs",
-      "description": "Three 4B decision models for English, Turkish and German, with per-option probabilities, GGUF builds and the Jev API.",
-      "url": "https://github.com/mertkayacs/jevalt",
-      "stars": 40,
-      "forks": 10,
-      "language": "Python",
-      "topics": [
-        "calibration",
-        "decision-model",
-        "german",
-        "gguf",
-        "good-first-issue",
-        "help-wanted",
-        "jev",
-        "llama-cpp",
-        "local-llm",
-        "multilingual",
-        "open-weights",
-        "prompt-injection",
-        "python",
-        "small-language-model",
-        "text-classification",
-        "turkish",
-        "uncertainty-quantification"
-      ],
-      "tags": [
-        "Tool"
-      ],
-      "createdAt": "2026-10-01",
-      "updatedAt": "2026-12-20",
-      "pushedAt": "2026-12-21"
-    },
-    {
       "name": "ask-jev-skill",
       "owner": "shantanugoel",
       "description": "Skill for Hermes, and other agents, to ask typesafe's jev",
@@ -7712,6 +7734,34 @@
       "pushedAt": "2026-10-18"
     },
     {
+      "name": "jevdrive",
+      "owner": "awesamarth",
+      "description": "Cheap, fast computer use for any AI agent, powered by TypeSafe Jev and built on Cua Driver",
+      "url": "https://github.com/awesamarth/jevdrive",
+      "stars": 39,
+      "forks": 0,
+      "language": "TypeScript",
+      "topics": [
+        "ai-agents",
+        "browser-automation",
+        "claude-code",
+        "codex",
+        "computer-use",
+        "cua-driver",
+        "gui-automation",
+        "macos",
+        "mcp"
+      ],
+      "tags": [
+        "MCP",
+        "Agent",
+        "Browser"
+      ],
+      "createdAt": "2026-11-21",
+      "updatedAt": "2026-12-22",
+      "pushedAt": "2026-12-22"
+    },
+    {
       "name": "dohnuts",
       "owner": "PsiACE",
       "description": "Dohnuts builds small multimodal models for direct decisions. -> System One model",
@@ -7767,34 +7817,6 @@
       "createdAt": "2026-09-17",
       "updatedAt": "2026-11-14",
       "pushedAt": "2026-09-17"
-    },
-    {
-      "name": "jevdrive",
-      "owner": "awesamarth",
-      "description": "Cheap, fast computer use for any AI agent, powered by TypeSafe Jev and built on Cua Driver",
-      "url": "https://github.com/awesamarth/jevdrive",
-      "stars": 38,
-      "forks": 0,
-      "language": "TypeScript",
-      "topics": [
-        "ai-agents",
-        "browser-automation",
-        "claude-code",
-        "codex",
-        "computer-use",
-        "cua-driver",
-        "gui-automation",
-        "macos",
-        "mcp"
-      ],
-      "tags": [
-        "MCP",
-        "Agent",
-        "Browser"
-      ],
-      "createdAt": "2026-11-21",
-      "updatedAt": "2026-12-22",
-      "pushedAt": "2026-12-22"
     },
     {
       "name": "jev-test-filter",
@@ -7911,7 +7933,7 @@
       ],
       "createdAt": "2026-12-11",
       "updatedAt": "2026-12-21",
-      "pushedAt": "2026-12-13"
+      "pushedAt": "2026-12-22"
     },
     {
       "name": "Jev-Register-Tool",
@@ -8093,6 +8115,32 @@
       "createdAt": "2026-11-08",
       "updatedAt": "2026-12-08",
       "pushedAt": "2026-11-23"
+    },
+    {
+      "name": "jevvy",
+      "owner": "PanAchy",
+      "description": "Jev-powered plugins for coding agents",
+      "url": "https://github.com/PanAchy/jevvy",
+      "stars": 36,
+      "forks": 3,
+      "language": "TypeScript",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "coding-agents",
+        "jev",
+        "opencode",
+        "permissions",
+        "shell",
+        "system-one",
+        "typesafe-ai"
+      ],
+      "tags": [
+        "Agent"
+      ],
+      "createdAt": "2026-09-18",
+      "updatedAt": "2026-12-22",
+      "pushedAt": "2026-12-22"
     },
     {
       "name": "sharp",
@@ -8340,30 +8388,20 @@
       "pushedAt": "2026-10-23"
     },
     {
-      "name": "jevvy",
-      "owner": "PanAchy",
-      "description": "Jev-powered plugins for coding agents",
-      "url": "https://github.com/PanAchy/jevvy",
-      "stars": 35,
-      "forks": 3,
-      "language": "TypeScript",
-      "topics": [
-        "ai-agents",
-        "claude-code",
-        "coding-agents",
-        "jev",
-        "opencode",
-        "permissions",
-        "shell",
-        "system-one",
-        "typesafe-ai"
-      ],
+      "name": "local-jev",
+      "owner": "amithgc",
+      "description": " A local, offline System One server compatible with TypeSafe's Jev API. It answers typed yes/no, category and score questions with small open models.",
+      "url": "https://github.com/amithgc/local-jev",
+      "stars": 34,
+      "forks": 5,
+      "language": "Python",
+      "topics": [],
       "tags": [
-        "Agent"
+        "Tool"
       ],
-      "createdAt": "2026-09-18",
-      "updatedAt": "2026-12-11",
-      "pushedAt": "2026-12-17"
+      "createdAt": "2026-09-21",
+      "updatedAt": "2026-12-22",
+      "pushedAt": "2026-09-21"
     },
     {
       "name": "jev-agent-skill-router",
@@ -8466,22 +8504,6 @@
       "pushedAt": "2026-10-08"
     },
     {
-      "name": "duckdb-jev",
-      "owner": "colliber",
-      "description": "DuckDB extension: typed Jev answers as real SQL types",
-      "url": "https://github.com/colliber/duckdb-jev",
-      "stars": 34,
-      "forks": 1,
-      "language": "C++",
-      "topics": [],
-      "tags": [
-        "Database"
-      ],
-      "createdAt": "2026-09-17",
-      "updatedAt": "2026-12-15",
-      "pushedAt": "2026-09-18"
-    },
-    {
       "name": "is-jeven",
       "owner": "wobsoriano",
       "description": "Is it even? Ask Jev.",
@@ -8496,6 +8518,22 @@
       "createdAt": "2026-09-17",
       "updatedAt": "2026-10-20",
       "pushedAt": "2026-09-23"
+    },
+    {
+      "name": "duckdb-jev",
+      "owner": "colliber",
+      "description": "DuckDB extension: typed Jev answers as real SQL types",
+      "url": "https://github.com/colliber/duckdb-jev",
+      "stars": 34,
+      "forks": 1,
+      "language": "C++",
+      "topics": [],
+      "tags": [
+        "Database"
+      ],
+      "createdAt": "2026-09-17",
+      "updatedAt": "2026-12-15",
+      "pushedAt": "2026-09-18"
     },
     {
       "name": "RLCDAlignBench",
@@ -8519,22 +8557,6 @@
       "createdAt": "2026-09-24",
       "updatedAt": "2026-12-02",
       "pushedAt": "2026-09-25"
-    },
-    {
-      "name": "local-jev",
-      "owner": "amithgc",
-      "description": " A local, offline System One server compatible with TypeSafe's Jev API. It answers typed yes/no, category and score questions with small open models.",
-      "url": "https://github.com/amithgc/local-jev",
-      "stars": 33,
-      "forks": 5,
-      "language": "Python",
-      "topics": [],
-      "tags": [
-        "Tool"
-      ],
-      "createdAt": "2026-09-21",
-      "updatedAt": "2026-12-21",
-      "pushedAt": "2026-09-21"
     },
     {
       "name": "SelfJev",
@@ -8827,7 +8849,7 @@
       "description": "The most complete gallery of what people build with Jev, TypeSafe's System One model: 3,400+ projects, demos, and write-ups by scenario, each with its original link, image, and description.",
       "url": "https://github.com/Li-Evan/awesome-jev",
       "stars": 31,
-      "forks": 15,
+      "forks": 16,
       "language": "HTML",
       "topics": [
         "ai",
@@ -9162,6 +9184,22 @@
       "pushedAt": "2026-10-08"
     },
     {
+      "name": "jev-rs",
+      "owner": "yijunyu",
+      "description": "System One judgments (noul/choice/score) from any LLM in one prefill — a Rust, Jev-compatible /v1/systemone engine",
+      "url": "https://github.com/yijunyu/jev-rs",
+      "stars": 28,
+      "forks": 5,
+      "language": "Rust",
+      "topics": [],
+      "tags": [
+        "Tool"
+      ],
+      "createdAt": "2026-09-21",
+      "updatedAt": "2026-12-22",
+      "pushedAt": "2026-09-28"
+    },
+    {
       "name": "omo-jev-plugin",
       "owner": "brianhong-dev",
       "description": "Jev-powered decision support for OmO and senpi agents",
@@ -9413,22 +9451,6 @@
       "pushedAt": "2026-11-10"
     },
     {
-      "name": "jev-rs",
-      "owner": "yijunyu",
-      "description": "System One judgments (noul/choice/score) from any LLM in one prefill — a Rust, Jev-compatible /v1/systemone engine",
-      "url": "https://github.com/yijunyu/jev-rs",
-      "stars": 27,
-      "forks": 5,
-      "language": "Rust",
-      "topics": [],
-      "tags": [
-        "Tool"
-      ],
-      "createdAt": "2026-09-21",
-      "updatedAt": "2026-12-13",
-      "pushedAt": "2026-09-28"
-    },
-    {
       "name": "invalidate",
       "owner": "chopratejas",
       "description": "The invalidation layer for AI memory. Every fact gets a lease; new evidence ends it. Built on TypeSafe Jev.",
@@ -9512,21 +9534,29 @@
         "agentic-ai",
         "apache",
         "datagen",
+        "decision-models",
         "dgx-spark",
+        "gguf",
         "harness",
         "jev",
         "local-ai",
+        "local-llm",
+        "nvfp4",
+        "ollama",
         "opensource",
+        "qwen",
+        "qwen3",
         "slm",
         "system-one",
-        "training"
+        "training",
+        "vllm"
       ],
       "tags": [
         "Agent"
       ],
       "createdAt": "2026-09-20",
-      "updatedAt": "2026-11-07",
-      "pushedAt": "2026-10-16"
+      "updatedAt": "2026-12-22",
+      "pushedAt": "2026-12-22"
     },
     {
       "name": "jev-canvas",
@@ -9552,6 +9582,28 @@
       "createdAt": "2026-09-19",
       "updatedAt": "2026-12-17",
       "pushedAt": "2026-09-19"
+    },
+    {
+      "name": "x-scanner",
+      "owner": "oso95",
+      "description": "Chrome extension that labels every post you scroll past on X with typed Jev judgments and a live cost counter",
+      "url": "https://github.com/oso95/x-scanner",
+      "stars": 26,
+      "forks": 5,
+      "language": "TypeScript",
+      "topics": [
+        "chrome-extension",
+        "jev",
+        "twitter",
+        "typesafe",
+        "x"
+      ],
+      "tags": [
+        "Tool"
+      ],
+      "createdAt": "2026-09-18",
+      "updatedAt": "2026-12-22",
+      "pushedAt": "2026-09-27"
     },
     {
       "name": "jev-reflex-autonomy-lab",
@@ -9875,28 +9927,6 @@
       "pushedAt": "2026-10-06"
     },
     {
-      "name": "x-scanner",
-      "owner": "oso95",
-      "description": "Chrome extension that labels every post you scroll past on X with typed Jev judgments and a live cost counter",
-      "url": "https://github.com/oso95/x-scanner",
-      "stars": 25,
-      "forks": 5,
-      "language": "TypeScript",
-      "topics": [
-        "chrome-extension",
-        "jev",
-        "twitter",
-        "typesafe",
-        "x"
-      ],
-      "tags": [
-        "Tool"
-      ],
-      "createdAt": "2026-09-18",
-      "updatedAt": "2026-11-13",
-      "pushedAt": "2026-09-27"
-    },
-    {
       "name": "learn-jev-end-to-end",
       "owner": "harshithsunku",
       "description": "Learn Jev end to end: a free hands-on course. Build 13 AI agent use cases with a fast brain (Jev) and a slow brain (LLM). One OpenRouter key.",
@@ -10031,22 +10061,6 @@
       "pushedAt": "2026-09-21"
     },
     {
-      "name": "jev-on-a-laptop",
-      "owner": "rorshopping",
-      "description": "Unofficial study: Jev-style parallel typed decisions on stock 1.5B-8B models on an Apple Silicon laptop. Benchmarks, research notes, and a Hugging Face Space demo.",
-      "url": "https://github.com/rorshopping/jev-on-a-laptop",
-      "stars": 25,
-      "forks": 1,
-      "language": "Python",
-      "topics": [],
-      "tags": [
-        "Search"
-      ],
-      "createdAt": "2026-09-16",
-      "updatedAt": "2026-11-24",
-      "pushedAt": "2026-09-17"
-    },
-    {
       "name": "notjev",
       "owner": "9pings",
       "description": "Super fast Jev like server in JS, model agnostic, working with any OpenAI compatible endpoint, support images",
@@ -10072,6 +10086,22 @@
       "pushedAt": "2026-10-05"
     },
     {
+      "name": "jev-on-a-laptop",
+      "owner": "rorshopping",
+      "description": "Unofficial study: Jev-style parallel typed decisions on stock 1.5B-8B models on an Apple Silicon laptop. Benchmarks, research notes, and a Hugging Face Space demo.",
+      "url": "https://github.com/rorshopping/jev-on-a-laptop",
+      "stars": 25,
+      "forks": 1,
+      "language": "Python",
+      "topics": [],
+      "tags": [
+        "Search"
+      ],
+      "createdAt": "2026-09-16",
+      "updatedAt": "2026-11-24",
+      "pushedAt": "2026-09-17"
+    },
+    {
       "name": "ulka",
       "owner": "razaanstha",
       "description": "Experimental browser agent powered by FX, Jev, and Vercel AI Gateway. Bring your own API key to read pages and automate browser tasks.",
@@ -10087,6 +10117,29 @@
       "createdAt": "2026-09-17",
       "updatedAt": "2026-10-20",
       "pushedAt": "2026-12-19"
+    },
+    {
+      "name": "Situation-Puzzle",
+      "owner": "ZeroTang05",
+      "description": "这是 Jev 海龟汤 — 一款基于 Jev 模型打造的开源海龟汤情境猜谜游戏。每一道「是 / 否 / 无关」的判断，都由 Jev 现场推理；每一次「还原真相」的内容，都由 Jev 给出判断。没有预设脚本，只有会思考的 Jev，和一款\"活\"过来的海龟汤。UGC 内容支持，题库因你而丰富。",
+      "url": "https://github.com/ZeroTang05/Situation-Puzzle",
+      "stars": 25,
+      "forks": 2,
+      "language": "TypeScript",
+      "topics": [
+        "decision-model",
+        "game",
+        "jev",
+        "jev-ai",
+        "jev-model",
+        "situation-puzzles"
+      ],
+      "tags": [
+        "Games"
+      ],
+      "createdAt": "2026-09-23",
+      "updatedAt": "2026-12-22",
+      "pushedAt": "2026-12-20"
     },
     {
       "name": "yapsketch",
@@ -10330,29 +10383,6 @@
       "createdAt": "2026-09-21",
       "updatedAt": "2026-11-06",
       "pushedAt": "2026-12-18"
-    },
-    {
-      "name": "Situation-Puzzle",
-      "owner": "ZeroTang05",
-      "description": "这是 Jev 海龟汤 — 一款基于 Jev 模型打造的开源海龟汤情境猜谜游戏。每一道「是 / 否 / 无关」的判断，都由 Jev 现场推理；每一次「还原真相」的内容，都由 Jev 给出判断。没有预设脚本，只有会思考的 Jev，和一款\"活\"过来的海龟汤。UGC 内容支持，题库因你而丰富。",
-      "url": "https://github.com/ZeroTang05/Situation-Puzzle",
-      "stars": 24,
-      "forks": 2,
-      "language": "TypeScript",
-      "topics": [
-        "decision-model",
-        "game",
-        "jev",
-        "jev-ai",
-        "jev-model",
-        "situation-puzzles"
-      ],
-      "tags": [
-        "Games"
-      ],
-      "createdAt": "2026-09-23",
-      "updatedAt": "2026-12-14",
-      "pushedAt": "2026-12-20"
     },
     {
       "name": "jev-cli",
@@ -10788,6 +10818,23 @@
       "pushedAt": "2026-10-07"
     },
     {
+      "name": "jev-engineering",
+      "owner": "codejunkie99",
+      "description": "Jev Engineering: Typed Decision Systems for Reliable Agent Workflows. Paper, diagrams, and companion examples by Av1dlive.",
+      "url": "https://github.com/codejunkie99/jev-engineering",
+      "stars": 22,
+      "forks": 5,
+      "language": "JavaScript",
+      "topics": [],
+      "tags": [
+        "Agent",
+        "Tutorial"
+      ],
+      "createdAt": "2026-09-21",
+      "updatedAt": "2026-12-22",
+      "pushedAt": "2026-09-21"
+    },
+    {
       "name": "kojev",
       "owner": "ItisNoMatter",
       "description": "Kotlin Multiplatform client for Jev that returns your own enum/sealed types instead of string keys.",
@@ -10960,23 +11007,6 @@
       "createdAt": "2026-09-17",
       "updatedAt": "2026-12-10",
       "pushedAt": "2026-12-10"
-    },
-    {
-      "name": "jev-engineering",
-      "owner": "codejunkie99",
-      "description": "Jev Engineering: Typed Decision Systems for Reliable Agent Workflows. Paper, diagrams, and companion examples by Av1dlive.",
-      "url": "https://github.com/codejunkie99/jev-engineering",
-      "stars": 21,
-      "forks": 5,
-      "language": "JavaScript",
-      "topics": [],
-      "tags": [
-        "Agent",
-        "Tutorial"
-      ],
-      "createdAt": "2026-09-21",
-      "updatedAt": "2026-12-11",
-      "pushedAt": "2026-09-21"
     },
     {
       "name": "jev-rag-benchmark",
@@ -11179,6 +11209,32 @@
       "createdAt": "2026-10-22",
       "updatedAt": "2026-12-19",
       "pushedAt": "2026-10-23"
+    },
+    {
+      "name": "typesafe-jev-ecosystem",
+      "owner": "VoltAgent",
+      "description": "Explore the TypeSafe Jev ecosystem: open-source integrations, compatible decision models, SDKs, agent tools, and research. Community-maintained.",
+      "url": "https://github.com/VoltAgent/typesafe-jev-ecosystem",
+      "stars": 20,
+      "forks": 3,
+      "language": null,
+      "topics": [
+        "ai-agents",
+        "classification",
+        "decision-models",
+        "jev",
+        "typesafe",
+        "typesafe-ai",
+        "typesafe-jev"
+      ],
+      "tags": [
+        "SDK",
+        "Agent",
+        "Search"
+      ],
+      "createdAt": "2026-10-10",
+      "updatedAt": "2026-12-22",
+      "pushedAt": "2026-10-15"
     },
     {
       "name": "jev-router",
@@ -11683,47 +11739,6 @@
       "createdAt": "2026-09-19",
       "updatedAt": "2026-12-14",
       "pushedAt": "2026-12-21"
-    },
-    {
-      "name": "awesome-jev-usecases",
-      "owner": "anandi1989",
-      "description": "Evidence-backed index of real-world Jev (TypeSafe AI System One) use cases: repos, patterns, benchmarks, and measured results",
-      "url": "https://github.com/anandi1989/awesome-jev-usecases",
-      "stars": 19,
-      "forks": 5,
-      "language": null,
-      "topics": [
-        "agents",
-        "ai",
-        "ai-agents",
-        "awesome-list",
-        "benchmark",
-        "browser-agents",
-        "calibration",
-        "classification",
-        "curated-list",
-        "decision-model",
-        "guardrails",
-        "jev",
-        "llm",
-        "rag",
-        "reranking",
-        "routing",
-        "structured-output",
-        "system-one",
-        "typesafe-ai",
-        "use-cases"
-      ],
-      "tags": [
-        "awesome-list",
-        "Agent",
-        "Browser",
-        "guardrail",
-        "Search"
-      ],
-      "createdAt": "2026-09-18",
-      "updatedAt": "2026-10-06",
-      "pushedAt": "2026-10-03"
     }
   ]
 }
