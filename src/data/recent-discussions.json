@@ -9,8 +9,8 @@
     "metrics": {
       "replies": 0,
       "retweets": 0,
-      "likes": 0,
-      "views": 42
+      "likes": 2,
+      "views": 54
     },
     "source": "community"
   },
@@ -25,7 +25,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 6
+      "views": 9
     },
     "source": "community"
   },
@@ -40,7 +40,7 @@
       "replies": 1,
       "retweets": 0,
       "likes": 0,
-      "views": 12
+      "views": 13
     },
     "source": "community"
   },
@@ -55,7 +55,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 18
+      "views": 19
     },
     "source": "community"
   },
@@ -70,22 +70,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 2,
-      "views": 58
-    },
-    "source": "community"
-  },
-  {
-    "id": "2135500556936298627",
-    "authorHandle": "swarogan",
-    "authorName": "@swarogan",
-    "datetime": "2026-12-13T11:14:42.000Z",
-    "text": "Someone ran an AI model more than twice the size of their entire laptop's memory!\n\nAnd that on hardware equipped with just 16 GB of RAM and an RTX 3050 with 4 GB of VRAM. The program that made it possible takes up only 2.5 MB!\n\nFerrousLLM is a new inference engine written from scratch in pure Rust, without external libraries, featuring its own CUDA kernels and AVX-512 and AVX2 optimizations.\n\nThe author ran Qwen4-35B-A3B in Q6 quantization, with files taking up as much as 47.45 GiB.\n\nThe engine dynamically manages three levels of memory:\n- VRAM stores the most frequently used model experts.\n- RAM acts as additional cache.\n- SSD provides the necessary weights, bypassing the system cache.\nGeneration results on RTX 3050 4 GB:\n- LFM2.5-8B-A1B: 33.6 tok/s.\n- Qwen3-30B-A3B: 25.4 tok/s.\n- Qwen4-35B-A3B Q6: 5.23 tok/s.\nIn the case of Qwen3-30B-A3B, the time to first token was reduced from 4.9 seconds in optimized llama.cpp to just one second.\n\nThe engine also supports MTP, DFlash2, and N-gram speculative decoding.\n\nLink in the first reply",
-    "url": "https://x.com/swarogan/status/2135500556936298627",
-    "metrics": {
-      "replies": 2,
-      "retweets": 2,
-      "likes": 3,
-      "views": 236
+      "views": 80
     },
     "source": "community"
   },
@@ -100,7 +85,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 4
+      "views": 9
     },
     "source": "community"
   },
@@ -112,10 +97,10 @@
     "text": "You can build a paid voice product on \n@ZyphraAI\n's new model and the licence won't cost you anything.\n\nThe GPU it runs on will cost you about $2,110 a month, though.\n\nIf your phones only ring during the day, you're still paying for the whole night.",
     "url": "https://x.com/vsachar/status/2135500460505412047",
     "metrics": {
-      "replies": 1,
+      "replies": 3,
       "retweets": 0,
       "likes": 6,
-      "views": 263
+      "views": 368
     },
     "source": "community"
   },
@@ -129,8 +114,8 @@
     "metrics": {
       "replies": 0,
       "retweets": 0,
-      "likes": 4,
-      "views": 345
+      "likes": 6,
+      "views": 416
     },
     "source": "community"
   },
@@ -145,50 +130,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 10
-    },
-    "source": "community"
-  },
-  {
-    "id": "2135497195013181489",
-    "authorHandle": "eback_4u",
-    "authorName": "@eback_4u",
-    "datetime": "2026-12-22T21:23:00.000Z",
-    "text": "看到还有人继续用那些只会拖慢 AI、让成品比直接让它通过代码编辑还要差的程序，我开始觉得有点恶心了。",
-    "url": "https://x.com/eback_4u/status/2135497195013181489",
-    "metrics": {
-      "replies": 8,
-      "retweets": 3,
-      "likes": 77
-    },
-    "source": "community"
-  },
-  {
-    "id": "2135496895372169597",
-    "authorHandle": "grrL_",
-    "authorName": "@grrL_",
-    "datetime": "2026-12-22T21:09:23.000Z",
-    "text": "我的开源版 SkyDive。\n\n向大家介绍，Versailles：\n\n• BYOK（我使用 Haiku 5.5 和 JEV 1.16）\n• 100% 本地语音处理，可离线使用（免费）\n• 简单命令响应时间约 0.25 秒\n• 注重隐私：无遥测；敏感信息会被移除。",
-    "url": "https://x.com/grrL_/status/2135496895372169597",
-    "metrics": {
-      "replies": 21,
-      "retweets": 31,
-      "likes": 401
-    },
-    "source": "community"
-  },
-  {
-    "id": "2135495597062852669",
-    "authorHandle": "nkoetndas",
-    "authorName": "@nkoetndas",
-    "datetime": "2026-12-22T11:00:19.000Z",
-    "text": "Run a 552B model on a 12GB RTX 3060.\n\nThe model takes up 249 GB.\n\nOver 80% of it sits on an SSD.\n\nTwo open-source projects caught my attention this week, and together they make a pretty compelling case for keeping your old GPU.\n\n1. Magnitude\n\n22.9K GitHub stars and 4,755 added in a single week. It's already crossed 24K.\n\nApache 2.0.\n\nThe trick is how it handles mixture-of-experts models.\n\nDeepSeek V4.1 Flash has 552B parameters, but only about 16B are active per token.\n\nWhy keep everything in VRAM?\n\nMagnitude keeps frequently used experts on the GPU, puts another tier in system RAM, and streams the rest from SSD as needed.\n\nHere's the developer's reported setup:\n\n→ RTX 3060, 12GB VRAM\n→ 32GB system RAM\n→ PCIe 4.0 SSD\n→ 249GB quantized model\n→ 6 tokens/sec\n\nSlow? Sure.\n\nBut you can experiment with a half-trillion-parameter model locally, without a cloud API or a $3,000 GPU.\n\n2. Shanghai AI Lab's Sage-A1.5-27B\n\nThis one is already getting attention in Chinese and Japanese local-LLM circles.\n\nSpotted via \n@ModelScope2022\n.\n\n→ Built on Qwen3.8-27B\n→ 256K context\n→ Apache 2.0\n→ 93.2 on GAIA (self-reported)\n\nWhat interests me more than the benchmark is how it approaches research.\n\nIt's designed to explore multiple research paths in parallel, compare findings and resolve conflicting evidence.\n\nOne important distinction: Sage is a dense 27B model. The RTX 3060 benchmark above is for DeepSeek.\n\nZoom out for a second.\n\nWhile major US labs keep their strongest research models behind proprietary APIs, mainland China's open-weight ecosystem keeps giving independent developers more models to experiment with.\n\nMeanwhile, inference engineers are figuring out how to run enormous models on hardware people already own.\n\nThat's a combination worth watching.\n\nIf you had $500 to spend on your local AI setup today, would you put it toward more VRAM, more RAM, or a faster SSD?\n\n\nhttps://\ngithub.com/magnitudedev/m\nagnitude\n…\n\n\nhttps://\nmagnitude.dev/models/deepsee\nk-v4.1-flash\n…",
-    "url": "https://x.com/nkoetndas/status/2135495597062852669",
-    "metrics": {
-      "replies": 0,
-      "retweets": 0,
-      "likes": 1,
-      "views": 137
+      "views": 11
     },
     "source": "community"
   },
@@ -203,7 +145,35 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 46
+      "views": 66
+    },
+    "source": "community"
+  },
+  {
+    "id": "2135497195013181489",
+    "authorHandle": "eback_4u",
+    "authorName": "@eback_4u",
+    "datetime": "2026-12-22T21:23:00.000Z",
+    "text": "看到还有人继续用那些只会拖慢 AI、让成品比直接让它通过代码编辑还要差的程序，我开始觉得有点恶心了。",
+    "url": "https://x.com/eback_4u/status/2135497195013181489",
+    "metrics": {
+      "replies": 12,
+      "retweets": 5,
+      "likes": 142
+    },
+    "source": "community"
+  },
+  {
+    "id": "2135496895372169597",
+    "authorHandle": "grrL_",
+    "authorName": "@grrL_",
+    "datetime": "2026-12-22T21:09:23.000Z",
+    "text": "我的开源版 SkyDive。\n\n向大家介绍，Versailles：\n\n• BYOK（我使用 Haiku 5.5 和 JEV 1.16）\n• 100% 本地语音处理，可离线使用（免费）\n• 简单命令响应时间约 0.25 秒\n• 注重隐私：无遥测；敏感信息会被移除。",
+    "url": "https://x.com/grrL_/status/2135496895372169597",
+    "metrics": {
+      "replies": 34,
+      "retweets": 71,
+      "likes": 841
     },
     "source": "community"
   },
@@ -216,9 +186,9 @@
     "url": "https://x.com/e2e/status/2135440215867330779",
     "metrics": {
       "replies": 0,
-      "retweets": 3,
-      "likes": 22,
-      "views": 1193
+      "retweets": 6,
+      "likes": 28,
+      "views": 2324
     },
     "source": "community"
   },
@@ -231,9 +201,9 @@
     "url": "https://x.com/cwolferesearch/status/2135387744197022096",
     "metrics": {
       "replies": 11,
-      "retweets": 8,
-      "likes": 91,
-      "views": 3370
+      "retweets": 10,
+      "likes": 104,
+      "views": 3890
     },
     "source": "community"
   },
@@ -248,21 +218,7 @@
       "replies": 1,
       "retweets": 0,
       "likes": 2,
-      "views": 69
-    },
-    "source": "community"
-  },
-  {
-    "id": "2135380698659717340",
-    "authorHandle": "0xblokchain",
-    "authorName": "@0xblokchain",
-    "datetime": "2026-10-18T23:19:00.000Z",
-    "text": "This is what my second brain in Obsidian looks like 🧠\n\nConnected notes, techniques, and hypotheses to hunt for vulnerabilities with AI. Each investigation adds context and new ideas for the next one.\n\n#BugBounty #Obsidian #AI",
-    "url": "https://x.com/0xblokchain/status/2135380698659717340",
-    "metrics": {
-      "replies": 3,
-      "retweets": 1,
-      "likes": 4
+      "views": 76
     },
     "source": "community"
   },
@@ -277,7 +233,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 17
+      "views": 20
     },
     "source": "community"
   },
@@ -291,22 +247,23 @@
     "metrics": {
       "replies": 1,
       "retweets": 1,
-      "likes": 0,
-      "views": 707
+      "likes": 2,
+      "views": 995
     },
     "source": "community"
   },
   {
-    "id": "2135231989548507259",
-    "authorHandle": "Xero_Phyte",
-    "authorName": "@Xero_Phyte",
-    "datetime": "2026-12-21T07:35:55.000Z",
-    "text": "我可能是这辆公交车上的疯子，但我从来没买过“由一个智能体驱动的多个子智能体”这套说法。我们想把人类的岗位照搬到智能体上：平面设计师、会计之类的。\n\n又是无谓的拟人化。\n\n10 个智能体并行，还是 1 个速度快 10 倍的智能体，到头来消耗的 token 一样多，结果也一样。",
-    "url": "https://x.com/Xero_Phyte/status/2135231989548507259",
+    "id": "2135495597062852669",
+    "authorHandle": "nkoetndas",
+    "authorName": "@nkoetndas",
+    "datetime": "2026-12-22T11:00:19.000Z",
+    "text": "Run a 552B model on a 12GB RTX 3060.\n\nThe model takes up 249 GB.\n\nOver 80% of it sits on an SSD.\n\nTwo open-source projects caught my attention this week, and together they make a pretty compelling case for keeping your old GPU.\n\n1. Magnitude\n\n22.9K GitHub stars and 4,755 added in a single week. It's already crossed 24K.\n\nApache 2.0.\n\nThe trick is how it handles mixture-of-experts models.\n\nDeepSeek V4.1 Flash has 552B parameters, but only about 16B are active per token.\n\nWhy keep everything in VRAM?\n\nMagnitude keeps frequently used experts on the GPU, puts another tier in system RAM, and streams the rest from SSD as needed.\n\nHere's the developer's reported setup:\n\n→ RTX 3060, 12GB VRAM\n→ 32GB system RAM\n→ PCIe 4.0 SSD\n→ 249GB quantized model\n→ 6 tokens/sec\n\nSlow? Sure.\n\nBut you can experiment with a half-trillion-parameter model locally, without a cloud API or a $3,000 GPU.\n\n2. Shanghai AI Lab's Sage-A1.5-27B\n\nThis one is already getting attention in Chinese and Japanese local-LLM circles.\n\nSpotted via \n@ModelScope2022\n.\n\n→ Built on Qwen3.8-27B\n→ 256K context\n→ Apache 2.0\n→ 93.2 on GAIA (self-reported)\n\nWhat interests me more than the benchmark is how it approaches research.\n\nIt's designed to explore multiple research paths in parallel, compare findings and resolve conflicting evidence.\n\nOne important distinction: Sage is a dense 27B model. The RTX 3060 benchmark above is for DeepSeek.\n\nZoom out for a second.\n\nWhile major US labs keep their strongest research models behind proprietary APIs, mainland China's open-weight ecosystem keeps giving independent developers more models to experiment with.\n\nMeanwhile, inference engineers are figuring out how to run enormous models on hardware people already own.\n\nThat's a combination worth watching.\n\nIf you had $500 to spend on your local AI setup today, would you put it toward more VRAM, more RAM, or a faster SSD?\n\n\nhttps://\ngithub.com/magnitudedev/m\nagnitude\n…\n\n\nhttps://\nmagnitude.dev/models/deepsee\nk-v4.1-flash\n…",
+    "url": "https://x.com/nkoetndas/status/2135495597062852669",
     "metrics": {
-      "replies": 58,
-      "retweets": 3,
-      "likes": 45
+      "replies": 0,
+      "retweets": 0,
+      "likes": 1,
+      "views": 155
     },
     "source": "community"
   },
@@ -321,7 +278,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 57
+      "views": 62
     },
     "source": "community"
   },
@@ -340,6 +297,21 @@
     "source": "community"
   },
   {
+    "id": "2135166046193766741",
+    "authorHandle": "HongKongAbcd",
+    "authorName": "@HongKongAbcd",
+    "datetime": "2026-12-22T00:10:29.000Z",
+    "text": "Jev 把「决策模型」这个赛道做出来了，Nimble 是它的开放版。\n\n两者干的活一样：给一段文本和一组问题，不生成长篇回答，直接返回选择结果和每个选项的概率。适合客服分流、内容审核、线索筛选、打标签这类只需要判断的活。\n\n区别在三点：\n\n1. Jev 是 TypeSafe 的闭源托管 API，权重和训练方法不公开，按量付费，省事但数据要发出去。\n2. Nimble 把模型、数据和训练方法都公开了，能在自己电脑上跑，还能按自己的业务类别再训练。\n3. 代价是你要自己准备硬件和运维，而且目前只限文本；Jev 能读图片和 JSON。\n\n效果上，项目方 324 条留出测试里 Nimble 是 90.1%，Jev 是 93.2%。\n\n用法：\nollama pull nimble\n\n\nhttps://\ngithub.com/bespokelabsai/\nnimble\n…\n#AI工具 #GitHub",
+    "url": "https://x.com/HongKongAbcd/status/2135166046193766741",
+    "metrics": {
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "views": 70
+    },
+    "source": "community"
+  },
+  {
     "id": "2135170382315634794",
     "authorHandle": "CompleteSkeptic",
     "authorName": "@CompleteSkeptic",
@@ -349,7 +321,7 @@
     "metrics": {
       "replies": 7,
       "retweets": 8,
-      "likes": 355
+      "likes": 358
     },
     "source": "community"
   },
@@ -363,22 +335,21 @@
     "metrics": {
       "replies": 7,
       "retweets": 8,
-      "likes": 355
+      "likes": 358
     },
     "source": "community"
   },
   {
-    "id": "2135166046193766741",
-    "authorHandle": "HongKongAbcd",
-    "authorName": "@HongKongAbcd",
-    "datetime": "2026-12-22T00:10:29.000Z",
-    "text": "Jev 把「决策模型」这个赛道做出来了，Nimble 是它的开放版。\n\n两者干的活一样：给一段文本和一组问题，不生成长篇回答，直接返回选择结果和每个选项的概率。适合客服分流、内容审核、线索筛选、打标签这类只需要判断的活。\n\n区别在三点：\n\n1. Jev 是 TypeSafe 的闭源托管 API，权重和训练方法不公开，按量付费，省事但数据要发出去。\n2. Nimble 把模型、数据和训练方法都公开了，能在自己电脑上跑，还能按自己的业务类别再训练。\n3. 代价是你要自己准备硬件和运维，而且目前只限文本；Jev 能读图片和 JSON。\n\n效果上，项目方 324 条留出测试里 Nimble 是 90.1%，Jev 是 93.2%。\n\n用法：\nollama pull nimble\n\n\nhttps://\ngithub.com/bespokelabsai/\nnimble\n…\n#AI工具 #GitHub",
-    "url": "https://x.com/HongKongAbcd/status/2135166046193766741",
+    "id": "2135067404078375339",
+    "authorHandle": "XPaidukle20751",
+    "authorName": "@XPaidukle20751",
+    "datetime": "2026-12-21T03:30:01.000Z",
+    "text": "这位马拉雅拉姆人在2025年发表了他的AI研究成果，却几乎无人关注。2026年，他看到前OpenAI工程师迪奥戈·阿尔梅达的公司推出了一款基于类似思路的模型。随后，他发布了一个免费开源的竞品，来对抗这家如今估值达75亿美元的公司。\n\n他叫南达基绍尔·M，这就是Laya的故事。",
+    "url": "https://x.com/XPaidukle20751/status/2135067404078375339",
     "metrics": {
-      "replies": 0,
-      "retweets": 0,
-      "likes": 0,
-      "views": 68
+      "replies": 18,
+      "retweets": 105,
+      "likes": 548
     },
     "source": "community"
   },
@@ -397,30 +368,16 @@
     "source": "community"
   },
   {
-    "id": "2135067404078375339",
-    "authorHandle": "XPaidukle20751",
-    "authorName": "@XPaidukle20751",
-    "datetime": "2026-12-21T17:38:31.000Z",
-    "text": "He'd actually built and published the model before the release of Jev by Typesafe, the thing is that Jev  works out of the box. While for anything even a bit complex, Laya needs fine-tuning from an LLM.",
-    "url": "https://x.com/XPaidukle20751/status/2135067404078375339",
-    "metrics": {
-      "replies": 0,
-      "retweets": 0,
-      "likes": 0
-    },
-    "source": "community"
-  },
-  {
     "id": "2135047555444564242",
     "authorHandle": "mmatthias",
     "authorName": "@mmatthias",
-    "datetime": "2026-12-21T16:19:39.000Z",
-    "text": "its 2 for me, I want jev to make decisions for me, well I obviously don't want crap decisions so I assume whatever I run into on my own is already taken into account during training/QA for jev\n\nLiquidFM makes good decision models (I made an offline tax app fox example) for",
+    "datetime": "2026-12-21T06:48:34.000Z",
+    "text": "我们对这件事有几个假设：\n\n(1) 质量。用户很快就发现，在基准测试中刷高系统一/决策模型的分数有多容易：只要忽略噪声，就能真正判断模型的可靠性。这有点像现在的大语言模型（基准测试大多被忽视，大家更看重感觉），但可能发生得快得多。\n\n(2) 营销 /",
     "url": "https://x.com/mmatthias/status/2135047555444564242",
     "metrics": {
-      "replies": 0,
-      "retweets": 0,
-      "likes": 1
+      "replies": 29,
+      "retweets": 10,
+      "likes": 175
     },
     "source": "community"
   },
@@ -428,13 +385,13 @@
     "id": "2135033694851387755",
     "authorHandle": "docjais",
     "authorName": "@docjais",
-    "datetime": "2026-12-21T15:24:34.000Z",
-    "text": "This is my research and findings\n\nCan a general-purpose agent match a medical AI's demo output?\nA blind 3-question test of Hermes Agent (current model) plus jev against \nhttps://\nlymphlabs.ai\n\nTL;DR\n\n• The test: the three questions behind \nhttps://\nlymphlabs.ai's public demo",
+    "datetime": "2026-12-21T05:02:13.000Z",
+    "text": "Thrilled to share that \n@upGrad_edu\n has invested 4M USD in \n@lymphlabs\n . This is our first major institutional capital.\n\nWe’re building a medical evidence platform for Indian doctors: ask a clinical question in plain language and get source-verified answers drawn from peer-reviewed",
     "url": "https://x.com/docjais/status/2135033694851387755",
     "metrics": {
-      "replies": 0,
-      "retweets": 1,
-      "likes": 0
+      "replies": 6,
+      "retweets": 6,
+      "likes": 27
     },
     "source": "community"
   },
@@ -661,6 +618,20 @@
     "source": "community"
   },
   {
+    "id": "2135231989548507259",
+    "authorHandle": "Xero_Phyte",
+    "authorName": "@Xero_Phyte",
+    "datetime": "2026-12-21T07:35:55.000Z",
+    "text": "我可能是这辆公交车上的疯子，但我从来没买过“由一个智能体驱动的多个子智能体”这套说法。我们想把人类的岗位照搬到智能体上：平面设计师、会计之类的。\n\n又是无谓的拟人化。\n\n10 个智能体并行，还是 1 个速度快 10 倍的智能体，到头来消耗的 token 一样多，结果也一样。",
+    "url": "https://x.com/Xero_Phyte/status/2135231989548507259",
+    "metrics": {
+      "replies": 58,
+      "retweets": 3,
+      "likes": 45
+    },
+    "source": "community"
+  },
+  {
     "id": "2134891854625919434",
     "authorHandle": "ai_develop_conn",
     "authorName": "@ai_develop_conn",
@@ -879,6 +850,35 @@
       "replies": 5,
       "retweets": 40,
       "likes": 241
+    },
+    "source": "community"
+  },
+  {
+    "id": "2135500556936298627",
+    "authorHandle": "swarogan",
+    "authorName": "@swarogan",
+    "datetime": "2026-12-13T11:14:42.000Z",
+    "text": "Someone ran an AI model more than twice the size of their entire laptop's memory!\n\nAnd that on hardware equipped with just 16 GB of RAM and an RTX 3050 with 4 GB of VRAM. The program that made it possible takes up only 2.5 MB!\n\nFerrousLLM is a new inference engine written from scratch in pure Rust, without external libraries, featuring its own CUDA kernels and AVX-512 and AVX2 optimizations.\n\nThe author ran Qwen4-35B-A3B in Q6 quantization, with files taking up as much as 47.45 GiB.\n\nThe engine dynamically manages three levels of memory:\n- VRAM stores the most frequently used model experts.\n- RAM acts as additional cache.\n- SSD provides the necessary weights, bypassing the system cache.\nGeneration results on RTX 3050 4 GB:\n- LFM2.5-8B-A1B: 33.6 tok/s.\n- Qwen3-30B-A3B: 25.4 tok/s.\n- Qwen4-35B-A3B Q6: 5.23 tok/s.\nIn the case of Qwen3-30B-A3B, the time to first token was reduced from 4.9 seconds in optimized llama.cpp to just one second.\n\nThe engine also supports MTP, DFlash2, and N-gram speculative decoding.\n\nLink in the first reply",
+    "url": "https://x.com/swarogan/status/2135500556936298627",
+    "metrics": {
+      "replies": 2,
+      "retweets": 2,
+      "likes": 3,
+      "views": 236
+    },
+    "source": "community"
+  },
+  {
+    "id": "2135380698659717340",
+    "authorHandle": "0xblokchain",
+    "authorName": "@0xblokchain",
+    "datetime": "2026-10-18T23:19:00.000Z",
+    "text": "This is what my second brain in Obsidian looks like 🧠\n\nConnected notes, techniques, and hypotheses to hunt for vulnerabilities with AI. Each investigation adds context and new ideas for the next one.\n\n#BugBounty #Obsidian #AI",
+    "url": "https://x.com/0xblokchain/status/2135380698659717340",
+    "metrics": {
+      "replies": 3,
+      "retweets": 1,
+      "likes": 4
     },
     "source": "community"
   }
