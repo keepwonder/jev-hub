@@ -3,13 +3,14 @@
     "id": "2135244021744460110",
     "authorHandle": "CompleteSkeptic",
     "authorName": "Diogo Almeida@CompleteSkeptic",
-    "datetime": "2026-12-22T05:20:20.000Z",
-    "text": "信不信由你，这是一个极其对用户友好的举措……\n\n结构化输出对用户来说是个巨大的坑，出错几乎总是更好的选择\n\n简单解释一下：如果模型输出的内容在语法上无效，那它（按定义）就是困惑的，而强迫它输出语法有效的内容，很可能只会让语义上的表现更差（而这才是大语言模型的全部意义所在）",
+    "datetime": "2026-12-21T22:20:46.000Z",
+    "text": "信不信由你，这是一个极其对用户友好的举措……\n\n结构化输出对用户来说是个巨大的坑，出错几乎总是更好的选择\n\n简单解释一下：如果模型输出的内容在语法上无效，那它（按定义）就是困惑的，而强迫它输出语法有效的内容，很可能只会让语义上的表现更差（而这才是大语言模型的全部意义所在）\n\n（别让我开始吐槽这破玩意儿是怎么变成标准的！！！💢）",
     "url": "https://x.com/CompleteSkeptic/status/2135244021744460110",
     "metrics": {
-      "replies": 58,
-      "retweets": 33,
-      "likes": 501
+      "replies": 60,
+      "retweets": 34,
+      "likes": 534,
+      "views": 74739
     },
     "source": "founder"
   },
@@ -17,13 +18,14 @@
     "id": "2135232454495809773",
     "authorHandle": "CompleteSkeptic",
     "authorName": "Diogo Almeida@CompleteSkeptic",
-    "datetime": "2026-12-22T04:34:22.000Z",
+    "datetime": "2026-12-22T00:27:43.000Z",
     "text": "澄清一下，我们连“你是 Jev 吗？”→“是”这种简单的东西都不放进模型，是因为这样做会割裂智能，造成参差不齐\n\n我们非常非常非常在意让智能保持平滑、不参差不齐，所以我们不敢把这种偏见放进模型",
     "url": "https://x.com/CompleteSkeptic/status/2135232454495809773",
     "metrics": {
       "replies": 19,
-      "retweets": 17,
-      "likes": 485
+      "retweets": 19,
+      "likes": 529,
+      "views": 41921
     },
     "source": "founder"
   },
@@ -31,13 +33,14 @@
     "id": "2135163643717407124",
     "authorHandle": "CompleteSkeptic",
     "authorName": "Diogo Almeida@CompleteSkeptic",
-    "datetime": "2026-12-22T00:00:56.000Z",
+    "datetime": "2026-12-21T20:05:50.000Z",
     "text": "你是好人时会做的事",
     "url": "https://x.com/CompleteSkeptic/status/2135163643717407124",
     "metrics": {
       "replies": 7,
       "retweets": 8,
-      "likes": 349
+      "likes": 355,
+      "views": 22890
     },
     "source": "founder"
   },
@@ -113,21 +116,6 @@
     "source": "founder"
   },
   {
-    "id": "2133435039685943762",
-    "authorHandle": "CompleteSkeptic",
-    "authorName": "Diogo Almeida@CompleteSkeptic",
-    "datetime": "2026-12-16T23:05:04.000Z",
-    "text": "还忘了说，我们打五折，鼓励大家试试我们迄今为止最好的模型！（我一直不喜欢实验室搞促销价，所以我们这次想试试看，因为大家似乎挺喜欢的！）\n\n我们经常被问到一个问题：我们怎么判断它更好了／它应该在哪些方面更好！（1）我们讨厌（公开的智能）基准测试，（2）我们不会按简单的领域来衡量能力\n\n我们不认为智能就是完成提取／工具调用／相关性这类任务，或是安全／法律／医疗这类领域的任务，而是看它在缺乏稳健性时会出现哪些类型的错误（也就是说，我们会找到根本问题并解决它们）\n\n它应该是整体更顺畅、更好的智能（也就是更少参差不齐），这种提升会让人感受到，而不是靠测量出来！",
-    "url": "https://x.com/CompleteSkeptic/status/2133435039685943762",
-    "metrics": {
-      "replies": 12,
-      "retweets": 5,
-      "likes": 109,
-      "views": 15279
-    },
-    "source": "founder"
-  },
-  {
     "id": "2133419219954122930",
     "authorHandle": "CompleteSkeptic",
     "authorName": "Diogo Almeida@CompleteSkeptic",
@@ -139,6 +127,21 @@
       "retweets": 0,
       "likes": 32,
       "views": 7084
+    },
+    "source": "founder"
+  },
+  {
+    "id": "2133435039685943762",
+    "authorHandle": "CompleteSkeptic",
+    "authorName": "Diogo Almeida@CompleteSkeptic",
+    "datetime": "2026-12-16T23:05:04.000Z",
+    "text": "还忘了说，我们打五折，鼓励大家试试我们迄今为止最好的模型！（我一直不喜欢实验室搞促销价，所以我们这次想试试看，因为大家似乎挺喜欢的！）\n\n我们经常被问到一个问题：我们怎么判断它更好了／它应该在哪些方面更好！（1）我们讨厌（公开的智能）基准测试，（2）我们不会按简单的领域来衡量能力\n\n我们不认为智能就是完成提取／工具调用／相关性这类任务，或是安全／法律／医疗这类领域的任务，而是看它在缺乏稳健性时会出现哪些类型的错误（也就是说，我们会找到根本问题并解决它们）\n\n它应该是整体更顺畅、更好的智能（也就是更少参差不齐），这种提升会让人感受到，而不是靠测量出来！",
+    "url": "https://x.com/CompleteSkeptic/status/2133435039685943762",
+    "metrics": {
+      "replies": 12,
+      "retweets": 5,
+      "likes": 109,
+      "views": 15279
     },
     "source": "founder"
   },
