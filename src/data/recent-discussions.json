@@ -10,7 +10,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 2,
-      "views": 54
+      "views": 67
     },
     "source": "community"
   },
@@ -25,7 +25,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 9
+      "views": 12
     },
     "source": "community"
   },
@@ -40,7 +40,7 @@
       "replies": 1,
       "retweets": 0,
       "likes": 0,
-      "views": 13
+      "views": 14
     },
     "source": "community"
   },
@@ -55,7 +55,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 19
+      "views": 24
     },
     "source": "community"
   },
@@ -70,7 +70,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 2,
-      "views": 80
+      "views": 85
     },
     "source": "community"
   },
@@ -85,7 +85,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 9
+      "views": 13
     },
     "source": "community"
   },
@@ -97,10 +97,10 @@
     "text": "You can build a paid voice product on \n@ZyphraAI\n's new model and the licence won't cost you anything.\n\nThe GPU it runs on will cost you about $2,110 a month, though.\n\nIf your phones only ring during the day, you're still paying for the whole night.",
     "url": "https://x.com/vsachar/status/2135500460505412047",
     "metrics": {
-      "replies": 3,
+      "replies": 4,
       "retweets": 0,
       "likes": 6,
-      "views": 368
+      "views": 426
     },
     "source": "community"
   },
@@ -115,7 +115,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 6,
-      "views": 416
+      "views": 452
     },
     "source": "community"
   },
@@ -130,7 +130,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 11
+      "views": 15
     },
     "source": "community"
   },
@@ -145,7 +145,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 66
+      "views": 86
     },
     "source": "community"
   },
@@ -157,9 +157,9 @@
     "text": "看到还有人继续用那些只会拖慢 AI、让成品比直接让它通过代码编辑还要差的程序，我开始觉得有点恶心了。",
     "url": "https://x.com/eback_4u/status/2135497195013181489",
     "metrics": {
-      "replies": 12,
+      "replies": 16,
       "retweets": 5,
-      "likes": 142
+      "likes": 202
     },
     "source": "community"
   },
@@ -171,9 +171,9 @@
     "text": "我的开源版 SkyDive。\n\n向大家介绍，Versailles：\n\n• BYOK（我使用 Haiku 5.5 和 JEV 1.16）\n• 100% 本地语音处理，可离线使用（免费）\n• 简单命令响应时间约 0.25 秒\n• 注重隐私：无遥测；敏感信息会被移除。",
     "url": "https://x.com/grrL_/status/2135496895372169597",
     "metrics": {
-      "replies": 34,
-      "retweets": 71,
-      "likes": 841
+      "replies": 46,
+      "retweets": 93,
+      "likes": 1134
     },
     "source": "community"
   },
@@ -186,9 +186,9 @@
     "url": "https://x.com/e2e/status/2135440215867330779",
     "metrics": {
       "replies": 0,
-      "retweets": 6,
-      "likes": 28,
-      "views": 2324
+      "retweets": 8,
+      "likes": 37,
+      "views": 3186
     },
     "source": "community"
   },
@@ -200,10 +200,10 @@
     "text": "我们如何让决策模型输出可靠的置信度分数？\n\n简而言之：神经网络（包括大语言模型）默认往往校准不佳。我们可以通过简单修改训练数据／目标函数、在强化学习中使用专门的奖励，或采用事后校准技术（例如训练后的温度缩放）来改善校准效果。\n\n完整博客链接：\nhttps://\ncameronrwolfe.substack.com/p/decision-mod\nels\n…\n\n什么是置信度校准？置信度校准是指模型在每次预测时，都能给出准确反映预测正确概率的能力。例如，如果一个大语言模型校准良好，那么在它以 0.2 的置信度预测的答案中，大约 20% 应该是正确的。这一规律应适用于所有置信度水平，但大多数现代神经网络往往过于自信——即使是错误的预测，也常常伴随着很高的置信度。\n\n为什么大语言模型会过于自信？过度自信是大语言模型训练过程的产物。在使用独热标签进行监督微调（SFT）时，交叉熵会促使模型将正确答案的概率提高到接近 1.0，即使某个训练样本已经被正确分类。强化学习会进一步加剧过度自信，因为它会促使模型将概率质量集中在高奖励输出上，却没有明确奖励校准良好的预测。\n\n应用于决策模型。决策模型通过一次前向传播，预测各答案选项的概率分布。除了选择最有可能的答案，我们还可以利用这些概率在工作流中做出决策。例如，我们可以自动执行高置信度的决策，而将低置信度的决策交由更大的模型或人类专家处理。要让这一流程可靠运行，这些概率就必须经过良好校准。\n\n训练过程中的校准。大多数决策模型都使用标准的交叉熵损失，在各答案选项上计算损失。不过，我们可以修改这一设置来改善校准效果：\n\n- 软标签：不再将全部概率质量分配给唯一的正确答案，而是训练模型，使其匹配各答案选项上的完整／软目标概率分布。这使我们能够显式地捕捉训练样本中的不确定性。Kev、Mammoth-1、Elephant-1、Bison-1 等都采用了这种方法。\n- Brier 损失：计算各答案选项上预测概率与目标概率之差的平方和。将其作为额外的损失项，加权后加到核心交叉熵损失中。多个模型使用了这种辅助校准损失（例如 Mammoth-1、Elephant-1、Clef）。\n- 强化学习：修改强化学习中使用的奖励，以同时激励准确且校准良好的决策。Jev 和 Clef 都采用了用于校准决策的强化学习（RLCD）方法，但公开的技术细节有限。\n\n事后校准。最常见的改进校准技术之一，并不修改训练过程，而只是调整决策模型在计算输出答案概率时使用的 softmax 温度。我们只需在应用 softmax 之前，将模型的 logits 除以一个温度参数 T（即标准温度缩放）：\n\n- T = 1：保持原始概率分布不变。\n- T > 1：平滑概率分布，降低置信度。\n- T < 1：锐化概率分布，提高置信度。\n\n为了找到最优温度，我们可以直接求解使留出验证数据集上正确答案的负对数似然最小的 T 值。然后，在推理时使用该温度即可——无需对模型做其他改动。我们甚至可以针对不同用例或问题设置分别调整温度，以进一步改善校准。温度缩放被广泛使用（例如 Nimble、Kev、OpenJev、Decider 等）。\n\n温度缩放不仅简单（即易于实现、无需训练等），效果也非常好。例如，在通过温度缩放进行校准之前，Nimble 的准确率为 73%，平均置信度为 89%。仅用 300 个开发集样本拟合一个标量（T = 2.179），就能将期望校准误差（ECE，一项核心校准指标）降低约 48%，从 0.128 降至 0.066。",
     "url": "https://x.com/cwolferesearch/status/2135387744197022096",
     "metrics": {
-      "replies": 11,
-      "retweets": 10,
-      "likes": 104,
-      "views": 3890
+      "replies": 12,
+      "retweets": 12,
+      "likes": 107,
+      "views": 4174
     },
     "source": "community"
   },
@@ -218,7 +218,7 @@
       "replies": 1,
       "retweets": 0,
       "likes": 2,
-      "views": 76
+      "views": 94
     },
     "source": "community"
   },
@@ -233,7 +233,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 20
+      "views": 22
     },
     "source": "community"
   },
@@ -248,7 +248,7 @@
       "replies": 1,
       "retweets": 1,
       "likes": 2,
-      "views": 995
+      "views": 1049
     },
     "source": "community"
   },
@@ -263,7 +263,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 1,
-      "views": 155
+      "views": 163
     },
     "source": "community"
   },
@@ -278,7 +278,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 62
+      "views": 81
     },
     "source": "community"
   },
@@ -307,7 +307,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 70
+      "views": 73
     },
     "source": "community"
   },
@@ -340,20 +340,6 @@
     "source": "community"
   },
   {
-    "id": "2135067404078375339",
-    "authorHandle": "XPaidukle20751",
-    "authorName": "@XPaidukle20751",
-    "datetime": "2026-12-21T03:30:01.000Z",
-    "text": "这位马拉雅拉姆人在2025年发表了他的AI研究成果，却几乎无人关注。2026年，他看到前OpenAI工程师迪奥戈·阿尔梅达的公司推出了一款基于类似思路的模型。随后，他发布了一个免费开源的竞品，来对抗这家如今估值达75亿美元的公司。\n\n他叫南达基绍尔·M，这就是Laya的故事。",
-    "url": "https://x.com/XPaidukle20751/status/2135067404078375339",
-    "metrics": {
-      "replies": 18,
-      "retweets": 105,
-      "likes": 548
-    },
-    "source": "community"
-  },
-  {
     "id": "2135095822257922342",
     "authorHandle": "FordFinds",
     "authorName": "@FordFinds",
@@ -363,35 +349,7 @@
     "metrics": {
       "replies": 20,
       "retweets": 5,
-      "likes": 69
-    },
-    "source": "community"
-  },
-  {
-    "id": "2135047555444564242",
-    "authorHandle": "mmatthias",
-    "authorName": "@mmatthias",
-    "datetime": "2026-12-21T06:48:34.000Z",
-    "text": "我们对这件事有几个假设：\n\n(1) 质量。用户很快就发现，在基准测试中刷高系统一/决策模型的分数有多容易：只要忽略噪声，就能真正判断模型的可靠性。这有点像现在的大语言模型（基准测试大多被忽视，大家更看重感觉），但可能发生得快得多。\n\n(2) 营销 /",
-    "url": "https://x.com/mmatthias/status/2135047555444564242",
-    "metrics": {
-      "replies": 29,
-      "retweets": 10,
-      "likes": 175
-    },
-    "source": "community"
-  },
-  {
-    "id": "2135033694851387755",
-    "authorHandle": "docjais",
-    "authorName": "@docjais",
-    "datetime": "2026-12-21T05:02:13.000Z",
-    "text": "Thrilled to share that \n@upGrad_edu\n has invested 4M USD in \n@lymphlabs\n . This is our first major institutional capital.\n\nWe’re building a medical evidence platform for Indian doctors: ask a clinical question in plain language and get source-verified answers drawn from peer-reviewed",
-    "url": "https://x.com/docjais/status/2135033694851387755",
-    "metrics": {
-      "replies": 6,
-      "retweets": 6,
-      "likes": 27
+      "likes": 68
     },
     "source": "community"
   },
@@ -406,7 +364,7 @@
       "replies": 2,
       "retweets": 2,
       "likes": 11,
-      "views": 344
+      "views": 358
     },
     "source": "community"
   },
@@ -421,7 +379,7 @@
       "replies": 1,
       "retweets": 0,
       "likes": 3,
-      "views": 271
+      "views": 274
     },
     "source": "community"
   },
@@ -436,7 +394,7 @@
       "replies": 1,
       "retweets": 0,
       "likes": 1,
-      "views": 107
+      "views": 114
     },
     "source": "community"
   },
@@ -632,6 +590,20 @@
     "source": "community"
   },
   {
+    "id": "2135047555444564242",
+    "authorHandle": "mmatthias",
+    "authorName": "@mmatthias",
+    "datetime": "2026-12-21T06:48:34.000Z",
+    "text": "我们对这件事有几个假设：\n\n(1) 质量。用户很快就发现，在基准测试中刷高系统一/决策模型的分数有多容易：只要忽略噪声，就能真正判断模型的可靠性。这有点像现在的大语言模型（基准测试大多被忽视，大家更看重感觉），但可能发生得快得多。\n\n(2) 营销 /",
+    "url": "https://x.com/mmatthias/status/2135047555444564242",
+    "metrics": {
+      "replies": 29,
+      "retweets": 10,
+      "likes": 175
+    },
+    "source": "community"
+  },
+  {
     "id": "2134891854625919434",
     "authorHandle": "ai_develop_conn",
     "authorName": "@ai_develop_conn",
@@ -643,6 +615,34 @@
       "retweets": 0,
       "likes": 0,
       "views": 117
+    },
+    "source": "community"
+  },
+  {
+    "id": "2135033694851387755",
+    "authorHandle": "docjais",
+    "authorName": "@docjais",
+    "datetime": "2026-12-21T05:02:13.000Z",
+    "text": "Thrilled to share that \n@upGrad_edu\n has invested 4M USD in \n@lymphlabs\n . This is our first major institutional capital.\n\nWe’re building a medical evidence platform for Indian doctors: ask a clinical question in plain language and get source-verified answers drawn from peer-reviewed",
+    "url": "https://x.com/docjais/status/2135033694851387755",
+    "metrics": {
+      "replies": 6,
+      "retweets": 6,
+      "likes": 27
+    },
+    "source": "community"
+  },
+  {
+    "id": "2135067404078375339",
+    "authorHandle": "XPaidukle20751",
+    "authorName": "@XPaidukle20751",
+    "datetime": "2026-12-21T03:30:01.000Z",
+    "text": "这位马拉雅拉姆人在2025年发表了他的AI研究成果，却几乎无人关注。2026年，他看到前OpenAI工程师迪奥戈·阿尔梅达的公司推出了一款基于类似思路的模型。随后，他发布了一个免费开源的竞品，来对抗这家如今估值达75亿美元的公司。\n\n他叫南达基绍尔·M，这就是Laya的故事。",
+    "url": "https://x.com/XPaidukle20751/status/2135067404078375339",
+    "metrics": {
+      "replies": 18,
+      "retweets": 105,
+      "likes": 548
     },
     "source": "community"
   },
