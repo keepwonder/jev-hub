@@ -10,7 +10,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 2,
-      "views": 67
+      "views": 71
     },
     "source": "community"
   },
@@ -25,7 +25,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 12
+      "views": 13
     },
     "source": "community"
   },
@@ -40,7 +40,7 @@
       "replies": 1,
       "retweets": 0,
       "likes": 0,
-      "views": 14
+      "views": 15
     },
     "source": "community"
   },
@@ -55,7 +55,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 24
+      "views": 25
     },
     "source": "community"
   },
@@ -70,7 +70,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 2,
-      "views": 85
+      "views": 86
     },
     "source": "community"
   },
@@ -85,7 +85,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 13
+      "views": 16
     },
     "source": "community"
   },
@@ -100,7 +100,7 @@
       "replies": 4,
       "retweets": 0,
       "likes": 6,
-      "views": 426
+      "views": 451
     },
     "source": "community"
   },
@@ -115,7 +115,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 6,
-      "views": 452
+      "views": 467
     },
     "source": "community"
   },
@@ -130,7 +130,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 15
+      "views": 16
     },
     "source": "community"
   },
@@ -144,8 +144,8 @@
     "metrics": {
       "replies": 0,
       "retweets": 0,
-      "likes": 0,
-      "views": 86
+      "likes": 1,
+      "views": 90
     },
     "source": "community"
   },
@@ -159,7 +159,7 @@
     "metrics": {
       "replies": 16,
       "retweets": 5,
-      "likes": 202
+      "likes": 204
     },
     "source": "community"
   },
@@ -173,7 +173,7 @@
     "metrics": {
       "replies": 46,
       "retweets": 93,
-      "likes": 1134
+      "likes": 1147
     },
     "source": "community"
   },
@@ -187,8 +187,8 @@
     "metrics": {
       "replies": 0,
       "retweets": 8,
-      "likes": 37,
-      "views": 3186
+      "likes": 38,
+      "views": 3639
     },
     "source": "community"
   },
@@ -200,10 +200,10 @@
     "text": "我们如何让决策模型输出可靠的置信度分数？\n\n简而言之：神经网络（包括大语言模型）默认往往校准不佳。我们可以通过简单修改训练数据／目标函数、在强化学习中使用专门的奖励，或采用事后校准技术（例如训练后的温度缩放）来改善校准效果。\n\n完整博客链接：\nhttps://\ncameronrwolfe.substack.com/p/decision-mod\nels\n…\n\n什么是置信度校准？置信度校准是指模型在每次预测时，都能给出准确反映预测正确概率的能力。例如，如果一个大语言模型校准良好，那么在它以 0.2 的置信度预测的答案中，大约 20% 应该是正确的。这一规律应适用于所有置信度水平，但大多数现代神经网络往往过于自信——即使是错误的预测，也常常伴随着很高的置信度。\n\n为什么大语言模型会过于自信？过度自信是大语言模型训练过程的产物。在使用独热标签进行监督微调（SFT）时，交叉熵会促使模型将正确答案的概率提高到接近 1.0，即使某个训练样本已经被正确分类。强化学习会进一步加剧过度自信，因为它会促使模型将概率质量集中在高奖励输出上，却没有明确奖励校准良好的预测。\n\n应用于决策模型。决策模型通过一次前向传播，预测各答案选项的概率分布。除了选择最有可能的答案，我们还可以利用这些概率在工作流中做出决策。例如，我们可以自动执行高置信度的决策，而将低置信度的决策交由更大的模型或人类专家处理。要让这一流程可靠运行，这些概率就必须经过良好校准。\n\n训练过程中的校准。大多数决策模型都使用标准的交叉熵损失，在各答案选项上计算损失。不过，我们可以修改这一设置来改善校准效果：\n\n- 软标签：不再将全部概率质量分配给唯一的正确答案，而是训练模型，使其匹配各答案选项上的完整／软目标概率分布。这使我们能够显式地捕捉训练样本中的不确定性。Kev、Mammoth-1、Elephant-1、Bison-1 等都采用了这种方法。\n- Brier 损失：计算各答案选项上预测概率与目标概率之差的平方和。将其作为额外的损失项，加权后加到核心交叉熵损失中。多个模型使用了这种辅助校准损失（例如 Mammoth-1、Elephant-1、Clef）。\n- 强化学习：修改强化学习中使用的奖励，以同时激励准确且校准良好的决策。Jev 和 Clef 都采用了用于校准决策的强化学习（RLCD）方法，但公开的技术细节有限。\n\n事后校准。最常见的改进校准技术之一，并不修改训练过程，而只是调整决策模型在计算输出答案概率时使用的 softmax 温度。我们只需在应用 softmax 之前，将模型的 logits 除以一个温度参数 T（即标准温度缩放）：\n\n- T = 1：保持原始概率分布不变。\n- T > 1：平滑概率分布，降低置信度。\n- T < 1：锐化概率分布，提高置信度。\n\n为了找到最优温度，我们可以直接求解使留出验证数据集上正确答案的负对数似然最小的 T 值。然后，在推理时使用该温度即可——无需对模型做其他改动。我们甚至可以针对不同用例或问题设置分别调整温度，以进一步改善校准。温度缩放被广泛使用（例如 Nimble、Kev、OpenJev、Decider 等）。\n\n温度缩放不仅简单（即易于实现、无需训练等），效果也非常好。例如，在通过温度缩放进行校准之前，Nimble 的准确率为 73%，平均置信度为 89%。仅用 300 个开发集样本拟合一个标量（T = 2.179），就能将期望校准误差（ECE，一项核心校准指标）降低约 48%，从 0.128 降至 0.066。",
     "url": "https://x.com/cwolferesearch/status/2135387744197022096",
     "metrics": {
-      "replies": 12,
+      "replies": 13,
       "retweets": 12,
-      "likes": 107,
-      "views": 4174
+      "likes": 108,
+      "views": 4249
     },
     "source": "community"
   },
@@ -218,7 +218,7 @@
       "replies": 1,
       "retweets": 0,
       "likes": 2,
-      "views": 94
+      "views": 95
     },
     "source": "community"
   },
@@ -233,7 +233,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 22
+      "views": 24
     },
     "source": "community"
   },
@@ -248,7 +248,7 @@
       "replies": 1,
       "retweets": 1,
       "likes": 2,
-      "views": 1049
+      "views": 1058
     },
     "source": "community"
   },
@@ -263,7 +263,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 1,
-      "views": 163
+      "views": 166
     },
     "source": "community"
   },
@@ -278,7 +278,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 81
+      "views": 92
     },
     "source": "community"
   },
@@ -307,7 +307,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 73
+      "views": 75
     },
     "source": "community"
   },
@@ -321,7 +321,7 @@
     "metrics": {
       "replies": 7,
       "retweets": 8,
-      "likes": 358
+      "likes": 357
     },
     "source": "community"
   },
@@ -335,7 +335,7 @@
     "metrics": {
       "replies": 7,
       "retweets": 8,
-      "likes": 358
+      "likes": 357
     },
     "source": "community"
   },
@@ -348,8 +348,8 @@
     "url": "https://x.com/FordFinds/status/2135095822257922342",
     "metrics": {
       "replies": 20,
-      "retweets": 5,
-      "likes": 68
+      "retweets": 6,
+      "likes": 69
     },
     "source": "community"
   },
@@ -364,7 +364,7 @@
       "replies": 2,
       "retweets": 2,
       "likes": 11,
-      "views": 358
+      "views": 359
     },
     "source": "community"
   },
@@ -379,7 +379,7 @@
       "replies": 1,
       "retweets": 0,
       "likes": 3,
-      "views": 274
+      "views": 279
     },
     "source": "community"
   },
@@ -394,7 +394,7 @@
       "replies": 1,
       "retweets": 0,
       "likes": 1,
-      "views": 114
+      "views": 115
     },
     "source": "community"
   },
