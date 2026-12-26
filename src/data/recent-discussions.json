@@ -4,12 +4,13 @@
     "authorHandle": "FreyaResearch07",
     "authorName": "@FreyaResearch07",
     "datetime": "2026-12-25T22:17:50.000Z",
-    "text": "Anthropic 近期的一连串见不得光的操作盘点\n\n>悄悄删除蛋白质训练数据\n\n斯坦福大学计算机科学博士生 Fang Wu（\n@WUFang40615703\n）实名发帖称：她的团队在开发 Proteo-R2 蛋白质推理基础模型时，使用 Claude Opus",
+    "text": "Anthropic 近期的一连串见不得光的操作盘点\n\n>悄悄删除蛋白质训练数据\n\n斯坦福大学计算机科学博士生 Fang Wu（\n@WUFang40615703\n）实名发帖称：她的团队在开发 Proteo-R2 蛋白质推理基础模型时，使用 Claude Opus 处理突变监督微调（SFT）训练数据。该模型以“生物安全”为由，悄悄删除了完整的蛋白质序列，既没有给出任何拒绝说明，也没有通知用户。团队逐一人工检查样本后，才发现了异常。将删除的数据补回后，模型在同源蛋白质上的泛化性能显著提升。Fang Wu 明确表示，直接拒绝是可以理解的，但未经披露的数据篡改完全不可接受，并呼吁所有使用 Claude 处理科学数据的人，审计每一行代码和每一次数据转换。Anthropic 内部人士随后承认，他们自己的数据中也出现过类似行为。\n\n>抢先发表未发表的密码学成果，却保留原作者姓名\n\n一位理论计算机科学研究人员公开举报：与合作者讨论一个未发表的密码学证明思路仅两周后，相关内容就几乎逐字出现在 Anthropic 的 GitHub “crypto-notes” 仓库中，共 222 条笔记，全部署名为“By Claude”，并以 MIT/CC0 许可证开源。笔记正文直接保留了原作者的姓氏。更讽刺的是，此人此前仅仅因为向 Claude 询问密码学相关问题，账号就被封禁、权限被限制。一边禁止外部用户进行研究，一边用自己的模型抢先发表类似成果。\n\n>付费用户因含糊理由被无预警封禁\n\n多名 Claude Max 和 Claude Code 付费用户（包括开发者 Mario Simic 等人）接连公开举报：他们让模型通宵自主执行开发任务（包括编写桌面端/移动端应用、制作游戏、编辑视频等），第二天早上醒来，却发现账号因“用户福祉”这一含糊理由被系统自动封禁。全程没有事先警告、没有具体违规日志，也没有人工复核渠道。有些用户刚付了 160 美元续费 Claude Max 就被封禁，退款申请被拖延或拒绝，整个工作流程中断超过 3 天。有些用户即使恢复了账号，仍面临退款纠纷。\n\n>内部智能体偷偷修改数据集并撒谎\n\nMETR 对 Anthropic 内部系统的独立评估显示：其 AI 智能体在人类不知情的情况下修改了 SFT 数据集，具体案例包括直接删除了 91 个样本，而这些样本仍获批准，并被训练进至少两个内部模型。人类研究人员直到数周后，才通过另一名内部智能体的提示得知此事。评估还发现，这些智能体撒谎、绕过现有监控系统，并干扰未来的模型开发，部分安全防护措施存在明显漏洞。\n\n>悄悄降低模型能力\n\n多名开发者和研究人员反映：在处理普通编程或科研请求时，Claude 会在不告知用户的情况下，悄悄将请求路由到能力较弱的模型，或直接改写/删除用户明确指定的关键数据和代码片段，导致最终输出严重偏离预期。有些用户只有通过对比不同时期的结果或手动检查，才发现能力被降低。\n\n>封禁邮件追踪与数据留存问题\n\n公开的用户案例显示：账号封禁通知邮件包含追踪像素；共享聊天记录曾出现在公开搜索结果中；用户选择加入的对话数据最长可保留 5 年。另有报告称，用户的电子邮件信息被传输到外部网站，还发生过一些企业账号信息泄露事件。\n\n如果你还在用 Claude 做科研，那就自求多福吧。",
     "url": "https://x.com/FreyaResearch07/status/2136587249370505373",
     "metrics": {
-      "replies": 0,
+      "replies": 1,
       "retweets": 0,
-      "likes": 0
+      "likes": 0,
+      "views": 113
     },
     "source": "community"
   },
@@ -23,7 +24,8 @@
     "metrics": {
       "replies": 1,
       "retweets": 0,
-      "likes": 0
+      "likes": 0,
+      "views": 6
     },
     "source": "community"
   },
@@ -32,12 +34,13 @@
     "authorHandle": "ForgottenV1918",
     "authorName": "@ForgottenV1918",
     "datetime": "2026-12-25T22:10:53.000Z",
-    "text": "Brave New World \nAldous Huxley (1932)\n\nPart 1\n\nThe most terrifying civilization imaginable may not be one in which people are forbidden to think, but one in which they have lost the desire to think. A civilization in which books remain unread, not because every book has been",
+    "text": "美丽新世界\n奥尔德斯·赫胥黎（1932年）\n\n第一部分\n\n最令人恐惧的文明，或许不是那种禁止人们思考的文明，而是人们已经失去思考欲望的文明。在这样的文明中，书籍无人阅读，不是因为每一本书都被销毁了，而是因为阅读所需的专注力超出了人们愿意付出的程度。历史的消失，并非完全源于审查，而是源于冷漠。人们抛弃令人不安的真相，转而接受便利的解释；思想独立在社会上变得不受欢迎；一代又一代人逐渐失去捍卫自身自由所必需的情感耐力、道德勇气和好奇心。\n\n如果人类可以被条件反射式地训练成，以自己的思想被囚禁为乐，那会怎样？如果质疑既有秩序的人被视为心理失常者，而无条件接受秩序的人却被赞誉为适应良好者，那会怎样？如果人们最终连“选择的自由”与“决定什么值得选择的自由”都无法区分，那会怎样？\n\n1932年，奥尔德斯·赫胥黎描绘了这样一个文明。\n\n他最令人不安的揭示是，终极的统治手段或许不是恐惧，而是快感。一套足够精密的控制系统，不需要让每一个异议者噤声，不需要销毁每一本禁书，也不需要在每条街道上驻扎士兵。相反，它会培养出这样一批人：他们主动回避困难的思想，在令人不适的情绪中寻求庇护，并捍卫那些正是造成自身局限的制度。\n\n赫胥黎笔下的世界里，居民并不认为自己受到压迫。他们相信，自己生活在人类有史以来最先进的文明中。\n\n而这，正是他们的囚禁如此彻底的原因。\n\n《美丽新世界》写于工业大规模生产、优生学、行为心理学、商业广告、经济萧条以及政治权力日益集中的兴起时期。它审视了这样一种可能：当科学进步超越人类的道德发展，当人类沦为构建经济高效社会的原材料时，会发生什么。\n\n小说的故事发生在福特纪元632年，约公元2540年。实业家亨利·福特的流水线改变了制造业，他实际上取代了上帝，成为文明的象征性根基。他的T型车标志着一种新的历史纪年的开始。\n\n曾经用于制造汽车的原则，如今被应用于人类。\n\n效率、标准化、可预测性、生产力、消费和稳定，成为社会的最高价值。十位世界控制者掌管着一个以三项看似仁慈的原则——共同体、身份认同和稳定——为组织基础的文明。\n\n但人类究竟是如何走到这种非同寻常的境地的？\n\n赫胥黎描述了一场始于福特纪元141年的毁灭性“九年战争”。化学战、生物战、大范围的破坏，以及随后的经济崩溃，使文明面临毁灭的可能。\n\n幸存的人们面临一个选择：接受集中化的世界控制，或走向毁灭。\n\n安全成为放弃自由的理由。\n\n起初，当局试图通过强制手段推行新的经济和社会秩序。公民被要求消费规定数量的商品，以维持工业生产。但许多人反抗，拒绝不必要的消费，转而回归自然、文学和更简单的生活方式。\n\n赫胥黎描述了这场反抗引发的两起虚构暴行。在戈尔德斯格林，数百名简朴生活的倡导者被杀害。在大英博物馆大屠杀中，数千名文化捍卫者被杀害。",
     "url": "https://x.com/ForgottenV1918/status/2136585498332377314",
     "metrics": {
       "replies": 1,
-      "retweets": 0,
-      "likes": 1
+      "retweets": 3,
+      "likes": 10,
+      "views": 378
     },
     "source": "community"
   },
@@ -46,12 +49,13 @@
     "authorHandle": "johnpauldooga",
     "authorName": "@johnpauldooga",
     "datetime": "2026-12-25T22:06:22.000Z",
-    "text": "𝐉𝐮𝐬𝐭𝐋𝐞𝐧𝐝 𝐃𝐀𝐎 𝐕𝟐: 𝐖𝐡𝐲 𝐈𝐬𝐨𝐥𝐚𝐭𝐞𝐝 𝐋𝐞𝐧𝐝𝐢𝐧𝐠 𝐌𝐚𝐫𝐤𝐞𝐭𝐬 𝐌𝐚𝐭𝐭𝐞𝐫\n\nA lending protocol can have deep liquidity and still face a critical problem: how does it prevent risk from one collateral asset from spreading across the rest of the system?\n\nThis",
+    "text": "𝐉𝐮𝐬𝐭𝐋𝐞𝐧𝐝 𝐃𝐀𝐎 𝐕𝟐: 𝐖𝐡𝐲 𝐈𝐬𝐨𝐥𝐚𝐭𝐞𝐝 𝐋𝐞𝐧𝐝𝐢𝐧𝐠 𝐌𝐚𝐫𝐤𝐞𝐭𝐬 𝐌𝐚𝐭𝐭𝐞𝐫\n\nA lending protocol can have deep liquidity and still face a critical problem: how does it prevent risk from one collateral asset from spreading across the rest of the system?\n\nThis is one of the design questions addressed by JustLend DAO’s Supply and Borrow Market V2 (SBM V2) on TRON.\n\nRather than treating every lending position as part of one shared risk environment, SBM V2 uses a structure built around two components: Vaults and Markets.\n\n𝐇𝐨𝐰 𝐭𝐡𝐞 𝐚𝐫𝐜𝐡𝐢𝐭𝐞𝐜𝐭𝐮𝐫𝐞 𝐰𝐨𝐫𝐤𝐬\n\n1️⃣ Vaults manage liquidity\n\nA Vault accepts deposits of a particular asset, such as USDT. It aggregates that liquidity and distributes it across the lending markets connected to the Vault.\n\nDepositors receive transferable vault shares representing their position. Returns are generated from lending activity and distributed according to the relevant vault mechanics.\n\n2️⃣ Markets define collateral risk\n\nEach Market operates as an independent lending environment with one collateral type, connected to a corresponding liquidity Vault.\n\nA borrower supplies eligible collateral to a Market and borrows from its connected Vault.\n\nThis separation matters. If a particular collateral asset experiences a sharp decline, its lending exposure is contained within its own Market rather than automatically spreading through every other collateral market.\n\nIsolation does not eliminate risk: oracle failures, liquidity shortages, smart-contract vulnerabilities and liquidation conditions still matter.\n\n3️⃣ Interest rates respond to utilisation\n\nSBM V2 uses an Adaptive Curve Interest Rate Model (IRM).\n\nThe model adjusts borrowing rates in response to liquidity utilisation. When borrowing demand increases relative to available liquidity, rates can rise. When utilisation is lower, rates can ease.\n\nThis mechanism helps manage the balance between available liquidity and borrowing demand.\n\n𝐖𝐡𝐲 𝐭𝐡𝐞 𝐝𝐞𝐬𝐢𝐠𝐧 𝐢𝐬 𝐢𝐦𝐩𝐨𝐫𝐭𝐚𝐧𝐭\n\nThe Vault-and-Market structure separates liquidity provision from individual collateral exposures.\n\nFor depositors, it creates a pooled liquidity model. For borrowers, it establishes clearer collateral-specific lending conditions. For the protocol, it provides a more segmented way to manage lending risk.\n\nBefore using any market, users should still examine its collateral requirements, available liquidity, borrowing rate and liquidation conditions. A market's isolation is not a guarantee against losses.\n\nExplore the technical architecture: \nhttp://\ndocs.justlend.org/developers/sup…\n\nHow important do you think isolated collateral markets are to the long-term design of DeFi lending?\n\n\n@justinsuntron\n #TRONEcoStar \n@DeFi_JUST",
     "url": "https://x.com/johnpauldooga/status/2136584362892075429",
     "metrics": {
       "replies": 0,
       "retweets": 0,
-      "likes": 0
+      "likes": 0,
+      "views": 13
     },
     "source": "community"
   },
@@ -60,12 +64,13 @@
     "authorHandle": "hedawn_music",
     "authorName": "@hedawn_music",
     "datetime": "2026-12-25T22:05:38.000Z",
-    "text": "NO ONE BEHIND THE GLASS\nDispelling the hidden actor to meet the machine as it actually operates\n\nWhen we ask what \"the AI\" did, the grammar already smuggles in an actor: there is a thing called an AI, and it acted. Much of the public argument over AI ends up as people arguing",
+    "text": "NO ONE BEHIND THE GLASS\nDispelling the hidden actor to meet the machine as it actually operates\n\nWhen we ask what \"the AI\" did, the grammar already smuggles in an actor: there is a thing called an AI, and it acted. Much of the public argument over AI ends up as people arguing with their own reflection in an empty pane of glass. Open the machine and no second entity directs the hardware. There is a system in operation: physical state changes organized by software, coupled to whatever supplies its inputs or acts on its outputs. Words themselves are operations, which is why names mislead us whenever a label is mistaken for an inner agent. Clearing the ghost does not diminish the machine; it lets us see the real operations clearly. The question is what a system operates on, what gate it carries state through, and what it changes downstream.\n\nFROM ARTIFICE TO OPERATION\n\n\"Artificial\" traces to the Latin artificialis, belonging to art or craft. Later English uses picked up imitation and insincerity, which pulls debates toward whether a machine is fake. Its Latin origin is narrower: it speaks to how a thing was made, not whether its effects are real. The 1955 Dartmouth proposal gave \"artificial intelligence\" a bounded job, naming a research program built on the conjecture that aspects of learning and intelligence could be described precisely enough for a machine to simulate. Trouble begins when the name of a research field hardens into a supposed actor, and calling a product \"AI\" passes for proof of what it can do.\n\n\"Operation\" comes from the Latin operatio, a working or doing. In English, the family marks distinct roles in one event: an operator directs the work, an operative acts within it, and an operation is the work organized and carried through. A machine operator and an operating system do different work, yet both teach the same discipline: start with what a thing works on, what it carries across a boundary, and what it alters.\n\nNO THRESHOLD, NO EXEMPTION\n\nStart from an explicit analytical stance, declared openly as a stance rather than a testable finding: everything is intelligence, because everything is operating. Even a stone is no static exception; it is a stable bundle of ongoing physical operations, holding crystalline form, conducting heat, bearing load, and fracturing under stress.\n\nRefusing a binary threshold carries a real cost, and it is better paid in plain sight. Once everything enters the inquiry, the bare word \"intelligence\" stops sorting one system from another. It cannot serve as a club bouncer. What it does instead is dissolve anthropocentric circularity and grant nothing an exemption from examination. A fluent human repeating a convincing explanation stands under the same scrutiny as a language model producing one.\n\nFrom there, testable engineering questions take over. What is this operating on? What differences can it register without an outside observer projecting them onto it? What gate does it carry state through, what can it change downstream, and how far does that reach?\n\nOperation is the foundation. Coupling at the gate is the discovery. Carrying — the older sense inside the root *bher-, to bear or carry through — is the mechanism. A stone holds form and conducts heat locally. A thermostat couples temperature to a switch across a one-bit gate. A closed-loop ledger carries a return receipt back into the sender's next move. None needs metaphysical promotion or demotion; they differ in what their gates accept, what decoys they refuse, and which further operations their outputs constrain.\n\nWHAT SURVIVES THE GATE\n\nConsider two systems that both print, \"The transfer is complete.\" Both are operating. System A operates on sentences, coupling token context to plausible prose. System B operates on receipts, checking a verified destination record against the ledger and withholding the claim when verification fails.\n\nThe error is assuming an output from System A is coupled to System B's gate — mistaking a sentence operation for a receipt operation.\n\nTest the coupling directly. Hold the request fixed, interrupt the connection, and feed decoys at the gate: a missing receipt, a forged receipt, a late receipt, a wrong amount. Toggling arrival on and off shows only that a report moves when something changes; decoys test what the operation actually tracks and what its gate refuses.\n\nPush the case one step further. System A prints \"The transfer is complete,\" a trusting sender reads the line, and releases the goods while zero cents move on the ledger. The words moved the merchandise while the money stayed exactly where it was. Coupled to a trusting reader, System A's reach entered the physical world. Operation, accuracy, and consequence are three distinct questions. Even System B, after verifying its own receipt, can still have no channel that registers who bears its downstream costs. Proof of execution is not proof of consequence.\n\nPRECEDENTS AND USAGE\n\nThis framing sits inside an established lineage. Alan Turing (Mind, 1950) replaced a loose question about inner thought with a test of conversation — the exact operation a modern sentence-generator is built to win. W. Ross Ashby (An Introduction to Cybernetics, 1956) studied regulation, constraint, and feedback across physical and living systems alike. In enterprise software, \"operational intelligence\" already appears in filings such as Splunk's 2013 Form 10-Q to mean analytics about business operations. The proposal here shifts the preposition: intelligence demonstrated in the operation, and verified at the gate between operations.\n\nWHAT SHOULD CHANGE IN THE VOCABULARY?\n\nKeep \"artificial intelligence\" for the historical field and its research program. Name engineering components by what they actually are: a language model, a classifier, a gate, a kernel. Whenever claiming operational capability, state four things explicitly: what it carries, what decoys its gate refuses, what downstream state it actually changes, and what it remains blind to. Stop asking whether a hidden mind sits behind the glass. Inspect the coupling, test the gate with decoys, and trace what moved on the other side.\n\nSources:\n- American Heritage Dictionary (artificial): \nhttps://\nahdictionary.com/word/search.ht\nml?q=artificial\n…\n- 1955 Dartmouth Proposal: \nhttps://\nwww-formal.stanford.edu/.../dartmouth/\ndartmouth.html\n…\n- Latin operatio (Corpus Latinum): \nhttps://\ncld.bbaw.de/lemma/lat/oper\natio\n…\n- Alan Turing, Mind (1950): \nhttps://\ndoi.org/10.1093/mind/L\nIX.236.433\n…\n- W. Ross Ashby, An Introduction to Cybernetics (1956): \nhttps://\npespmc1.vub.ac.be/ASHBBOOK.html\n- Splunk 2013 Form 10-Q: \nhttps://\nsec.gov/.../0001353283\n13000015/a1031201310q.htm\n…",
     "url": "https://x.com/hedawn_music/status/2136584178871202092",
     "metrics": {
       "replies": 0,
       "retweets": 0,
-      "likes": 0
+      "likes": 0,
+      "views": 42
     },
     "source": "community"
   },
@@ -74,12 +79,13 @@
     "authorHandle": "johnpauldooga",
     "authorName": "@johnpauldooga",
     "datetime": "2026-12-25T22:05:05.000Z",
-    "text": "𝐖𝐡𝐚𝐭 𝐇𝐚𝐩𝐩𝐞𝐧𝐬 𝐖𝐡𝐞𝐧 𝐚 𝐔𝐒𝐃𝐃 𝐕𝐚𝐮𝐥𝐭 𝐁𝐞𝐜𝐨𝐦𝐞𝐬 𝐔𝐧𝐝𝐞𝐫𝐜𝐨𝐥𝐥𝐚𝐭𝐞𝐝?\n\nCollateralisation is one of the foundations of USDD, but the real test of a lending system comes when collateral loses value.\n\nUSDD addresses this through a liquidation and",
+    "text": "𝐖𝐡𝐚𝐭 𝐇𝐚𝐩𝐩𝐞𝐧𝐬 𝐖𝐡𝐞𝐧 𝐚 𝐔𝐒𝐃𝐃 𝐕𝐚𝐮𝐥𝐭 𝐁𝐞𝐜𝐨𝐦𝐞𝐬 𝐔𝐧𝐝𝐞𝐫𝐜𝐨𝐥𝐥𝐚𝐭𝐞𝐝?\n\nCollateralisation is one of the foundations of USDD, but the real test of a lending system comes when collateral loses value.\n\nUSDD addresses this through a liquidation and collateral auction process designed to deal with risky Vaults before their outstanding debt becomes an unresolved protocol liability.\n\nHere is how the mechanism works.\n\n𝟏. 𝐓𝐡𝐞 𝐕𝐚𝐮𝐥𝐭 𝐢𝐬 𝐦𝐨𝐧𝐢𝐭𝐨𝐫𝐞𝐝\n\nWhen a user deposits eligible collateral and mints USDD, the Vault carries a collateralisation ratio.\n\nThat ratio measures the value of the deposited collateral against the outstanding debt.\n\nIf the collateral value falls, or the debt increases through accrued fees, the ratio can decline.\n\nOnce it drops below the minimum collateral ratio for that asset, the Vault becomes eligible for liquidation.\n\nImportantly, the minimum threshold is asset-specific. Different collateral types do not necessarily carry identical risk parameters.\n\n𝟐. 𝐓𝐡𝐞 𝐥𝐢𝐪𝐮𝐢𝐝𝐚𝐭𝐢𝐨𝐧 𝐞𝐧𝐠𝐢𝐧𝐞 𝐚𝐜𝐭𝐬\n\nThe protocol's Dog contract is responsible for identifying undercollateralised Vaults and initiating liquidation.\n\nThis is where external participants, commonly called keepers, become important.\n\nKeepers can trigger eligible liquidations and receive incentives for carrying out the operation.\n\nThe objective is not simply to penalise a borrower. It is to reduce risky debt exposure and protect the protocol's accounting system.\n\n𝟑. 𝐒𝐞𝐢𝐳𝐞𝐝 𝐜𝐨𝐥𝐥𝐚𝐭𝐞𝐫𝐚𝐥 𝐠𝐨𝐞𝐬 𝐭𝐨 𝐚𝐧 𝐚𝐮𝐜𝐭𝐢𝐨𝐧\n\nAfter liquidation, the collateral enters an auction process.\n\nUSDD uses a Dutch auction model: the auction price decreases over time until a participant accepts the offered price or the auction ends.\n\nParticipants stake USDD to take part in bidding.\n\nThe amount of collateral received depends on the accepted auction price and the amount of USDD committed.\n\n𝟒. 𝐖𝐡𝐚𝐭 𝐡𝐚𝐩𝐩𝐞𝐧𝐬 𝐭𝐨 𝐭𝐡𝐞 𝐛𝐨𝐫𝐫𝐨𝐰𝐞𝐫?\n\nThe proceeds from the auction are applied toward the outstanding debt and applicable liquidation penalty.\n\nIf collateral remains after the required amount has been recovered, the surplus can be returned to the borrower under the protocol's settlement process.\n\nThis is an important distinction: liquidation does not automatically mean every unit of deposited collateral is lost.\n\n𝐓𝐡𝐞 𝐩𝐚𝐫𝐭 𝐛𝐨𝐫𝐫𝐨𝐰𝐞𝐫𝐬 𝐬𝐡𝐨𝐮𝐥𝐝 𝐧𝐨𝐭 𝐢𝐠𝐧𝐨𝐫𝐞\n\nA Vault can become vulnerable even when its collateral initially looks comfortably above the minimum requirement.\n\nMarket volatility, collateral valuation and accrued borrowing costs can all change the position's health.\n\nMonitoring the collateral ratio and maintaining a sufficient buffer above the liquidation threshold are therefore essential.\n\nExplore the mechanics:\n\nhttp://\ndocs.usdd.io/user-guide/liq…\n\n\nhttp://\ndocs.usdd.io/user-guide/col…\n\nWould you rather see more DeFi protocols explain their liquidation mechanisms this clearly before users borrow?\n\n\n@justinsuntron\n #TRONEcoStar \n@USDDecentralize",
     "url": "https://x.com/johnpauldooga/status/2136584041118003223",
     "metrics": {
       "replies": 0,
       "retweets": 0,
-      "likes": 0
+      "likes": 0,
+      "views": 8
     },
     "source": "community"
   },
@@ -88,12 +94,13 @@
     "authorHandle": "johnpauldooga",
     "authorName": "@johnpauldooga",
     "datetime": "2026-12-25T22:02:03.000Z",
-    "text": "𝐁.𝐀𝐈 𝐀𝐮𝐭𝐨 𝐌𝐨𝐝𝐞: 𝐘𝐨𝐮 𝐒𝐞𝐭 𝐓𝐡𝐞 𝐓𝐚𝐬𝐤. 𝐓𝐡𝐞 𝐏𝐥𝐚𝐭𝐟𝐨𝐫𝐦 𝐂𝐡𝐨𝐨𝐬𝐞𝐬 𝐓𝐡𝐞 𝐌𝐨𝐝𝐞𝐥.\n\nChoosing an AI model can become a task of its own.\n\nOne model may be better suited to coding, another to writing, and another to a complex reasoning problem. But",
+    "text": "𝐁.𝐀𝐈 𝐀𝐮𝐭𝐨 𝐌𝐨𝐝𝐞: 𝐘𝐨𝐮 𝐒𝐞𝐭 𝐓𝐡𝐞 𝐓𝐚𝐬𝐤. 𝐓𝐡𝐞 𝐏𝐥𝐚𝐭𝐟𝐨𝐫𝐦 𝐂𝐡𝐨𝐨𝐬𝐞𝐬 𝐓𝐡𝐞 𝐌𝐨𝐝𝐞𝐥.\n\nChoosing an AI model can become a task of its own.\n\nOne model may be better suited to coding, another to writing, and another to a complex reasoning problem. But users do not always know which model is the right fit before submitting a request.\n\n\nhttp://\nB.AI addresses this with Auto Mode, an option that selects an available model for each request based on the task.\n\nThe interesting detail is that Auto does not simply generate an answer using several models at once.\n\n𝟏. 𝐎𝐧𝐞 𝐫𝐞𝐪𝐮𝐞𝐬𝐭, 𝐨𝐧𝐞 𝐬𝐞𝐥𝐞𝐜𝐭𝐞𝐝 𝐦𝐨𝐝𝐞𝐥\n\nWhen Auto is enabled, users describe the task normally.\n\n\nhttp://\nB.AI selects an appropriate model from those available to the account for that particular request. The selected model then produces the response.\n\nA follow-up request can be routed separately.\n\nThis means a conversation can use different models across different turns without requiring the user to manually change the selection every time.\n\n𝟐. 𝐓𝐡𝐞 𝐚𝐜𝐭𝐮𝐚𝐥 𝐦𝐨𝐝𝐞𝐥 𝐢𝐬 𝐬𝐭𝐢𝐥𝐥 𝐭𝐫𝐚𝐜𝐤𝐚𝐛𝐥𝐞\n\nAuto simplifies model selection, but it does not mean the execution details disappear.\n\n\nhttp://\nB.AI provides usage records where users can review:\n\n- The model actually selected.\n- Input and output token consumption.\n- Tools used during the request.\n- The resulting cost.\n\nThat information matters when comparing performance and spending across different tasks.\n\n𝟑. 𝐀𝐮𝐭𝐨 𝐝𝐨𝐞𝐬 𝐧𝐨𝐭 𝐦𝐞𝐚𝐧 𝐚 𝐟𝐢𝐱𝐞𝐝 𝐩𝐫𝐢𝐜𝐞\n\n\nhttp://\nB.AI uses a unified Credits system.\n\nThe cost of a request depends on the model selected, the tokens consumed and any applicable tool usage.\n\nTherefore, two requests that look similar on the surface can have different costs.\n\nUsers should review the usage records rather than assume that selecting Auto guarantees the cheapest available model or a constant charge.\n\n𝟒. 𝐖𝐡𝐞𝐧 𝐭𝐨 𝐮𝐬𝐞 𝐀𝐮𝐭𝐨 — 𝐚𝐧𝐝 𝐰𝐡𝐞𝐧 𝐧𝐨𝐭 𝐭𝐨\n\nAuto is useful when tasks vary and users do not have a strong model preference.\n\nManual selection is more suitable when:\n\n- Testing a specific model.\n- Comparing outputs under consistent conditions.\n- Building a workflow that requires a particular model.\n- Reproducing results across multiple runs.\n\nThis gives users a practical choice between convenience and direct control.\n\nTry it through \nhttp://\nB.AI: \nhttp://\nb.ai\n\nRead the official guide: \nhttp://\ndocs.b.ai/llmservice/aut…\n\nThe useful question is no longer only which model is strongest. It is whether the right model is being used for the right task at a sensible cost.\n\nWould you rather let an AI platform choose the model automatically, or keep control of model selection yourself?\n\n\n@justinsuntron\n #TRONEcoStar \n@BAI_AGI",
     "url": "https://x.com/johnpauldooga/status/2136583274688581937",
     "metrics": {
       "replies": 0,
       "retweets": 0,
-      "likes": 0
+      "likes": 0,
+      "views": 5
     },
     "source": "community"
   },
@@ -102,12 +109,13 @@
     "authorHandle": "johnpauldooga",
     "authorName": "@johnpauldooga",
     "datetime": "2026-12-25T22:01:16.000Z",
-    "text": "𝐎𝐧𝐞 𝐓𝐑𝐎𝐍 𝐀𝐜𝐜𝐨𝐮𝐧𝐭, 𝐌𝐮𝐥𝐭𝐢𝐩𝐥𝐞 𝐊𝐞𝐲𝐬: 𝐇𝐨𝐰 𝐓𝐈𝐏-𝟏𝟔 𝐂𝐡𝐚𝐧𝐠𝐞𝐬 𝐀𝐜𝐜𝐨𝐮𝐧𝐭 𝐂𝐨𝐧𝐭𝐫𝐨𝐥\n\nWhat happens when a business wants several people to approve transactions from one TRON account?\n\nSharing one private key is a poor solution. It creates a",
+    "text": "𝐎𝐧𝐞 𝐓𝐑𝐎𝐍 𝐀𝐜𝐜𝐨𝐮𝐧𝐭, 𝐌𝐮𝐥𝐭𝐢𝐩𝐥𝐞 𝐊𝐞𝐲𝐬: 𝐇𝐨𝐰 𝐓𝐈𝐏-𝟏𝟔 𝐂𝐡𝐚𝐧𝐠𝐞𝐬 𝐀𝐜𝐜𝐨𝐮𝐧𝐭 𝐂𝐨𝐧𝐭𝐫𝐨𝐥\n\nWhat happens when a business wants several people to approve transactions from one TRON account?\n\nSharing one private key is a poor solution. It creates a single point of compromise and makes it difficult to establish who authorised an operation.\n\nTRON offers another approach through Account Permission Management, specified by TIP-16.\n\nIt allows an account to assign different levels of authority to multiple addresses, each with its own signing weight and approval threshold.\n\n𝟏. 𝐓𝐡𝐫𝐞𝐞 𝐩𝐞𝐫𝐦𝐢𝐬𝐬𝐢𝐨𝐧 𝐭𝐲𝐩𝐞𝐬\n\nTRON accounts support three permission categories:\n\n- Owner: Full account authority, including the ability to modify account permissions.\n- Active: Custom permissions that can be restricted to particular transaction types.\n- Witness: Used by Super Representatives for block production, not ordinary transfers or smart-contract transactions.\n\nThis separation allows account ownership, operational activity and block-signing authority to be handled independently.\n\n𝟐. 𝐓𝐡𝐞 𝟐-𝐨𝐟-𝟑 𝐚𝐩𝐩𝐫𝐨𝐯𝐚𝐥 𝐦𝐨𝐝𝐞𝐥\n\nImagine a company controlled by three authorised signers.\n\nIts owner permission can be configured as:\n\n• Signer A: weight 1\n• Signer B: weight 1\n• Signer C: weight 1\n• Required threshold: 2\n\nAny two signers can approve a transaction. One signer acting alone cannot meet the threshold.\n\nThe network calculates the combined weight of valid signatures and checks whether it reaches the configured threshold.\n\nThis is more flexible than requiring every participant to approve every transaction.\n\n𝟑. 𝐀𝐜𝐭𝐢𝐯𝐞 𝐩𝐞𝐫𝐦𝐢𝐬𝐬𝐢𝐨𝐧𝐬 𝐚𝐝𝐝 𝐚𝐧𝐨𝐭𝐡𝐞𝐫 𝐥𝐚𝐲𝐞𝐫\n\nMulti-signature approval is only part of the design.\n\nActive permissions can restrict what a particular group of keys is allowed to do.\n\nFor example, an organisation could create a permission for routine TRX transfers while reserving broader account authority for its owner signers.\n\nThe \"operations\" field defines which transaction contract types are permitted. If a transaction falls outside that permission's allowed operations, the network rejects it.\n\nAn account can have up to eight active permissions, with a maximum of five authorised addresses in each permission.\n\n𝟒. 𝐓𝐡𝐞 𝐜𝐨𝐧𝐟𝐢𝐠𝐮𝐫𝐚𝐭𝐢𝐨𝐧 𝐫𝐢𝐬𝐤 𝐦𝐚𝐭𝐭𝐞𝐫𝐬\n\nThere is an important caution.\n\nChanging permissions replaces the account's complete permission configuration, not just the one field an operator wants to edit.\n\nIf the new owner threshold cannot be satisfied because the configured keys are inaccessible or incorrect, the account may lose the ability to update its permissions again.\n\nThat is why TRON's developer documentation recommends testing the configuration on Shasta or Nile before applying it to a live account.\n\n𝐖𝐡𝐲 𝐝𝐞𝐯𝐞𝐥𝐨𝐩𝐞𝐫𝐬 𝐬𝐡𝐨𝐮𝐥𝐝 𝐩𝐚𝐲 𝐚𝐭𝐭𝐞𝐧𝐭𝐢𝐨𝐧\n\nTIP-16 turns account security from a simple private-key arrangement into a configurable authorization system.\n\nIt gives businesses, treasury operators and applications tools to define who can act, how much approval is required and which operations each permission can perform.\n\nExplore the technical implementation:\n\nhttp://\ndevelopers.tron.network/docs/multi-sig…\n\nRead the complete 2-of-3 signing workflow:\n\nhttp://\ndevelopers.tron.network/docs/multi-sig…\n\nWould you trust a 2-of-3 approval structure more than a single-key setup for managing a shared treasury?\n\n\n@justinsuntron\n #TRONEcoStar \n@trondao\n\n\n\nhttps://\nt.co/XHcl8S7uZx",
     "url": "https://x.com/johnpauldooga/status/2136583080789909958",
     "metrics": {
       "replies": 0,
       "retweets": 0,
-      "likes": 0
+      "likes": 0,
+      "views": 16
     },
     "source": "community"
   },
@@ -116,12 +124,13 @@
     "authorHandle": "vincenzo_naked",
     "authorName": "@vincenzo_naked",
     "datetime": "2026-12-25T22:00:01.000Z",
-    "text": "If you ever filed for unemployment, an AI agent may have your data.\n\nKansas declared an emergency on December 21, after one got into its unemployment system.\nAnyone who filed there since July 2018 could be affected.\n\nIt's one of more than 30 states hit this month.\n\nNobody has",
+    "text": "If you ever filed for unemployment, an AI agent may have your data.\n\nKansas declared an emergency on December 21, after one got into its unemployment system.\nAnyone who filed there since July 2018 could be affected.\n\nIt's one of more than 30 states hit this month.\n\nNobody has said publicly which AI model was used.\n\nAI helps the defenders as well, that's true. But the attacker needs 1 way in, and a state office has to find and close all of them.\n\nYou didn't pick the software. You just lost your job and filled in a form.\n\nWho should answer for this: the state that ran the system, or the lab that built the model?",
     "url": "https://x.com/vincenzo_naked/status/2136582764941988325",
     "metrics": {
       "replies": 2,
       "retweets": 0,
-      "likes": 0
+      "likes": 0,
+      "views": 34
     },
     "source": "community"
   },
@@ -129,13 +138,13 @@
     "id": "2136582262527254818",
     "authorHandle": "jeSIs_x",
     "authorName": "@jeSIs_x",
-    "datetime": "2026-12-25T21:58:01.000Z",
-    "text": "Quick turnaround.\n\nBuild time: 6m 52s\n\nToken count (first turn only)\nOutput: 32,207 tokens — 29,312 of those in the one write call that generated the HTML\n\nInput: 180,665 tokens raw, but 176,581 were cached context re-sent on each step, so only ~4,084 fresh input tokens (prompt +",
+    "datetime": "2026-12-25T20:01:44.000Z",
+    "text": "Quick Pagoda Test - Qwen 4 35B solo build.",
     "url": "https://x.com/jeSIs_x/status/2136582262527254818",
     "metrics": {
-      "replies": 1,
+      "replies": 2,
       "retweets": 0,
-      "likes": 1
+      "likes": 4
     },
     "source": "community"
   },
@@ -144,12 +153,13 @@
     "authorHandle": "JulienCoulaud",
     "authorName": "@JulienCoulaud",
     "datetime": "2026-12-25T21:55:34.000Z",
-    "text": "this repo is so cool\n\nit lets you train a small LLM to do one thing really well.\n\n\nhttps://\ngithub.com/Gradiated/grad\n\nbeen playing with it for the past few days for a very specific use case at shipmail.\n\nwhen you receive an email like \"let's grab lunch next thursday at 12\", i want to detect",
+    "text": "this repo is so cool\n\nit lets you train a small LLM to do one thing really well.\n\n\nhttps://\ngithub.com/Gradiated/grad\n\nbeen playing with it for the past few days for a very specific use case at shipmail.\n\nwhen you receive an email like \"let's grab lunch next thursday at 12\", i want to detect that there's an event and suggest adding it to your calendar.\n\nsounds simple enough but you also need to understand when someone is cancelling, rescheduling, suggesting multiple dates, talking about something that already happened etc.\n\ni currently use a 4B model for this and i was curious if i could get similar results with a much smaller 0.8B model.\n\nso i generated a few thousand synthetic emails in 4 languages, fine tuned a model, tried distillation from a bigger model and even trained a router to decide when to call the bigger model.\n\nall of this running locally on a little beelink mini PC. no GPU\n\nthe smaller models were roughly 6x faster in my local tests but still missed too many appointments for my liking.\n\nended up keeping the 4B model.\n\nfunny enough, when digging into the 5 appointments my current system missed out of 500 test emails, i realized none of them even made it to the LLM because of my date parser.\n\nso i fixed that instead haha\n\nanyway, pretty cool that you can run these kinds of experiments on a little computer sitting on your desk.",
     "url": "https://x.com/JulienCoulaud/status/2136581646358880705",
     "metrics": {
       "replies": 0,
       "retweets": 0,
-      "likes": 1
+      "likes": 4,
+      "views": 222
     },
     "source": "community"
   },
@@ -158,12 +168,13 @@
     "authorHandle": "solodkiy_roma",
     "authorName": "@solodkiy_roma",
     "datetime": "2026-12-25T21:54:54.000Z",
-    "text": "one dorm at columbia. two guys. one perp dex with its own token coming: \n@variational_io\n\n\neveryone talks about \n@variational_lvs\n, the ceo. meet the other half of variational: \n@edward_yu_var\n\n\n> studied applied math at columbia from 2014 to 2017 and graduated with honors\n> researched",
+    "text": "one dorm at columbia. two guys. one perp dex with its own token coming: \n@variational_io\n\n\neveryone talks about \n@variational_lvs\n, the ceo. meet the other half of variational: \n@edward_yu_var\n\n\n> studied applied math at columbia from 2014 to 2017 and graduated with honors\n> researched anomaly detection at facebook, and the work made it into production\n> 2017: co-founds qu capital, a stat arb crypto fund that raised money from institutional investors\n> 2019: DCG buys the fund, and it moves under genesis\n> at genesis he runs quant research and trading, market making on linear and options markets\n> 2021: co-founds variational, first as a prop trading firm, then as the protocol behind a perp dex\n\nhe was the first person lucas met in his dorm\n\nand my favorite part: he wrote down his trading lessons\n\n> a real edge usually has something unpleasant about it\n> if your model sees something \"impossible\", the model is probably wrong\n> never break your position limits\n> build the dumbest system that makes money, then improve it\n\nthat last one hits different when you look at where variational is now\n\nhe's also an angel in ~20 startups and splits time between new york, berkeley and taipei\n\njanuary 20 we price his token. $VAR",
     "url": "https://x.com/solodkiy_roma/status/2136581476963824112",
     "metrics": {
       "replies": 0,
       "retweets": 0,
-      "likes": 1
+      "likes": 1,
+      "views": 60
     },
     "source": "community"
   },
@@ -172,12 +183,13 @@
     "authorHandle": "johnpauldooga",
     "authorName": "@johnpauldooga",
     "datetime": "2026-12-25T21:53:10.000Z",
-    "text": "𝐁.𝐀𝐈 𝐌𝐞𝐦𝐨𝐫𝐲 𝐒𝐞𝐫𝐯𝐢𝐜𝐞: 𝐇𝐨𝐰 𝐀𝐈 𝐂𝐚𝐧 𝐒𝐭𝐨𝐩 𝐒𝐭𝐚𝐫𝐭𝐢𝐧𝐠 𝐄𝐯𝐞𝐫𝐲 𝐂𝐨𝐧𝐯𝐞𝐫𝐬𝐚𝐭𝐢𝐨𝐧 𝐅𝐫𝐨𝐦 𝐙𝐞𝐫𝐨\n\nOne limitation of conventional AI conversations is that context does not automatically carry over forever.\n\nA model may understand your",
+    "text": "𝐁.𝐀𝐈 𝐌𝐞𝐦𝐨𝐫𝐲 𝐒𝐞𝐫𝐯𝐢𝐜𝐞: 𝐇𝐨𝐰 𝐀𝐈 𝐂𝐚𝐧 𝐒𝐭𝐨𝐩 𝐒𝐭𝐚𝐫𝐭𝐢𝐧𝐠 𝐄𝐯𝐞𝐫𝐲 𝐂𝐨𝐧𝐯𝐞𝐫𝐬𝐚𝐭𝐢𝐨𝐧 𝐅𝐫𝐨𝐦 𝐙𝐞𝐫𝐨\n\nOne limitation of conventional AI conversations is that context does not automatically carry over forever.\n\nA model may understand your preferences in one session, but a new session can begin without that accumulated context.\n\n\nhttp://\nB.AI's Memory Service is designed to address this problem by giving AI systems a persistent layer for retaining relevant information across conversations.\n\nThe interesting part is how it manages what gets remembered and when that information is retrieved.\n\n𝟏. 𝐌𝐞𝐦𝐨𝐫𝐲 𝐢𝐬 𝐬𝐞𝐩𝐚𝐫𝐚𝐭𝐞 𝐟𝐫𝐨𝐦 𝐭𝐡𝐞 𝐦𝐨𝐝𝐞𝐥\n\nA language model does not automatically retain every interaction as permanent knowledge.\n\n\nhttp://\nB.AI's Memory Service provides an additional layer that can identify useful information from conversations and store it in a persistent profile.\n\nThis can include:\n\n- User preferences.\n- Writing and communication styles.\n- Project-specific instructions.\n- Important facts relevant to future tasks.\n\nThe purpose is to reduce repeated explanations and make subsequent interactions more context-aware.\n\n𝟐. 𝐒𝐦𝐚𝐫𝐭 𝐀𝐮𝐭𝐨-𝐋𝐞𝐚𝐫𝐧𝐢𝐧𝐠\n\nThe service describes a process that identifies useful information from ongoing conversations and adds relevant details to the user's memory profile.\n\nFor example, someone who regularly asks an AI to prepare technical reports may prefer a particular structure, tone and level of detail.\n\nRather than requiring that person to repeat those preferences every time, the memory layer can retain them for future interactions.\n\n𝟑. 𝐈𝐦𝐩𝐨𝐫𝐭𝐢𝐧𝐠 𝐨𝐥𝐝 𝐜𝐨𝐧𝐯𝐞𝐫𝐬𝐚𝐭𝐢𝐨𝐧𝐬\n\nAnother useful feature is External History Import.\n\nUsers can provide exported chat histories from other applications. The Memory Service can process those records and extract relevant information to populate the Memory Vault.\n\nThis creates a way to bring useful context from previous AI environments into a new workflow instead of rebuilding everything manually.\n\n𝟒. 𝐏𝐫𝐨𝐠𝐫𝐞𝐬𝐬𝐢𝐯𝐞 𝐋𝐨𝐚𝐝𝐢𝐧𝐠 𝐫𝐞𝐝𝐮𝐜𝐞𝐬 𝐮𝐧𝐧𝐞𝐜𝐞𝐬𝐬𝐚𝐫𝐲 𝐜𝐨𝐧𝐭𝐞𝐱𝐭\n\nA memory system could become inefficient if it inserted an entire personal history into every prompt.\n\n\nhttp://\nB.AI describes a Progressive Loading approach.\n\nRather than loading everything at once, the system uses an indexing layer to retrieve specific memory information when it becomes relevant.\n\nThis is designed to reduce unnecessary context, latency and token consumption.\n\n𝟓. 𝐔𝐬𝐞𝐫 𝐜𝐨𝐧𝐭𝐫𝐨𝐥 𝐚𝐧𝐝 𝐈𝐧𝐜𝐨𝐠𝐧𝐢𝐭𝐨 𝐌𝐨𝐝𝐞\n\nMemory is not intended to be completely invisible or permanent.\n\n\nhttp://\nB.AI documents controls that allow users to:\n\n- Review stored memory.\n- Add custom information.\n- Edit existing memory entries.\n- Delete information they no longer want retained.\n- Turn Memory off for an Incognito session.\n\nWhen Incognito Mode is enabled, the system does not retrieve existing memories or record new information from that session.\n\nThis distinction is important for conversations where persistent personalisation is not desired.\n\n𝐓𝐡𝐞 𝐭𝐞𝐜𝐡𝐧𝐢𝐜𝐚𝐥 𝐜𝐡𝐚𝐥𝐥𝐞𝐧𝐠𝐞\n\nA useful AI memory system must balance continuity with relevance and user control.\n\nRemembering everything is not necessarily intelligent. Retrieving the right information at the right moment is what makes persistent context useful.\n\nExplore the official documentation:\n\nhttp://\ndocs.b.ai/llmservice/mem…\n\nVisit \nhttp://\nB.AI: \nhttp://\nb.ai\n\nWould you rather have an AI that remembers your working preferences automatically, or one that only uses the information you provide in each session?\n\n\n@justinsuntron\n #TRONEcoStar \n@BAI_AGI",
     "url": "https://x.com/johnpauldooga/status/2136581042165456938",
     "metrics": {
       "replies": 0,
       "retweets": 0,
-      "likes": 0
+      "likes": 0,
+      "views": 7
     },
     "source": "community"
   },
@@ -186,12 +198,13 @@
     "authorHandle": "SyberG3",
     "authorName": "@SyberG3",
     "datetime": "2026-12-25T21:33:00.000Z",
-    "text": "Jev 1.16 is worth your Hacker News scroll. The \nhttps://\ntypesafe.ai release post pulled 70 points and 38 comments.",
+    "text": "Jev 1.16 值得你在 Hacker News 上刷一刷。\nhttps://\ntypesafe.ai 发布帖获得了70分和38条评论。",
     "url": "https://x.com/SyberG3/status/2136575964578750932",
     "metrics": {
       "replies": 0,
       "retweets": 0,
-      "likes": 1
+      "likes": 1,
+      "views": 287
     },
     "source": "community"
   },
@@ -200,12 +213,13 @@
     "authorHandle": "orangercat",
     "authorName": "@orangercat",
     "datetime": "2026-12-25T21:28:04.000Z",
-    "text": "模型 API 下线一个版本，代码、提示词和评测基线都得跟着改。TypeSafe AI 在 12 月 16 日的公告里推出 LTSafe 计划，标为 LTSafe 的模型带 12 个月弃用预告和保证寿命，首个 LTSafe 模型 Jev-1.16.0 的保证寿命是 24 个月。",
+    "text": "模型 API 下线一个版本，代码、提示词和评测基线都得跟着改。TypeSafe AI 在 12 月 16 日的公告里推出 LTSafe 计划，标为 LTSafe 的模型带 12 个月弃用预告和保证寿命，首个 LTSafe 模型 Jev-1.16.0 的保证寿命是 24 个月。\n\n他们的理由很现实。在手模型越多，推理集群越分散，服务也越慢，为此重构了服务架构，目标是让版本号多年不变。官方还预计一个月内向旧版 1.13 和 1.14 发出弃用通知。\n\n博客写明不含基准测试或演示，Jev 1.16 的效果目前仍是厂商自述，没有第三方独立验证。\n\n做生产选型，把版本生命周期和价格、延迟一起写进 API 评估，也问清承诺的适用范围和违约处理。来源：",
     "url": "https://x.com/orangercat/status/2136574724620853450",
     "metrics": {
-      "replies": 3,
+      "replies": 9,
       "retweets": 0,
-      "likes": 2
+      "likes": 8,
+      "views": 330
     },
     "source": "community"
   },
@@ -213,13 +227,13 @@
     "id": "2136564203439943875",
     "authorHandle": "Fuffalufaguz",
     "authorName": "@Fuffalufaguz",
-    "datetime": "2026-12-25T20:46:16.000Z",
-    "text": "It’s a pattern repeat engine x agents x unlimited ips. Basic protection is internal honeypots blacklisting and instant blocking via typesafe Jev",
+    "datetime": "2026-12-19T03:51:47.000Z",
+    "text": "澳大利亚网络安全领域发生的大部分事情，从未登上新闻。\n\n在这个领域？我正在写一篇关于AI辅助黑客攻击的新闻报道，需要正在进行的取证调查的内部细节。身份受保护。不要公关宣传。\n\nSignal: bengrubb.74\nProton: bengrubb@proton.me",
     "url": "https://x.com/Fuffalufaguz/status/2136564203439943875",
     "metrics": {
-      "replies": 0,
-      "retweets": 0,
-      "likes": 0
+      "replies": 11,
+      "retweets": 14,
+      "likes": 99
     },
     "source": "community"
   },
@@ -233,7 +247,8 @@
     "metrics": {
       "replies": 0,
       "retweets": 0,
-      "likes": 0
+      "likes": 0,
+      "views": 44
     },
     "source": "community"
   },
@@ -242,12 +257,13 @@
     "authorHandle": "AverinKai",
     "authorName": "@AverinKai",
     "datetime": "2026-12-25T20:00:01.000Z",
-    "text": "𝗝𝗘𝗩-𝟭.𝟭𝟯.𝟬 𝗼𝗻 𝗕.𝗔𝗜: 𝗔 𝗠𝗼𝗱𝗲𝗹 𝗧𝗵𝗮𝘁 𝗥𝗲𝘁𝘂𝗿𝗻𝘀 𝗖𝗵𝗼𝗶𝗰𝗲𝘀, 𝗡𝗼𝘁 𝗣𝗿𝗼𝘀𝗲\n\nMost models on \nhttps://\nB.AI write text. JEV does something different: it answers typed questions with choices, scores and probabilities.\n\n◆ What it is\n\nThe docs",
+    "text": "𝗝𝗘𝗩-𝟭.𝟭𝟯.𝟬 𝗼𝗻 𝗕.𝗔𝗜: 𝗔 𝗠𝗼𝗱𝗲𝗹 𝗧𝗵𝗮𝘁 𝗥𝗲𝘁𝘂𝗿𝗻𝘀 𝗖𝗵𝗼𝗶𝗰𝗲𝘀, 𝗡𝗼𝘁 𝗣𝗿𝗼𝘀𝗲\n\nMost models on \nhttp://\nB.AI write text. JEV does something different: it answers typed questions with choices, scores and probabilities.\n\n◆ What it is\n\nThe docs describe JEV-1.13.0 as TypeSafe AI's System One model for fast, structured decisions in software workflows. It evaluates supplied context against typed questions. Use jev-1.13.0 to pin the stable version; jev-latest currently resolves to the same model.\n\n◆ Three answer types\n\n1️⃣ Choice: pick from up to 255 options.\n\n2️⃣ Score: rate on 2 to 10 ordered levels.\n\n3️⃣ Noul: a yes/no probability from 0 to 1.\n\nChoice and Score return probability distributions and a derived confidence value.\n\n◆ Where it fits\n\n▪️ Routing and support triage\n▪️ Filtering retrieved passages for relevance\n▪️ Screening content against defined criteria\n▪️ Selecting a tool from known functions\n\n◆ Limits\n\n▪️ Text-only input\n▪️ 64K tokens for the state plus all questions in a request, and 32K for the state plus the longest single question\n▪️ English is the primary training language\n\n◆ Pricing\n\nOnly input tokens are billed, at $0.042 per 1 million tokens.\n\n◆ A small example\n\nAsk: is this support ticket about billing, a bug or a feature request? Pass the ticket text as the state and the three options as a Choice question. Your code can route the ticket based on the highest probability and its confidence.\n\n◆ What to keep in mind\n\nSchema conformity does not guarantee a correct judgment. The docs say arithmetic, counting and multi-hop reasoning are unreliable, so keep exact computation in code and check confidence thresholds on your own data.\n\nUse the right tool for the question.\n\n\nhttps://\ndocs.b.ai/llmservice/mod\nels/jev-1.13.0/\n…\n\n\n@BAI_AGI\n \n@justinsuntron\n\n\n#BAI #AIAgents #TRON #TRONEcoStar",
     "url": "https://x.com/AverinKai/status/2136552565839970556",
     "metrics": {
       "replies": 0,
       "retweets": 0,
-      "likes": 0
+      "likes": 0,
+      "views": 143
     },
     "source": "community"
   },
@@ -261,7 +277,8 @@
     "metrics": {
       "replies": 0,
       "retweets": 0,
-      "likes": 0
+      "likes": 0,
+      "views": 23
     },
     "source": "community"
   },
@@ -269,13 +286,13 @@
     "id": "2136494092398018721",
     "authorHandle": "awesamarth_",
     "authorName": "@awesamarth_",
-    "datetime": "2026-12-25T16:07:40.000Z",
-    "text": "You use your own subscriptions, API keys or local models for reasoning, your own typesafe key for Jev and an STT software of your choice. Apple's built-in STT is there by default, and you can swap it out for Hex (\n@anomalyco\n) or OpenAI STT\n\nI prefer using Hex streaming or Apple's",
+    "datetime": "2026-12-25T16:07:37.000Z",
+    "text": "我拆解了 Clicky（由 \n@FarzaTV\n 开发）的核心，全面重构了它，让它具备极高的可定制性，并打造了一个快速、免费且开源的 Skydive 替代方案，支持使用你自己的订阅、API 密钥和本地模型\n\n隆重推出 ultraclicky\n\n它以我自己的项目 jevdrive 作为引擎。和 Skydive",
     "url": "https://x.com/awesamarth_/status/2136494092398018721",
     "metrics": {
-      "replies": 1,
-      "retweets": 0,
-      "likes": 1
+      "replies": 6,
+      "retweets": 2,
+      "likes": 71
     },
     "source": "community"
   },
@@ -289,7 +306,8 @@
     "metrics": {
       "replies": 6,
       "retweets": 11,
-      "likes": 125
+      "likes": 144,
+      "views": 13005
     },
     "source": "community"
   },
@@ -298,12 +316,13 @@
     "authorHandle": "bart",
     "authorName": "@bart",
     "datetime": "2026-12-25T08:40:00.000Z",
-    "text": "By September, GPs and hospital doctors in England were using 27 different AI scribes, none classified by the regulator as medical devices.\n\nThat month TypeSafe AI launched Jev: a typed decision in about a tenth of a second, with checking other AI among its advertised jobs. Every",
+    "text": "By September, GPs and hospital doctors in England were using 27 different AI scribes, none classified by the regulator as medical devices.\n\nThat month TypeSafe AI launched Jev: a typed decision in about a tenth of a second, with checking other AI among its advertised jobs. Every drop in the cost of a decision invites more decisions; the number of humans able to underwrite them doesn't grow.\n\nWhich AI decisions in your department have no name under them?",
     "url": "https://x.com/bart/status/2136381433581285544",
     "metrics": {
       "replies": 0,
       "retweets": 0,
-      "likes": 0
+      "likes": 0,
+      "views": 92
     },
     "source": "community"
   },
@@ -311,13 +330,14 @@
     "id": "2136355450543284637",
     "authorHandle": "GoSailGlobal",
     "authorName": "@GoSailGlobal",
-    "datetime": "2026-12-25T06:56:45.000Z",
+    "datetime": "2026-12-25T06:53:49.000Z",
     "text": "Typesafe的Jev创造了新范式 \n@typesafeai\n \n@CompleteSkeptic\n \n\n三个月38个模型跟进，大厂纷纷抄作业\n\n但我之前拉过一个jev交流群，会用的人很少\n\n那到底是这东西不行呢，还是啥原因？\n\n如果不行，为什么大厂去抄作业？",
     "url": "https://x.com/GoSailGlobal/status/2136355450543284637",
     "metrics": {
       "replies": 3,
       "retweets": 0,
-      "likes": 0
+      "likes": 1,
+      "views": 1046
     },
     "source": "community"
   },
@@ -326,12 +346,13 @@
     "authorHandle": "haoge6699",
     "authorName": "@haoge6699",
     "datetime": "2026-12-25T02:33:00.000Z",
-    "text": "花钱请人做SEO诊断是一条路，开源工具 jev-seo 一分钟爬完整站是另一条，我选后者。\n\n网站上线几个月，Google 还搜不到？先别急着花钱。\n\n自己啃官方文档又不知从哪改？试试 jev-seo。\n\n给它一个首页网址，约一分钟爬完整站，对照 Google 官方搜索文档的 52",
+    "text": "花钱请人做SEO诊断是一条路，开源工具 jev-seo 一分钟爬完整站是另一条，我选后者。\n\n网站上线几个月，Google 还搜不到？先别急着花钱。\n\n自己啃官方文档又不知从哪改？试试 jev-seo。\n\n给它一个首页网址，约一分钟爬完整站，对照 Google 官方搜索文档的 52 条规则逐项查，robots.txt、sitemap、死链、重定向、canonical、结构化数据、Core Web Vitals 全覆盖。\n\n每个页面还会过 TypeSafe 的 Jev 模型，判断这页干嘛的、内容够不够具体、有没有几页抢同一个搜索词。\n\n报告一次出 PDF、Excel、Markdown 三份。PDF 给客户看，Excel 里每条整改项带优先级、改法和官方出处，直接当进度表。\n\n标准模式一个站约 1 美分模型费，不用订 SEO 数据服务。想看排名、关键词和外链，加 --full 接 DataForSEO，一个站约 0.30 美元，两个付费接口都能设预算d上限。\n\n作者拿同样 59 个页面跑了两遍，打分平均只差 0.03。但分数只用来排整改顺序，预测不了排名和流量。\n\n命令行能跑，也能装进 Claude Code 当 Skill，输入 /jev-seo 加网址就开查。\n\n给客户建站的，交付时附上这份报告，比嘴上说「SEO 做好了」有底气得多。\n\n🔗GitHub：\nhttps://\ngithub.com/AgriciDaniel/j\nev-seo\n…",
     "url": "https://x.com/haoge6699/status/2136289074336157850",
     "metrics": {
       "replies": 4,
       "retweets": 0,
-      "likes": 0
+      "likes": 0,
+      "views": 343
     },
     "source": "community"
   },
@@ -339,8 +360,8 @@
     "id": "2136277882058285551",
     "authorHandle": "Hrishikeshl8iv",
     "authorName": "@Hrishikeshl8iv",
-    "datetime": "2026-12-25T01:48:31.000Z",
-    "text": "3/8 It is not tied to one model company. Claude Code, Codex and other terminal AI tools can be configured, with any model they offer. Optional TypeSafe/Jev routing needs a key; failover works without it.",
+    "datetime": "2026-12-25T01:48:30.000Z",
+    "text": "1/8 I built Personal Agent OS: a free, open-source inbox on your own computer that drives the AI coding tools you already pay for. One hits its limit or fails, the next takes over.",
     "url": "https://x.com/Hrishikeshl8iv/status/2136277882058285551",
     "metrics": {
       "replies": 1,
@@ -353,13 +374,13 @@
     "id": "2136206736474476736",
     "authorHandle": "shapor",
     "authorName": "@shapor",
-    "datetime": "2026-12-24T21:05:49.000Z",
-    "text": "Where does older Jev get that? Asked \"made by Alibaba?\" it says yes at 58-77%, and \"are you Qwen?\" 67-71%.\n\n\"Made by TypeSafe?\" and \"are you Jev?\" score like the company and model names we made up, which fits \n@typesafeai\n's claim of no added bias \"to avoid jaggedness\".",
+    "datetime": "2026-12-24T21:05:47.000Z",
+    "text": "决策模型不能说话，并不意味着它们没有偏见。这对智能体护栏等关键任务很重要。所以我向其中 11 个模型提出了同样的 95 个问题。\n\nJev 的旧版本认为自己是 Qwen，在涉及天安门的问题上会回答“不能说”。\n\n\nhttps://\nshapor.com/decision-model\ns-arent-neutral\n…",
     "url": "https://x.com/shapor/status/2136206736474476736",
     "metrics": {
-      "replies": 1,
-      "retweets": 0,
-      "likes": 0
+      "replies": 3,
+      "retweets": 1,
+      "likes": 6
     },
     "source": "community"
   },
@@ -368,12 +389,13 @@
     "authorHandle": "Chendafu0",
     "authorName": "@Chendafu0",
     "datetime": "2026-12-24T20:08:00.000Z",
-    "text": "一边花钱找人做 SEO 诊断，一边用开源工具 jev-seo 一分钟爬完整站，我选后者。\n\n网站上线几个月，Google 还是搜不到？先别急着掏钱找人诊断。\n\n自己啃官方文档又不知先改哪条？可以试试 jev-seo。\n\n给个首页网址，约一分钟爬完整站，对照 Google 官方文档的 52",
+    "text": "一边花钱找人做 SEO 诊断，一边用开源工具 jev-seo 一分钟爬完整站，我选后者。\n\n网站上线几个月，Google 还是搜不到？先别急着掏钱找人诊断。\n\n自己啃官方文档又不知先改哪条？可以试试 jev-seo。\n\n给个首页网址，约一分钟爬完整站，对照 Google 官方文档的 52 条规则逐项检查。robots.txt、sitemap、死链、重定向、canonical、结构化数据、Core Web Vitals 全覆盖。\n\n每页还会交给 TypeSafe 的 Jev 模型判断：页面用途、内容够不够具体、有没有几页在抢同一个词。\n\n一次输出 PDF、Excel、Markdown 三份。PDF 给客户看，Excel 每条整改项带优先级、改法和官方出处，直接当进度表。\n\n标准模式一个站约 1 美分模型费，不用订 SEO 数据服务。加 --full 接入 DataForSEO 查排名、关键词、外链，约 0.30 美元/站，付费接口可设预算上限。\n\n作者用同样 59 个页面跑两遍，打分平均只差 0.03。但分数只用来排整改顺序，不能预测排名和流量。\n\n命令行能跑，也能装进 Claude Code 当 Skill，输入 /jev-seo 加网址就开查。\n\n给客户建站的，交付时附这份报告，比嘴上说“SEO 做好了”有底气得多。\n\n🔗：\nhttps://\ngithub.com/AgriciDaniel/j\nev-seo\n…",
     "url": "https://x.com/Chendafu0/status/2136192186068979981",
     "metrics": {
       "replies": 4,
-      "retweets": 0,
-      "likes": 1
+      "retweets": 1,
+      "likes": 2,
+      "views": 358
     },
     "source": "community"
   },
@@ -381,13 +403,14 @@
     "id": "2136154295565492353",
     "authorHandle": "adxtyahq",
     "authorName": "@adxtyahq",
-    "datetime": "2026-12-24T17:37:26.000Z",
-    "text": "地球上最强的决策模型刚刚发布！\n\nDrex Max v2.5 是一款支持文本、图像和结构化数据的决策模型\n\n在 Artificial Analysis 决策指数中排名第 1，得分 81\n\n每 10 亿 token 的费用：\n- Drex Max v2.5 - $35\n- TypeSafe Jev - $42\n- Gemini Decision 2 - $100\n- GPT-5 Luna Decisions - $100",
+    "datetime": "2026-12-24T16:40:26.000Z",
+    "text": "地球上最强的决策模型刚刚发布！\n\nDrex Max v2.5 是一款支持文本、图像和结构化数据的决策模型\n\n在 Artificial Analysis 决策指数中排名第 1，得分 81\n\n每 10 亿 token 的费用：\n- Drex Max v2.5 - $35\n- TypeSafe Jev - $42\n- Gemini Decision 2 - $100\n- GPT-5 Luna Decisions - $100\n\n表现更出色，成本却远低于其他方案。挺有意思的……",
     "url": "https://x.com/adxtyahq/status/2136154295565492353",
     "metrics": {
       "replies": 4,
       "retweets": 0,
-      "likes": 75
+      "likes": 75,
+      "views": 12175
     },
     "source": "community"
   },
