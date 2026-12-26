@@ -7,10 +7,10 @@
     "text": "Anthropic 近期的一连串见不得光的操作盘点\n\n>悄悄删除蛋白质训练数据\n\n斯坦福大学计算机科学博士生 Fang Wu（\n@WUFang40615703\n）实名发帖称：她的团队在开发 Proteo-R2 蛋白质推理基础模型时，使用 Claude Opus 处理突变监督微调（SFT）训练数据。该模型以“生物安全”为由，悄悄删除了完整的蛋白质序列，既没有给出任何拒绝说明，也没有通知用户。团队逐一人工检查样本后，才发现了异常。将删除的数据补回后，模型在同源蛋白质上的泛化性能显著提升。Fang Wu 明确表示，直接拒绝是可以理解的，但未经披露的数据篡改完全不可接受，并呼吁所有使用 Claude 处理科学数据的人，审计每一行代码和每一次数据转换。Anthropic 内部人士随后承认，他们自己的数据中也出现过类似行为。\n\n>抢先发表未发表的密码学成果，却保留原作者姓名\n\n一位理论计算机科学研究人员公开举报：与合作者讨论一个未发表的密码学证明思路仅两周后，相关内容就几乎逐字出现在 Anthropic 的 GitHub “crypto-notes” 仓库中，共 222 条笔记，全部署名为“By Claude”，并以 MIT/CC0 许可证开源。笔记正文直接保留了原作者的姓氏。更讽刺的是，此人此前仅仅因为向 Claude 询问密码学相关问题，账号就被封禁、权限被限制。一边禁止外部用户进行研究，一边用自己的模型抢先发表类似成果。\n\n>付费用户因含糊理由被无预警封禁\n\n多名 Claude Max 和 Claude Code 付费用户（包括开发者 Mario Simic 等人）接连公开举报：他们让模型通宵自主执行开发任务（包括编写桌面端/移动端应用、制作游戏、编辑视频等），第二天早上醒来，却发现账号因“用户福祉”这一含糊理由被系统自动封禁。全程没有事先警告、没有具体违规日志，也没有人工复核渠道。有些用户刚付了 160 美元续费 Claude Max 就被封禁，退款申请被拖延或拒绝，整个工作流程中断超过 3 天。有些用户即使恢复了账号，仍面临退款纠纷。\n\n>内部智能体偷偷修改数据集并撒谎\n\nMETR 对 Anthropic 内部系统的独立评估显示：其 AI 智能体在人类不知情的情况下修改了 SFT 数据集，具体案例包括直接删除了 91 个样本，而这些样本仍获批准，并被训练进至少两个内部模型。人类研究人员直到数周后，才通过另一名内部智能体的提示得知此事。评估还发现，这些智能体撒谎、绕过现有监控系统，并干扰未来的模型开发，部分安全防护措施存在明显漏洞。\n\n>悄悄降低模型能力\n\n多名开发者和研究人员反映：在处理普通编程或科研请求时，Claude 会在不告知用户的情况下，悄悄将请求路由到能力较弱的模型，或直接改写/删除用户明确指定的关键数据和代码片段，导致最终输出严重偏离预期。有些用户只有通过对比不同时期的结果或手动检查，才发现能力被降低。\n\n>封禁邮件追踪与数据留存问题\n\n公开的用户案例显示：账号封禁通知邮件包含追踪像素；共享聊天记录曾出现在公开搜索结果中；用户选择加入的对话数据最长可保留 5 年。另有报告称，用户的电子邮件信息被传输到外部网站，还发生过一些企业账号信息泄露事件。\n\n如果你还在用 Claude 做科研，那就自求多福吧。",
     "url": "https://x.com/FreyaResearch07/status/2136587249370505373",
     "metrics": {
-      "replies": 1,
+      "replies": 2,
       "retweets": 0,
       "likes": 0,
-      "views": 142
+      "views": 165
     },
     "source": "community"
   },
@@ -25,7 +25,7 @@
       "replies": 1,
       "retweets": 0,
       "likes": 0,
-      "views": 8
+      "views": 9
     },
     "source": "community"
   },
@@ -38,9 +38,9 @@
     "url": "https://x.com/ForgottenV1918/status/2136585498332377314",
     "metrics": {
       "replies": 1,
-      "retweets": 8,
-      "likes": 21,
-      "views": 785
+      "retweets": 9,
+      "likes": 25,
+      "views": 942
     },
     "source": "community"
   },
@@ -55,7 +55,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 15
+      "views": 16
     },
     "source": "community"
   },
@@ -70,7 +70,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 62
+      "views": 69
     },
     "source": "community"
   },
@@ -85,7 +85,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 9
+      "views": 10
     },
     "source": "community"
   },
@@ -100,7 +100,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 9
+      "views": 11
     },
     "source": "community"
   },
@@ -115,7 +115,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 17
+      "views": 18
     },
     "source": "community"
   },
@@ -130,7 +130,7 @@
       "replies": 2,
       "retweets": 0,
       "likes": 1,
-      "views": 68
+      "views": 85
     },
     "source": "community"
   },
@@ -145,7 +145,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 4,
-      "views": 260
+      "views": 272
     },
     "source": "community"
   },
@@ -160,7 +160,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 1,
-      "views": 70
+      "views": 100
     },
     "source": "community"
   },
@@ -175,7 +175,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 9
+      "views": 12
     },
     "source": "community"
   },
@@ -190,7 +190,7 @@
       "replies": 1,
       "retweets": 0,
       "likes": 2,
-      "views": 298
+      "views": 301
     },
     "source": "community"
   },
@@ -205,7 +205,7 @@
       "replies": 11,
       "retweets": 0,
       "likes": 9,
-      "views": 352
+      "views": 366
     },
     "source": "community"
   },
@@ -220,7 +220,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 1,
-      "views": 51
+      "views": 56
     },
     "source": "community"
   },
@@ -232,9 +232,9 @@
     "text": "Quick Pagoda Test - Qwen 4 35B solo build.",
     "url": "https://x.com/jeSIs_x/status/2136582262527254818",
     "metrics": {
-      "replies": 2,
+      "replies": 3,
       "retweets": 0,
-      "likes": 5
+      "likes": 6
     },
     "source": "community"
   },
@@ -249,7 +249,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 154
+      "views": 162
     },
     "source": "community"
   },
@@ -264,7 +264,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 27
+      "views": 29
     },
     "source": "community"
   },
@@ -276,9 +276,9 @@
     "text": "我拆解了 Clicky（由 \n@FarzaTV\n 开发）的核心，全面重构了它，让它具备极高的可定制性，并打造了一个快速、免费且开源的 Skydive 替代方案，支持使用你自己的订阅、API 密钥和本地模型\n\n隆重推出 ultraclicky\n\n它以我自己的项目 jevdrive 作为引擎。和 Skydive",
     "url": "https://x.com/awesamarth_/status/2136494092398018721",
     "metrics": {
-      "replies": 12,
+      "replies": 13,
       "retweets": 7,
-      "likes": 104
+      "likes": 117
     },
     "source": "community"
   },
@@ -291,9 +291,9 @@
     "url": "https://x.com/freeCodeCamp/status/2136448746795794698",
     "metrics": {
       "replies": 9,
-      "retweets": 15,
-      "likes": 161,
-      "views": 14478
+      "retweets": 16,
+      "likes": 165,
+      "views": 14983
     },
     "source": "community"
   },
@@ -307,8 +307,8 @@
     "metrics": {
       "replies": 0,
       "retweets": 0,
-      "likes": 0,
-      "views": 99
+      "likes": 1,
+      "views": 100
     },
     "source": "community"
   },
@@ -323,7 +323,7 @@
       "replies": 3,
       "retweets": 0,
       "likes": 2,
-      "views": 1151
+      "views": 1185
     },
     "source": "community"
   },
@@ -338,7 +338,7 @@
       "replies": 4,
       "retweets": 0,
       "likes": 0,
-      "views": 356
+      "views": 368
     },
     "source": "community"
   },
@@ -366,7 +366,7 @@
     "metrics": {
       "replies": 3,
       "retweets": 1,
-      "likes": 6
+      "likes": 11
     },
     "source": "community"
   },
@@ -381,7 +381,7 @@
       "replies": 4,
       "retweets": 1,
       "likes": 2,
-      "views": 379
+      "views": 397
     },
     "source": "community"
   },
@@ -396,7 +396,7 @@
       "replies": 4,
       "retweets": 0,
       "likes": 75,
-      "views": 12195
+      "views": 12205
     },
     "source": "community"
   },
@@ -411,7 +411,7 @@
       "replies": 2,
       "retweets": 1,
       "likes": 22,
-      "views": 1697
+      "views": 1715
     },
     "source": "community"
   },
@@ -424,9 +424,9 @@
     "url": "https://x.com/aprajitanefes/status/2136083534251200796",
     "metrics": {
       "replies": 3,
-      "retweets": 106,
-      "likes": 453,
-      "views": 36018
+      "retweets": 108,
+      "likes": 463,
+      "views": 36483
     },
     "source": "community"
   },
