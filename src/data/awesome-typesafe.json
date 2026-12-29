@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-29T14:15:00.836Z",
-    "totalFound": 2169,
+    "lastUpdated": "2026-12-29T22:57:59.014Z",
+    "totalFound": 2168,
     "shownCount": 506,
     "languages": [
       {
@@ -100,7 +100,7 @@
       "owner": "jaredpalmer",
       "description": "Jev-like family of decision models built on top of Qwen3.5/3.8 you can train and run on your own",
       "url": "https://github.com/jaredpalmer/kev",
-      "stars": 11016,
+      "stars": 11017,
       "forks": 773,
       "language": "Python",
       "topics": [
@@ -120,7 +120,7 @@
       "owner": "jev-chat",
       "description": "The chat decision assistant: before you reply, Jev reads the chat, judges intent and risk, and drafts replies you fill in with one tap. You press send. Android · Windows · macOS · iOS | 聊天辅助决策工具：先看懂对方",
       "url": "https://github.com/jev-chat/jev-chat-jarvis",
-      "stars": 8752,
+      "stars": 8753,
       "forks": 1374,
       "language": "Kotlin",
       "topics": [
@@ -146,15 +146,15 @@
       "owner": "tamaratran",
       "description": "Claude Code plugin that replaces the compaction summary with Jev decisions: every tool call and result is scored in one fast request, stale ones are dropped or truncated, everything kept stays verbati",
       "url": "https://github.com/tamaratran/fast-jev-compaction",
-      "stars": 8083,
-      "forks": 599,
+      "stars": 8084,
+      "forks": 598,
       "language": "TypeScript",
       "topics": [],
       "tags": [
         "Claude Code"
       ],
       "createdAt": "2026-09-17",
-      "updatedAt": "2026-12-28",
+      "updatedAt": "2026-12-29",
       "pushedAt": "2026-09-18"
     },
     {
@@ -178,7 +178,7 @@
       "owner": "dzhng",
       "description": "Find code by asking what it does. A CLI for coding agents that uses Jev to discover relevant files and source context.",
       "url": "https://github.com/dzhng/jevgrep",
-      "stars": 3400,
+      "stars": 3401,
       "forks": 255,
       "language": "TypeScript",
       "topics": [
@@ -262,7 +262,7 @@
       "owner": "TianyuCodings",
       "description": "A nano replica of Jev: parallel decisions, dynamic candidates, and an end-to-end training pipeline.",
       "url": "https://github.com/TianyuCodings/NanoJev",
-      "stars": 2628,
+      "stars": 2627,
       "forks": 270,
       "language": "Python",
       "topics": [],
@@ -270,7 +270,7 @@
         "Tool"
       ],
       "createdAt": "2026-09-17",
-      "updatedAt": "2026-12-28",
+      "updatedAt": "2026-12-29",
       "pushedAt": "2026-12-18"
     },
     {
@@ -340,7 +340,7 @@
       "owner": "kerpopule",
       "description": "Jev-powered model routing, memory, compaction, skill selection, computer and browser use for Hermes agents (also Claude Code and Codex)",
       "url": "https://github.com/kerpopule/hermes-jev-skills",
-      "stars": 1413,
+      "stars": 1411,
       "forks": 136,
       "language": "Python",
       "topics": [],
@@ -370,27 +370,11 @@
       "pushedAt": "2026-10-06"
     },
     {
-      "name": "jev-seo",
-      "owner": "AgriciDaniel",
-      "description": "Live SEO audit for any website from one homepage URL, judged by Jev. PDF, XLSX and Markdown reports.",
-      "url": "https://github.com/AgriciDaniel/jev-seo",
-      "stars": 1147,
-      "forks": 162,
-      "language": "Python",
-      "topics": [],
-      "tags": [
-        "Tool"
-      ],
-      "createdAt": "2026-09-22",
-      "updatedAt": "2026-12-29",
-      "pushedAt": "2026-12-24"
-    },
-    {
       "name": "laya",
       "owner": "receptron",
       "description": "Run Laya, the open-source Jev-compatible System-1 decision model, from Node.js / TypeScript via ONNX Runtime",
       "url": "https://github.com/receptron/laya",
-      "stars": 1147,
+      "stars": 1148,
       "forks": 94,
       "language": "TypeScript",
       "topics": [
@@ -409,8 +393,24 @@
         "Tool"
       ],
       "createdAt": "2026-09-19",
-      "updatedAt": "2026-12-28",
+      "updatedAt": "2026-12-29",
       "pushedAt": "2026-10-17"
+    },
+    {
+      "name": "jev-seo",
+      "owner": "AgriciDaniel",
+      "description": "Live SEO audit for any website from one homepage URL, judged by Jev. PDF, XLSX and Markdown reports.",
+      "url": "https://github.com/AgriciDaniel/jev-seo",
+      "stars": 1147,
+      "forks": 162,
+      "language": "Python",
+      "topics": [],
+      "tags": [
+        "Tool"
+      ],
+      "createdAt": "2026-09-22",
+      "updatedAt": "2026-12-29",
+      "pushedAt": "2026-12-24"
     },
     {
       "name": "awesome-jev",
@@ -441,7 +441,7 @@
       "description": "An input that becomes what you mean: one text box that morphs into the right UI as you type. Powered by TypeSafe Jev, works offline.",
       "url": "https://github.com/anishfn/shapeshift",
       "stars": 1101,
-      "forks": 117,
+      "forks": 116,
       "language": "TypeScript",
       "topics": [],
       "tags": [
@@ -524,7 +524,7 @@
       "owner": "mode-io",
       "description": "Native vLLM serving for Jev decision models",
       "url": "https://github.com/mode-io/vllm-jev",
-      "stars": 982,
+      "stars": 986,
       "forks": 31,
       "language": "Python",
       "topics": [],
@@ -668,7 +668,7 @@
         "Tool"
       ],
       "createdAt": "2026-09-18",
-      "updatedAt": "2026-12-27",
+      "updatedAt": "2026-12-29",
       "pushedAt": "2026-12-05"
     },
     {
@@ -676,7 +676,7 @@
       "owner": "AnotiaWang",
       "description": "A curated list of decision models (System One / typed decision models): hosted APIs, open-weight models, runtimes, SDKs, applications, benchmarks, and papers.",
       "url": "https://github.com/AnotiaWang/awesome-decision-models",
-      "stars": 800,
+      "stars": 799,
       "forks": 161,
       "language": "Python",
       "topics": [
@@ -696,7 +696,7 @@
         "Agent"
       ],
       "createdAt": "2026-09-17",
-      "updatedAt": "2026-12-26",
+      "updatedAt": "2026-12-29",
       "pushedAt": "2026-12-24"
     },
     {
@@ -786,7 +786,7 @@
       "owner": "gargpratyush",
       "description": "Route to the cheapest model in claude code for your task using jev-router",
       "url": "https://github.com/gargpratyush/jev-router",
-      "stars": 688,
+      "stars": 689,
       "forks": 103,
       "language": "JavaScript",
       "topics": [],
@@ -794,7 +794,7 @@
         "Claude Code"
       ],
       "createdAt": "2026-09-16",
-      "updatedAt": "2026-12-28",
+      "updatedAt": "2026-12-29",
       "pushedAt": "2026-09-19"
     },
     {
@@ -803,7 +803,7 @@
       "description": "Turn any open model into a classifier/jev endpoint",
       "url": "https://github.com/featherless-ai/simple-jev",
       "stars": 670,
-      "forks": 76,
+      "forks": 77,
       "language": "Python",
       "topics": [],
       "tags": [
@@ -856,7 +856,7 @@
       "owner": "ttlequals0",
       "description": "MinusPod is a self-hosted server that removes ads before you ever hit play",
       "url": "https://github.com/ttlequals0/MinusPod",
-      "stars": 657,
+      "stars": 660,
       "forks": 76,
       "language": "Python",
       "topics": [
@@ -891,7 +891,7 @@
       "owner": "OmniJev",
       "description": "🔥🔥 The extremely fast inference engine for Jev-style decision models, up to 9.5x faster than vLLM and SGLang",
       "url": "https://github.com/OmniJev/Flide",
-      "stars": 639,
+      "stars": 640,
       "forks": 50,
       "language": "Python",
       "topics": [
@@ -962,7 +962,7 @@
       "owner": "anteloc",
       "description": "Agent tooling for generative LEGO models building, built with Astra and Opus 5.5, powered by Jev",
       "url": "https://github.com/anteloc/ldraw-nova",
-      "stars": 629,
+      "stars": 630,
       "forks": 62,
       "language": "Python",
       "topics": [
@@ -1026,7 +1026,7 @@
       "owner": "rmalde",
       "description": "Astra planner and JEV controller for Minecraft, with native recording, tested routes, and run verification.",
       "url": "https://github.com/rmalde/minecraft-agent",
-      "stars": 615,
+      "stars": 616,
       "forks": 65,
       "language": "JavaScript",
       "topics": [],
@@ -1034,7 +1034,7 @@
         "Agent"
       ],
       "createdAt": "2026-09-20",
-      "updatedAt": "2026-12-23",
+      "updatedAt": "2026-12-29",
       "pushedAt": "2026-09-20"
     },
     {
@@ -1042,7 +1042,7 @@
       "owner": "jkudish",
       "description": "Fast, cheap, typed judgments from TypeSafe's Jev model, as MCP tools.",
       "url": "https://github.com/jkudish/jev-mcp",
-      "stars": 610,
+      "stars": 612,
       "forks": 72,
       "language": "JavaScript",
       "topics": [],
@@ -1050,7 +1050,7 @@
         "MCP"
       ],
       "createdAt": "2026-09-17",
-      "updatedAt": "2026-12-27",
+      "updatedAt": "2026-12-29",
       "pushedAt": "2026-12-28"
     },
     {
@@ -1138,7 +1138,7 @@
       "owner": "v-modal",
       "description": "A curated list of tools  built for Jev — TypeSafe AI's System One model for typed decisions.",
       "url": "https://github.com/v-modal/awesome-jev-tools",
-      "stars": 541,
+      "stars": 542,
       "forks": 67,
       "language": null,
       "topics": [
@@ -1346,7 +1346,7 @@
       "owner": "OmniJev",
       "description": "🔥🔥 Awesome Jev:  open-source models, projects, benchmarks, and independent evaluations for Jev and System One models.",
       "url": "https://github.com/OmniJev/awesome-jev-gallery",
-      "stars": 453,
+      "stars": 454,
       "forks": 49,
       "language": "Python",
       "topics": [
@@ -1373,7 +1373,7 @@
         "awesome-list"
       ],
       "createdAt": "2026-09-17",
-      "updatedAt": "2026-12-19",
+      "updatedAt": "2026-12-29",
       "pushedAt": "2026-12-29"
     },
     {
@@ -1468,7 +1468,7 @@
         "Tool"
       ],
       "createdAt": "2026-09-22",
-      "updatedAt": "2026-12-28",
+      "updatedAt": "2026-12-29",
       "pushedAt": "2026-09-25"
     },
     {
@@ -1476,8 +1476,8 @@
       "owner": "QwenAudio",
       "description": "Qwen-Audio-Jev turns audio, a natural-language question, and an explicit answer space into a structured decision. A dedicated decision head returns probabilities or a rating in one question-conditione",
       "url": "https://github.com/QwenAudio/Qwen-Audio-Jev",
-      "stars": 387,
-      "forks": 37,
+      "stars": 390,
+      "forks": 38,
       "language": "Python",
       "topics": [
         "acoustic-scene-classification",
@@ -1623,7 +1623,7 @@
       "owner": "OmniAI-Lab-CUHKSZ",
       "description": "Jev-Like Models in Decision Systems: A Survey and Benchmark",
       "url": "https://github.com/OmniAI-Lab-CUHKSZ/REAL_JEV",
-      "stars": 357,
+      "stars": 367,
       "forks": 0,
       "language": null,
       "topics": [],
@@ -1890,7 +1890,7 @@
       "description": "安卓AI聊天端:开箱即聊，无损导入酒馆卡，专属RP模式，高定制主题，创造模式，RAG记忆，缓存强省用量，防空回，主动信息，前端卡支持，QQbot，AI群聊，插件系统，强兼容中转站。手机移动端原生支持，求 Star 收藏⭐Android AI Chatbox: lossless SillyTavern card import, aggressive cache optimization, Jev d",
       "url": "https://github.com/MiaoWuNYA/rikkahub-sillytavern-android",
       "stars": 318,
-      "forks": 56,
+      "forks": 57,
       "language": "Kotlin",
       "topics": [
         "ai-chat",
@@ -2470,6 +2470,29 @@
       "pushedAt": "2026-12-29"
     },
     {
+      "name": "awesome-jev",
+      "owner": "fatwang2",
+      "description": "A source-backed Jev project directory with a reusable Jev-only GitHub review workflow.",
+      "url": "https://github.com/fatwang2/awesome-jev",
+      "stars": 236,
+      "forks": 63,
+      "language": "JavaScript",
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "github-actions",
+        "jev",
+        "open-source",
+        "typesafe"
+      ],
+      "tags": [
+        "awesome-list"
+      ],
+      "createdAt": "2026-09-18",
+      "updatedAt": "2026-12-29",
+      "pushedAt": "2026-12-25"
+    },
+    {
       "name": "jev-trade",
       "owner": "aowang-ai",
       "description": "Live Jev trader on Hyperliquid",
@@ -2489,29 +2512,6 @@
       "createdAt": "2026-09-17",
       "updatedAt": "2026-12-27",
       "pushedAt": "2026-12-28"
-    },
-    {
-      "name": "awesome-jev",
-      "owner": "fatwang2",
-      "description": "A source-backed Jev project directory with a reusable Jev-only GitHub review workflow.",
-      "url": "https://github.com/fatwang2/awesome-jev",
-      "stars": 235,
-      "forks": 63,
-      "language": "JavaScript",
-      "topics": [
-        "awesome",
-        "awesome-list",
-        "github-actions",
-        "jev",
-        "open-source",
-        "typesafe"
-      ],
-      "tags": [
-        "awesome-list"
-      ],
-      "createdAt": "2026-09-18",
-      "updatedAt": "2026-12-12",
-      "pushedAt": "2026-12-25"
     },
     {
       "name": "awesome-jev",
@@ -2662,7 +2662,7 @@
       "description": "A proactive pi-durable news agent that sweeps on a cron tick and ranks every story as Hype, Facts and Signal with jev. Runs on your Mac, an always-on Mac mini or a VM.",
       "url": "https://github.com/disler/pi-durable-news-agent",
       "stars": 200,
-      "forks": 66,
+      "forks": 65,
       "language": "TypeScript",
       "topics": [],
       "tags": [
@@ -2761,7 +2761,7 @@
       ],
       "createdAt": "2026-09-18",
       "updatedAt": "2026-12-24",
-      "pushedAt": "2026-12-28"
+      "pushedAt": "2026-12-29"
     },
     {
       "name": "os1-her",
@@ -2891,7 +2891,7 @@
       "description": "The pipe layer of an AI nervous system — one interface connecting provider neurons to your application, across three inference types: generate, stream, and a calibrated decide (via TypeSafe Jev). MCP-",
       "url": "https://github.com/juspay/neurolink",
       "stars": 183,
-      "forks": 150,
+      "forks": 151,
       "language": "TypeScript",
       "topics": [
         "agents",
@@ -2983,6 +2983,23 @@
       "pushedAt": "2026-09-21"
     },
     {
+      "name": "jev-pruner",
+      "owner": "tamaratran",
+      "description": "Claude Code plugin: trim long Bash output with TypeSafe Jev before the model sees it",
+      "url": "https://github.com/tamaratran/jev-pruner",
+      "stars": 173,
+      "forks": 13,
+      "language": "TypeScript",
+      "topics": [],
+      "tags": [
+        "Claude Code",
+        "guardrail"
+      ],
+      "createdAt": "2026-09-18",
+      "updatedAt": "2026-12-29",
+      "pushedAt": "2026-09-30"
+    },
+    {
       "name": "jev-doc-search",
       "owner": "VectifyAI",
       "description": "Long-document search with Jev and PageIndex",
@@ -3000,23 +3017,6 @@
       "createdAt": "2026-09-30",
       "updatedAt": "2026-12-23",
       "pushedAt": "2026-10-03"
-    },
-    {
-      "name": "jev-pruner",
-      "owner": "tamaratran",
-      "description": "Claude Code plugin: trim long Bash output with TypeSafe Jev before the model sees it",
-      "url": "https://github.com/tamaratran/jev-pruner",
-      "stars": 172,
-      "forks": 13,
-      "language": "TypeScript",
-      "topics": [],
-      "tags": [
-        "Claude Code",
-        "guardrail"
-      ],
-      "createdAt": "2026-09-18",
-      "updatedAt": "2026-12-18",
-      "pushedAt": "2026-09-30"
     },
     {
       "name": "agentic-rl",
@@ -3212,7 +3212,7 @@
       "owner": "leepokai",
       "description": "Auto mode for every coding agent, built on Jev: risk-scores every tool call with session context (deny / ask / allow), flags prompt injection in results, checks skills and plugins. Claude Code, Codex,",
       "url": "https://github.com/leepokai/jev-guard",
-      "stars": 163,
+      "stars": 162,
       "forks": 25,
       "language": "JavaScript",
       "topics": [
@@ -3232,7 +3232,7 @@
         "Claude Code"
       ],
       "createdAt": "2026-09-17",
-      "updatedAt": "2026-12-24",
+      "updatedAt": "2026-12-29",
       "pushedAt": "2026-10-02"
     },
     {
@@ -3535,7 +3535,7 @@
       "description": "Decision Index: reproduce the Jev decision-model benchmark suite locally or as one HF Job",
       "url": "https://github.com/apolinario/decision-index",
       "stars": 140,
-      "forks": 253,
+      "forks": 254,
       "language": "Python",
       "topics": [],
       "tags": [
@@ -3649,7 +3649,7 @@
       ],
       "createdAt": "2026-09-17",
       "updatedAt": "2026-12-27",
-      "pushedAt": "2026-12-28"
+      "pushedAt": "2026-12-29"
     },
     {
       "name": "jev-use",
@@ -4148,6 +4148,34 @@
       "pushedAt": "2026-09-21"
     },
     {
+      "name": "JEV-WAM",
+      "owner": "primorLee",
+      "description": "JEV-WAM: In-Context Learning from Human Ego Demonstrations",
+      "url": "https://github.com/primorLee/JEV-WAM",
+      "stars": 118,
+      "forks": 27,
+      "language": "Python",
+      "topics": [
+        "cross-embodiment",
+        "embodied-ai",
+        "human-demonstrations",
+        "imitation-learning",
+        "in-context-learning",
+        "robot-manipulation",
+        "robotics",
+        "robotwin",
+        "vision-language-model",
+        "world-action-model",
+        "world-model"
+      ],
+      "tags": [
+        "Bot"
+      ],
+      "createdAt": "2026-12-02",
+      "updatedAt": "2026-12-29",
+      "pushedAt": "2026-12-15"
+    },
+    {
       "name": "youtube-sponsor-detection",
       "owner": "trungdq88",
       "description": "Detect youtube sponsor segment with live audio and transcript powered by Jev",
@@ -4219,7 +4247,7 @@
       ],
       "createdAt": "2026-09-26",
       "updatedAt": "2026-12-26",
-      "pushedAt": "2026-11-23"
+      "pushedAt": "2026-12-29"
     },
     {
       "name": "jev-curate",
@@ -4377,34 +4405,6 @@
       "createdAt": "2026-09-23",
       "updatedAt": "2026-12-11",
       "pushedAt": "2026-10-10"
-    },
-    {
-      "name": "JEV-WAM",
-      "owner": "primorLee",
-      "description": "JEV-WAM: In-Context Learning from Human Ego Demonstrations",
-      "url": "https://github.com/primorLee/JEV-WAM",
-      "stars": 113,
-      "forks": 27,
-      "language": "Python",
-      "topics": [
-        "cross-embodiment",
-        "embodied-ai",
-        "human-demonstrations",
-        "imitation-learning",
-        "in-context-learning",
-        "robot-manipulation",
-        "robotics",
-        "robotwin",
-        "vision-language-model",
-        "world-action-model",
-        "world-model"
-      ],
-      "tags": [
-        "Bot"
-      ],
-      "createdAt": "2026-12-02",
-      "updatedAt": "2026-12-29",
-      "pushedAt": "2026-12-15"
     },
     {
       "name": "jevmail",
@@ -5018,7 +5018,7 @@
       "description": "Jev based decision tools for claude code and codex",
       "url": "https://github.com/Oqura-ai/optim-jev",
       "stars": 88,
-      "forks": 8,
+      "forks": 9,
       "language": "Python",
       "topics": [
         "claude-code",
@@ -5398,6 +5398,40 @@
       "pushedAt": "2026-10-09"
     },
     {
+      "name": "PlayJev",
+      "owner": "OmniJev",
+      "description": "🚀🚀 A 0.8B JEV-like multimodal model playing GUI games directly from raw pixels.",
+      "url": "https://github.com/OmniJev/PlayJev",
+      "stars": 78,
+      "forks": 6,
+      "language": "JavaScript",
+      "topics": [
+        "browser-games",
+        "game-ai",
+        "game-playing-agent",
+        "html5-games",
+        "imitation-learning",
+        "jev",
+        "jev-game",
+        "multimodal",
+        "openjev",
+        "playjev",
+        "qwen",
+        "real-time",
+        "small-models",
+        "system-one",
+        "vision-language-model"
+      ],
+      "tags": [
+        "Agent",
+        "Browser",
+        "Games"
+      ],
+      "createdAt": "2026-09-17",
+      "updatedAt": "2026-12-29",
+      "pushedAt": "2026-09-24"
+    },
+    {
       "name": "system-one",
       "owner": "iamaamir",
       "description": "Provider-neutral System One runtime for TypeScript and Pi",
@@ -5425,40 +5459,6 @@
       "createdAt": "2026-09-22",
       "updatedAt": "2026-12-16",
       "pushedAt": "2026-12-11"
-    },
-    {
-      "name": "PlayJev",
-      "owner": "OmniJev",
-      "description": "🚀🚀 A 0.8B JEV-like multimodal model playing GUI games directly from raw pixels.",
-      "url": "https://github.com/OmniJev/PlayJev",
-      "stars": 77,
-      "forks": 6,
-      "language": "JavaScript",
-      "topics": [
-        "browser-games",
-        "game-ai",
-        "game-playing-agent",
-        "html5-games",
-        "imitation-learning",
-        "jev",
-        "jev-game",
-        "multimodal",
-        "openjev",
-        "playjev",
-        "qwen",
-        "real-time",
-        "small-models",
-        "system-one",
-        "vision-language-model"
-      ],
-      "tags": [
-        "Agent",
-        "Browser",
-        "Games"
-      ],
-      "createdAt": "2026-09-17",
-      "updatedAt": "2026-12-28",
-      "pushedAt": "2026-09-24"
     },
     {
       "name": "stuntd",
@@ -6621,7 +6621,7 @@
       ],
       "createdAt": "2026-09-23",
       "updatedAt": "2026-12-24",
-      "pushedAt": "2026-12-28"
+      "pushedAt": "2026-12-29"
     },
     {
       "name": "jev-axi",
@@ -7263,7 +7263,7 @@
       "description": "Start here: Jordan Crawford's GTM engineering method as Claude Code / Codex skills — foundation wiki, account dossiers, won/lost/10X, evidence packets scored with Jev.",
       "url": "https://github.com/SantaJordan/gtm-engineer-starter",
       "stars": 43,
-      "forks": 10,
+      "forks": 11,
       "language": "Python",
       "topics": [],
       "tags": [
@@ -7365,6 +7365,34 @@
       "createdAt": "2026-12-27",
       "updatedAt": "2026-12-29",
       "pushedAt": "2026-12-27"
+    },
+    {
+      "name": "git-ontology-agent",
+      "owner": "gogoymh",
+      "description": "Talk to your agent mid-task: every request is a git branch, an ontology decides what to redo and how to merge. OpenAI, Anthropic, Gemini, xAI, Meta, OpenRouter + Typesafe Jev, OpenAI, Gemini, Cloudfla",
+      "url": "https://github.com/gogoymh/git-ontology-agent",
+      "stars": 42,
+      "forks": 9,
+      "language": "Python",
+      "topics": [
+        "agent",
+        "anthropic",
+        "decision-model",
+        "gemini",
+        "git",
+        "llm",
+        "ontology",
+        "openai",
+        "python",
+        "typesafe-jev",
+        "yuniverse"
+      ],
+      "tags": [
+        "Agent"
+      ],
+      "createdAt": "2026-11-21",
+      "updatedAt": "2026-12-29",
+      "pushedAt": "2026-12-29"
     },
     {
       "name": "jev-cua",
@@ -7521,34 +7549,6 @@
       "createdAt": "2026-09-17",
       "updatedAt": "2026-12-29",
       "pushedAt": "2026-09-17"
-    },
-    {
-      "name": "git-ontology-agent",
-      "owner": "gogoymh",
-      "description": "Talk to your agent mid-task: every request is a git branch, an ontology decides what to redo and how to merge. OpenAI, Anthropic, Gemini, xAI, Meta, OpenRouter + Typesafe Jev, OpenAI, Gemini, Cloudfla",
-      "url": "https://github.com/gogoymh/git-ontology-agent",
-      "stars": 41,
-      "forks": 9,
-      "language": "Python",
-      "topics": [
-        "agent",
-        "anthropic",
-        "decision-model",
-        "gemini",
-        "git",
-        "llm",
-        "ontology",
-        "openai",
-        "python",
-        "typesafe-jev",
-        "yuniverse"
-      ],
-      "tags": [
-        "Agent"
-      ],
-      "createdAt": "2026-11-21",
-      "updatedAt": "2026-12-23",
-      "pushedAt": "2026-12-29"
     },
     {
       "name": "jev",
