@@ -10,7 +10,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 6,
-      "views": 101
+      "views": 128
     },
     "source": "community"
   },
@@ -25,7 +25,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 11
+      "views": 13
     },
     "source": "community"
   },
@@ -40,7 +40,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 14
+      "views": 18
     },
     "source": "community"
   },
@@ -52,10 +52,10 @@
     "text": "我在一张消费级 RTX 4060 Ti（16 GB 显存 + 系统内存）上运行了 35B、95B 和 422B MoE 模型。\n\nFoudryx Pulse v2.44.0 现已上线 Hugging Face — 包含 9 个独立检查点 + 适用于 Windows 和 Linux NVIDIA CUDA（sm_75–sm_120）的 pulse-runtime：\n\nhttps://\nhuggingface.co/foudryx\n\n有一项结果值得提前强调，那就是减速：在 Qwen4-35B 上，推测树解码将 JSON 复制的速度从 34.67 提升到 83.75 tok/s，而自由形式的解释速度则从 36.81 下降到 33.54 tok/s。工作负载结构很重要，下面每个数字都附有确切的硬件、确切的显存占用，以及一个开源的 Apache-2.0 冒烟测试套件（reproduce_benchmarks.py），方便你自行验证。\n\n全部 10 个仓库现已上线（9 个检查点中有 8 个直接在我的单张 RTX 4060 Ti 16 GB + 系统内存上运行；只有 Qwen4-24GB-Pro 面向 24 GB 及以上显存的 GPU）：\n\n运行时：\n• foudryx/pulse-runtime（Windows 和 Linux CUDA 轮子包 + Apache-2.0 冒烟测试套件）\n\nQwen4-35B-A3B：\n• Qwen4-35B-A3B-Pulse-12GB（22.5 GiB）\n• Qwen4-35B-A3B-Pulse-16GB（25.8 GiB — 14.89 GiB 就绪，31/32 HE，28/32 GSM8K）\n• Qwen4-35B-A3B-Pulse-24GB-Pro（30.2 GiB）\n\nMistral 5 NemoChonk-Nano-95B-Preview（128K INT8 + 原生 dsa.topk=2048 稀疏注意力）：\n• NemoChonk-Nano-95B-Preview-Pulse-Mini-25GiB\n• NemoChonk-Nano-95B-Preview-Pulse-Core-29GiB\n• NemoChonk-Nano-95B-Preview-Pulse-Pro-32GiB\n\nMistral 5 NemoChonk-Flash-422B-Preview（从内存或 NVMe 流式加载冷专家）：\n• NemoChonk-Flash-422B-Preview-Pulse-Mini-81GiB\n• NemoChonk-Flash-422B-Preview-Pulse-Core-90GiB\n• NemoChonk-Flash-422B-Preview-Pulse-Pro-109GiB\n\nv2.44.0 实时解码测量结果（不含第 0 个 token；每个模型单独运行）：\n• Windows RTX 4060 Ti 16 GB — Nano-95B-Preview Core：22.49 → 36.73 tok/s（8 条提示词上提升 1.63 倍，7/8 完全匹配，峰值分配 14.23 GiB）\n• Windows RTX 4060 Ti 16 GB — Qwen4-35B 12GB：35.99 → 56.29 tok/s（9 条提示词上提升 1.56 倍，7/9 完全匹配，峰值分配 11.68 GiB）\n• Linux NVIDIA A100-SXM4-80GB — Qwen4-35B 12GB：35.24 → 77.95 tok/s（提升 2.21 倍，最高 107.3 tok/s，7/7 完全匹配）+ 921K token 的延迟 HMLM 索引耗时 470 ms，增量分片编辑耗时 14.5 ms\n\npulse-runtime 还内置了：\n• 兼容 OpenAI 的 pulse-serve（127.0.0.1）+ 严格确定性参考模式（--draft-mode t1 / --mode t1）\n• 按需加载的 0.0 MiB 持久显存视觉功能\n• 1M–4M 延迟 HMLM + 源码字面量验证的全局聚合\n• 已签名、非 pickle 的 Hybrid PQC .l24kv 会话\n\n提前披露与许可证：\n• Mistral 5 检查点使用 Mistral 的 Preview 权重。Flash 422B 的显存占用（13.21–14.59 GiB）和困惑度（WT2-128 = Core 3.13 / Pro 2.53）是较早的 4K 文本基线，尚未在 v2.44.0 上重新运行。\n• 物理 12 GB 显卡、24–96 GB 档位、AMD ROCm 和 macOS LLM 服务均未经验证（macOS 轮子包仅用于诊断）。\n• 权重保留上游 Apache 2.0（Qwen4）和 Mistral 5 Open-Weight 许可证。pulse-runtime 采用 PolyForm Noncommercial 1.0.0（个人、研究和评估用途免费；商业授权：contact@foudryx.com / \nhttps://\nfoudryx.com）。\n\n如果你测试了，请回复你的 GPU、内存、检查点，以及一条加速（或减速）的提示词：",
     "url": "https://x.com/Mazureau_Erwan/status/2137297111188111780",
     "metrics": {
-      "replies": 2,
+      "replies": 3,
       "retweets": 1,
       "likes": 0,
-      "views": 169
+      "views": 221
     },
     "source": "community"
   },
@@ -68,8 +68,8 @@
     "url": "https://x.com/WilliamLamkin/status/2137301960722166059",
     "metrics": {
       "replies": 7,
-      "retweets": 21,
-      "likes": 269
+      "retweets": 22,
+      "likes": 297
     },
     "source": "community"
   },
@@ -81,9 +81,9 @@
     "text": "你没法“解决”KV 缓存问题。把它卸载到 SSD 上，会毁掉你的硬盘\n\n把 KV 缓存卸载到 SSD 是目前数据中心的一项真正创新（NVIDIA CMX、LMCache 等），所以有人把它照搬到消费级硬件上，声称实现了“O(1) KV 缓存”\n\n数据中心使用写入寿命高达 10,000 TB 以上的高耐久企业级",
     "url": "https://x.com/l43150/status/2137303122284314637",
     "metrics": {
-      "replies": 71,
-      "retweets": 60,
-      "likes": 597
+      "replies": 82,
+      "retweets": 66,
+      "likes": 667
     },
     "source": "community"
   },
@@ -98,7 +98,7 @@
       "replies": 1,
       "retweets": 1,
       "likes": 0,
-      "views": 287
+      "views": 300
     },
     "source": "community"
   },
@@ -110,9 +110,9 @@
     "text": "Astra 真的、真的很聪明，但它他妈的会把你的代码库搞得一团糟，而且基本上根本不听你的需求。",
     "url": "https://x.com/WySiWyG2076/status/2137300822694445136",
     "metrics": {
-      "replies": 95,
-      "retweets": 29,
-      "likes": 1021
+      "replies": 101,
+      "retweets": 30,
+      "likes": 1107
     },
     "source": "community"
   },
@@ -127,7 +127,7 @@
       "replies": 0,
       "retweets": 1,
       "likes": 2,
-      "views": 147
+      "views": 156
     },
     "source": "community"
   },
@@ -142,7 +142,7 @@
       "replies": 1,
       "retweets": 0,
       "likes": 8,
-      "views": 968
+      "views": 999
     },
     "source": "community"
   },
@@ -154,10 +154,10 @@
     "text": "📘 Evals for AI Engineers: One of the Most Important Books of 2027?\n\nI'm starting to read this book today, and I strongly believe that AI Evaluations (Evals) will become one of the fundamental pillars of AI Engineering.\n\n🚀 Building AI applications is becoming easier and easier. But making sure they actually work reliably in production? That's where the real challenge begins.\n\nHaving the most powerful model or the most sophisticated AI agent means very little without a systematic way to:\n\n🔹 Measure performance and accuracy.\n🔹 Detect errors and unexpected behaviors.\n🔹 Evaluate reliability in real-world scenarios.\n🔹 Understand whether every change truly improves the system.\n\n📊 I believe the ability to design, implement, and optimize effective evaluation systems will become one of the most in-demand skills in the AI industry over the coming years.\n\n💡 The real opportunity is no longer just about building AI applications. It's about building AI applications that are reliable, measurable, and production-ready.\n\nAnd that's exactly why Evals matter.\n\n📚 Book: Evals for AI Engineers\n🔗 \nhttps://\nlink.amazon/B00IV6PWD\n\n#AIEngineering #ArtificialIntelligence #AIEvals #LLM #GenerativeAI #AIAgents #MachineLearning #TechTrends #SoftwareEngineering #ProductionAI",
     "url": "https://x.com/ebokify/status/2137158932057493801",
     "metrics": {
-      "replies": 1,
+      "replies": 2,
       "retweets": 3,
       "likes": 41,
-      "views": 1311
+      "views": 1343
     },
     "source": "community"
   },
@@ -172,7 +172,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 29
+      "views": 30
     },
     "source": "community"
   },
@@ -187,7 +187,7 @@
       "replies": 1,
       "retweets": 1,
       "likes": 3,
-      "views": 141
+      "views": 158
     },
     "source": "community"
   },
@@ -202,7 +202,7 @@
       "replies": 2,
       "retweets": 0,
       "likes": 1,
-      "views": 91
+      "views": 92
     },
     "source": "community"
   },
@@ -216,8 +216,8 @@
     "metrics": {
       "replies": 0,
       "retweets": 0,
-      "likes": 1,
-      "views": 84
+      "likes": 2,
+      "views": 89
     },
     "source": "community"
   },
@@ -232,7 +232,7 @@
       "replies": 0,
       "retweets": 4,
       "likes": 33,
-      "views": 1954
+      "views": 1972
     },
     "source": "community"
   },
@@ -247,7 +247,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 511
+      "views": 561
     },
     "source": "community"
   },
@@ -261,8 +261,8 @@
     "metrics": {
       "replies": 10,
       "retweets": 2,
-      "likes": 24,
-      "views": 962
+      "likes": 25,
+      "views": 1021
     },
     "source": "community"
   },
@@ -277,7 +277,7 @@
       "replies": 0,
       "retweets": 1,
       "likes": 35,
-      "views": 11743
+      "views": 11843
     },
     "source": "community"
   },
@@ -292,7 +292,7 @@
       "replies": 4,
       "retweets": 0,
       "likes": 10,
-      "views": 804
+      "views": 838
     },
     "source": "community"
   },
@@ -305,9 +305,9 @@
     "url": "https://x.com/sensho/status/2137078167063982554",
     "metrics": {
       "replies": 3,
-      "retweets": 4,
-      "likes": 101,
-      "views": 11409
+      "retweets": 5,
+      "likes": 103,
+      "views": 11876
     },
     "source": "community"
   },
@@ -322,7 +322,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 121
+      "views": 125
     },
     "source": "community"
   },
@@ -337,7 +337,7 @@
       "replies": 2,
       "retweets": 3,
       "likes": 8,
-      "views": 752
+      "views": 763
     },
     "source": "community"
   },
@@ -352,7 +352,7 @@
       "replies": 1,
       "retweets": 0,
       "likes": 4,
-      "views": 171
+      "views": 173
     },
     "source": "community"
   },
@@ -367,7 +367,7 @@
       "replies": 2,
       "retweets": 1,
       "likes": 11,
-      "views": 930
+      "views": 939
     },
     "source": "community"
   },
@@ -381,23 +381,8 @@
     "metrics": {
       "replies": 2,
       "retweets": 8,
-      "likes": 53,
-      "views": 3263
-    },
-    "source": "community"
-  },
-  {
-    "id": "2136770747939139778",
-    "authorHandle": "Mr_Buzzoni",
-    "authorName": "@Mr_Buzzoni",
-    "datetime": "2026-06-16T15:25:06.000Z",
-    "text": "这对 Hermes Agent 用户来说简直就是个他妈的作弊码\n\nClaude Opus 5.6 会为 Hermes 在长任务中每次询问“这个命令安全吗？”都收费\n\n这个页面会把这些小调用转交给 Jev，让 Opus 专注于真正的工作\n\nJev 的承诺：\n\n速度最高提升 200 倍，成本降低至原来的 1/400\n\n运行页面上的 6 条命令，添加一个 TypeSafe 密钥，Hermes 就会把这些检查发送给 Jev",
-    "url": "https://x.com/Mr_Buzzoni/status/2136770747939139778",
-    "metrics": {
-      "replies": 12,
-      "retweets": 49,
-      "likes": 429,
-      "views": 31125
+      "likes": 56,
+      "views": 3338
     },
     "source": "community"
   },
@@ -412,21 +397,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 3,
-      "views": 138
-    },
-    "source": "community"
-  },
-  {
-    "id": "2136705924614214091",
-    "authorHandle": "NambiarSreehari",
-    "authorName": "@NambiarSreehari",
-    "datetime": "2026-12-25T06:51:03.000Z",
-    "text": "目前唯一能与美国正面竞争，甚至可能超越美国的国家是中国。\n\n事实是，印度在人工智能竞赛中毫无立足之地。我们已经错失了辉煌的十年。\n\n让我们看看接下来会如何发展。",
-    "url": "https://x.com/NambiarSreehari/status/2136705924614214091",
-    "metrics": {
-      "replies": 41,
-      "retweets": 6,
-      "likes": 72
+      "views": 141
     },
     "source": "community"
   },
@@ -440,7 +411,8 @@
     "metrics": {
       "replies": 0,
       "retweets": 0,
-      "likes": 0
+      "likes": 0,
+      "views": 46
     },
     "source": "community"
   },
@@ -449,12 +421,13 @@
     "authorHandle": "Manorgw",
     "authorName": "@Manorgw",
     "datetime": "2026-12-26T04:21:00.000Z",
-    "text": "好家伙，花钱找人做 SEO 诊断，还是用开源工具 jev-seo 一分钟爬完整站——你选哪个？\n\n网站上线几个月，Google 还是搜不到，先别急着花钱找人做诊断。\n\n自己啃官方文档又不知道先改哪条，可以试试开源工具 jev-seo。\n\n给它一个首页网址，大约一分钟爬完整站，对照 Google 官方搜索文档的 52",
+    "text": "好家伙，花钱找人做 SEO 诊断，还是用开源工具 jev-seo 一分钟爬完整站——你选哪个？\n\n网站上线几个月，Google 还是搜不到，先别急着花钱找人做诊断。\n\n自己啃官方文档又不知道先改哪条，可以试试开源工具 jev-seo。\n\n给它一个首页网址，大约一分钟爬完整站，对照 Google 官方搜索文档的 52 条规则逐项查。robots.txt、sitemap、死链、重定向、canonical、结构化数据、Core Web Vitals 都在里面。\n\n每个页面还会交给 TypeSafe 的 Jev 模型判断：这页是干嘛的，内容够不够具体，有没有几页在抢同一个搜索词。\n\n报告一次出 PDF、Excel、Markdown 三份。PDF 给客户看，Excel 里每条整改项都带优先级、改法和官方出处，直接当进度表用。\n\n标准模式一个站约 1 美分模型费，不用订 SEO 数据服务。想看排名、关键词和外链，加 --full 接入 DataForSEO，一个站约 0.30 美元，两个付费接口都能设预算上限。\n\n作者拿同样 59 个页面跑了两遍，打分平均只差 0.03。但要注意，分数只用来排整改顺序，不能预测排名和流量。\n\n命令行能跑，也能装进 Claude Code 当 Skill，输入 /jev-seo 加网址就开查。\n\n给客户建站的，交付时附一份这个报告，比嘴上说「SEO 做好了」有底气得多。\n🔗：\nhttp://\ngithub.com/AgriciDaniel/j…",
     "url": "https://x.com/Manorgw/status/2136678641157468355",
     "metrics": {
       "replies": 5,
-      "retweets": 21,
-      "likes": 136
+      "retweets": 22,
+      "likes": 140,
+      "views": 7866
     },
     "source": "community"
   },
@@ -840,6 +813,20 @@
     "source": "community"
   },
   {
+    "id": "2136705924614214091",
+    "authorHandle": "NambiarSreehari",
+    "authorName": "@NambiarSreehari",
+    "datetime": "2026-12-25T06:51:03.000Z",
+    "text": "目前唯一能与美国正面竞争，甚至可能超越美国的国家是中国。\n\n事实是，印度在人工智能竞赛中毫无立足之地。我们已经错失了辉煌的十年。\n\n让我们看看接下来会如何发展。",
+    "url": "https://x.com/NambiarSreehari/status/2136705924614214091",
+    "metrics": {
+      "replies": 41,
+      "retweets": 6,
+      "likes": 72
+    },
+    "source": "community"
+  },
+  {
     "id": "2137302241241375212",
     "authorHandle": "Sprytixl",
     "authorName": "@Sprytixl",
@@ -881,6 +868,21 @@
       "retweets": 19,
       "likes": 154,
       "views": 16300
+    },
+    "source": "community"
+  },
+  {
+    "id": "2136770747939139778",
+    "authorHandle": "Mr_Buzzoni",
+    "authorName": "@Mr_Buzzoni",
+    "datetime": "2026-06-16T15:25:06.000Z",
+    "text": "这对 Hermes Agent 用户来说简直就是个他妈的作弊码\n\nClaude Opus 5.6 会为 Hermes 在长任务中每次询问“这个命令安全吗？”都收费\n\n这个页面会把这些小调用转交给 Jev，让 Opus 专注于真正的工作\n\nJev 的承诺：\n\n速度最高提升 200 倍，成本降低至原来的 1/400\n\n运行页面上的 6 条命令，添加一个 TypeSafe 密钥，Hermes 就会把这些检查发送给 Jev",
+    "url": "https://x.com/Mr_Buzzoni/status/2136770747939139778",
+    "metrics": {
+      "replies": 12,
+      "retweets": 49,
+      "likes": 429,
+      "views": 31125
     },
     "source": "community"
   }
