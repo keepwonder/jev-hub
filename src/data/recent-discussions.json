@@ -9,8 +9,23 @@
     "metrics": {
       "replies": 0,
       "retweets": 1,
-      "likes": 51,
-      "views": 195
+      "likes": 56,
+      "views": 243
+    },
+    "source": "community"
+  },
+  {
+    "id": "2138124156193378537",
+    "authorHandle": "ChadAppDev",
+    "authorName": "@ChadAppDev",
+    "datetime": "2026-12-30T04:04:57.000Z",
+    "text": "想搭建你的第一座手机农场？这些才是你真正需要了解的。📱\n\n手机农场不只是一堆摆在桌上的安卓手机。它是一个让多台设备协同工作的系统，从一开始就把搭建方案做好，会带来很大的不同。\n\n以下是新手清单：\n\n1. 选择设备\n先从支持你所需应用和工作流程的安卓设备入手。检查操作系统兼容性、内存、存储和硬件可靠性。\n\n2. 规划网络\n了解 Wi-Fi、移动网络和代理之间的区别。如果你要管理多个账号，就要为每台设备规划独立的网络配置，并记录每台设备的连接情况。\n\n3. 规范设备管理\n给每台设备贴上唯一标识，并记录其型号、分配的账号、网络设置和状态。\n\n4. 学习基础自动化\nADB 让你可以通过命令行工具与安卓设备通信，而 RPA 可以通过界面自动执行重复操作。要知道什么时候该用哪一种。\n\n5. 考虑扩容\n手机越多，意味着线缆、功耗、维护和管理工作也越多。规划搭建方案时，不要忽视这些成本。\n\n还有一点：真的每件事都需要实体手机吗？\n不一定。\n\n在做这个决定之前，我会先比较实体设备与云手机的成本。\n\n最近，我一直在用 DuoPlus 测试这类工作流程。到目前为止，体验基本稳定。它提供海外数据中心、真正基于 ARM 的安卓设备，并且已通过谷歌的三级 Play Integrity 验证。\n\n他们目前提供 30 天免费云手机，如果你正在探索云手机搭建方案，值得一试。\n\n总的来说，在全面投入实体手机之前，值得把两种方案都比较一下。\n\n先把方案做好，再考虑扩容。",
+    "url": "https://x.com/ChadAppDev/status/2138124156193378537",
+    "metrics": {
+      "replies": 9,
+      "retweets": 5,
+      "likes": 100,
+      "views": 8308
     },
     "source": "community"
   },
@@ -29,21 +44,6 @@
     "source": "community"
   },
   {
-    "id": "2138124156193378537",
-    "authorHandle": "ChadAppDev",
-    "authorName": "@ChadAppDev",
-    "datetime": "2026-12-30T04:04:57.000Z",
-    "text": "想搭建你的第一座手机农场？这些才是你真正需要了解的。📱\n\n手机农场不只是一堆摆在桌上的安卓手机。它是一个让多台设备协同工作的系统，从一开始就把搭建方案做好，会带来很大的不同。\n\n以下是新手清单：\n\n1. 选择设备\n先从支持你所需应用和工作流程的安卓设备入手。检查操作系统兼容性、内存、存储和硬件可靠性。\n\n2. 规划网络\n了解 Wi-Fi、移动网络和代理之间的区别。如果你要管理多个账号，就要为每台设备规划独立的网络配置，并记录每台设备的连接情况。\n\n3. 规范设备管理\n给每台设备贴上唯一标识，并记录其型号、分配的账号、网络设置和状态。\n\n4. 学习基础自动化\nADB 让你可以通过命令行工具与安卓设备通信，而 RPA 可以通过界面自动执行重复操作。要知道什么时候该用哪一种。\n\n5. 考虑扩容\n手机越多，意味着线缆、功耗、维护和管理工作也越多。规划搭建方案时，不要忽视这些成本。\n\n还有一点：真的每件事都需要实体手机吗？\n不一定。\n\n在做这个决定之前，我会先比较实体设备与云手机的成本。\n\n最近，我一直在用 DuoPlus 测试这类工作流程。到目前为止，体验基本稳定。它提供海外数据中心、真正基于 ARM 的安卓设备，并且已通过谷歌的三级 Play Integrity 验证。\n\n他们目前提供 30 天免费云手机，如果你正在探索云手机搭建方案，值得一试。\n\n总的来说，在全面投入实体手机之前，值得把两种方案都比较一下。\n\n先把方案做好，再考虑扩容。",
-    "url": "https://x.com/ChadAppDev/status/2138124156193378537",
-    "metrics": {
-      "replies": 8,
-      "retweets": 3,
-      "likes": 57,
-      "views": 4432
-    },
-    "source": "community"
-  },
-  {
     "id": "2138119601443446945",
     "authorHandle": "disalasennathx",
     "authorName": "@disalasennathx",
@@ -54,7 +54,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 22
+      "views": 31
     },
     "source": "community"
   },
@@ -66,10 +66,10 @@
     "text": "Rialo and a Different Approach to Native Automation on Blockchain\n\nOne of the notable limitations of traditional blockchain systems is that most operations are executed only when a new transaction is submitted to the network. This means applications that need to respond continuously to changing data often depend on external systems such as bots, keepers, or schedulers.\n\nIn its article about Reactive Transactions, Rialo presents an interesting approach: instead of relying on an external actor to detect a condition and submit a transaction, applications can define execution conditions in advance, allowing the system to trigger specific logic when those conditions are met.\n\nWhat makes this concept interesting is not simply automation itself, but the way it changes how blockchain applications can be designed.\n\nImagine a system that needs to perform several different steps. A condition is triggered, data is updated, the system checks the new state, and then moves to the next stage. In a conventional model, each stage may require a separate service to monitor and coordinate the process. This introduces additional dependencies and makes the overall workflow more complicated to manage.\n\nReactive Transactions aim to bring this process closer to the onchain execution environment. Conditions can be based on account states, events from other transactions, oracle data, or specific time-based triggers. When the required conditions are met, the corresponding logic becomes part of the network's execution process.\n\nIn my view, the greatest value of this model lies in its potential to organize multi-step workflows without constantly depending on external actors to keep everything running.\n\nThis could create new possibilities for event-driven applications, ranging from asset state management and liquidity adjustments to more complex processes involving multiple execution stages.\n\nHowever, automation does not automatically solve every problem. Input data quality, oracle reliability, execution costs, and the handling of unexpected conditions remain important considerations. A system may trigger operations correctly, but the final outcome still depends on the quality of its data and the logic designed from the beginning.\n\nThis is also what makes Rialo's approach interesting to me. Rather than focusing exclusively on transaction processing speed, the project raises a broader question: How can blockchain become an environment for operating complex workflows instead of simply receiving and validating individual transactions?\n\nFrom an architectural perspective, Reactive Transactions are more than just another automation feature. They represent an effort to make condition-based and event-driven execution a native part of the blockchain model.\n\nIn my opinion, this is a direction worth following when evaluating how next-generation blockchain infrastructure could support increasingly sophisticated applications.\n\n@RialoHQ\n \nSource: \nhttps://\nrialo.io/posts/reactive\n-transactions-a-model-for-native-automation-on-rialo/\n…",
     "url": "https://x.com/PhucvinhN1965/status/2138116371053707393",
     "metrics": {
-      "replies": 0,
+      "replies": 1,
       "retweets": 0,
-      "likes": 13,
-      "views": 73
+      "likes": 18,
+      "views": 102
     },
     "source": "community"
   },
@@ -83,37 +83,8 @@
     "metrics": {
       "replies": 1,
       "retweets": 1,
-      "likes": 2,
-      "views": 194
-    },
-    "source": "community"
-  },
-  {
-    "id": "2138115863743979802",
-    "authorHandle": "cezarybaginski",
-    "authorName": "@cezarybaginski",
-    "datetime": "2026-12-29T21:03:09.000Z",
-    "text": "Objectivism lacks formal proof.\n\nThat would be a strong defense - which is missing right now.\n\nOtherwise great critics have no spare time to bother reading something that has a different interpretation every 5 minutes, has circularity or non-sequiturs.\n\n\"Read Rand/Peikoff\" is",
-    "url": "https://x.com/cezarybaginski/status/2138115863743979802",
-    "metrics": {
-      "replies": 3,
-      "retweets": 0,
-      "likes": 0
-    },
-    "source": "community"
-  },
-  {
-    "id": "2138111515920064741",
-    "authorHandle": "Oluwaphilemon1",
-    "authorName": "@Oluwaphilemon1",
-    "datetime": "2026-12-30T01:48:09.000Z",
-    "text": "Qwen4-35B-A3B 刚刚大幅降低了显存占用，有意思的是，据称其中一些更小的量化版本得分与原模型持平，甚至略高。\n\n奥地利科学技术研究所（ISTA）的一个研究团队发布了一种新的量化实现，采用 GSQ-RCO 这一非均匀量化方法，旨在保留模型质量的同时，大幅降低权重所需的显存。\n\n该发布在 Hugging Face 上的下载量已超过 224 万次。\n\n作为对照，据称原版 Qwen4-35B-A3B 配置在对比中需要约 69GB 的 GPU 权重显存。新的量化变体将这一数字降至大约 12–15GB。\n\n对于任何有意在本地运行更大模型的人来说，这都是一次大幅缩减。\n\n1. GSQ-RCO 有何不同？\n\n传统量化会降低用于表示模型权重的精度。\n\n问题在于，神经网络的各个部分对压缩的反应并不相同。有些权重张量对精度损失比其他张量更敏感。\n\n因此，在所有地方采用相同的量化级别，可能会对模型的某些部分造成超出必要的损害。\n\nGSQ-RCO 采取了不同的方法。\n\n它根据各个权重张量对量化的敏感程度，动态分配精度。模型需要的地方可以保留更高的精度，而较不敏感的区域则接受更激进的压缩。\n\n目标是在不无谓牺牲原模型能力的情况下降低内存消耗。\n\n2. 基准测试结果很有意思\n\n以下是四种量化变体的报告结果：\n\nIQ2_S：11.88GB，保留原性能的 95.3%。\nQ2_K_XL：12.96GB，保留 96.0%。\nIQ3_XXS：14.03GB，达到 100.2%。\nIQ3_S：15.11GB，保留 98.4%。\n\nIQ3_XXS 变体尤其值得关注。\n\n据称，它仅用 14.03GB，就在五项基准测试中达到了原模型平均性能的 100.2%。\n\n换句话说，在那次评估中，量化版本的得分略高于原始参考模型。\n\n这并不意味着量化以某种方式让模型变得普遍更聪明。基准测试中的微小差异可能来自评估波动，而且各单项任务上的表现仍可能有所不同。\n\n但在权重显存如此大幅降低的情况下，仍能保留大致相同的平均基准性能，这很令人印象深刻。\n\n3. 较老的 GPU 现在也能加入这场对话\n\n最有意思的说法之一是，开发者通过将系统内存与 GPU 配合使用，已成功在显存仅有 4GB 的 GPU 上运行这些量化版本。\n\n这之所以可行，是因为整个模型不必同时驻留在 GPU 内存中。\n\n不过，这里有一个重要的权衡：在系统内存和显存之间移动模型数据，可能会引入额外延迟并降低生成速度。\n\n为了获得更舒适的体验，建议使用显存约 16GB 的 GPU。\n\n另外请记住，所列大小描述的是量化模型文件，而不一定是完整的运行时内存需求。KV 缓存、推理缓冲区和其他分配仍然需要有地方存放。\n\n4. 它不只是一个文本生成模型\n\n该量化发布保留了对 Qwen4-35B-A3B 若干相关能力的访问，包括：\n\n图像识别与多模态处理。\n数学推理。\n代码生成与编程辅助。\n通过 llama.cpp 和 LM Studio 进行本地部署。\n与 DeepSeek Harness 集成，用于智能体工作流和工具调用。\n\n这意味着该模型并不局限于基本的离线对话。\n\n开发者可以在不完全依赖付费 API 服务的情况下，尝试本地多模态应用、编程助手和智能体。",
-    "url": "https://x.com/Oluwaphilemon1/status/2138111515920064741",
-    "metrics": {
-      "replies": 3,
-      "retweets": 2,
-      "likes": 36,
-      "views": 4171
+      "likes": 3,
+      "views": 219
     },
     "source": "community"
   },
@@ -128,22 +99,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 38
-    },
-    "source": "community"
-  },
-  {
-    "id": "2138110787570880931",
-    "authorHandle": "Oluwaphilemon1",
-    "authorName": "@Oluwaphilemon1",
-    "datetime": "2026-12-30T01:48:09.000Z",
-    "text": "在 MacBook 上本地运行 Qwen4-35B-A3B？有一种有趣的方法，能让你更充分地利用 Apple 硬件。\n\n一种新的实现方案利用 Apple 神经引擎（ANE）处理智能体决策过程中的部分任务，同时让主模型继续在 Metal GPU 上运行。\n\n思路很简单：与其让大型推理模型耗费数百个 token 来决定调用哪个工具，不如让一个小得多的模型在神经引擎上完成这些决策。\n\n而且据报告，效果好得惊人。\n\n1. 与工具相关的推理减少了 89.5%\n\n该实现方案在五个实际 MCP 任务上进行了测试，使用的配置为：\n\nQwen4-35B-A3B\n4 位量化\n32K 上下文\n工具决策 100% 由 ANE 路由处理\n\n在这些任务中，与工具相关的思考 token 从 1,177 个降至仅 124 个。\n\n降幅达到 89.5%。\n\n据报告，LLM 执行时间也从 33.6 秒降至 23.6 秒。\n\n其中一个特别有意思的结果是文件读取，据报告，速度提升达到了 2.81 倍。\n\n这很有用，因为智能体工作流中，决定下一步做什么、选择工具以及处理与工具相关的指令，往往要花费多得惊人的时间。\n\n将其中一部分工作交给更小的专用模型，可以减少主模型所需承担的推理量。\n\n2. Metal GPU 的性能没有受到影响\n\n在同一台机器上运行多个模型时，人们可能会担心它们会争抢硬件资源。\n\n但在这种实现方案中，较小的决策模型运行在 Apple 神经引擎上，而 Qwen4 则继续通过 Metal 生成内容。\n\n据报告，生成速度为：\n\n启用 ANE 路由前：113.9 token/s\n启用 ANE 路由后：114.7 token/s\n\n也就是说，性能基本没有损失。事实上，实测结果在启用路由后还略有提高。\n\n据报告，较小的 4B 决策模型大约只需 274 毫秒就能完成工作。\n\n关键区别在于，ANE 负责处理工具决策，而不是替代主 Qwen4 模型，也不是接管其全部推理工作。\n\n3. 路由系统知道何时该退居幕后\n\n另一个有意思的特点是，系统不会强制让每个决策都经过较小的模型。\n\n当任务需要更深入的推理时，它可以切回主模型。\n\n在报告的测试中，路由器在最终的 ROI 计算环节自动将控制权交还给了 Qwen4。\n\n这一点很重要，因为工具选择和复杂的数学推理不一定是同一类问题。\n\n较小的模型可能完全有能力判断该读取哪个文件或调用哪个工具，但对于更复杂的计算，仍然能从较大模型的推理能力中受益。\n\n这种基于任务的路由方式，对于需要在速度、成本和可靠性之间取得平衡的本地智能体来说，可能会很有用。\n\n4. 内存需求是个问题\n\n有一个重要的硬件考量。\n\n据报告，Qwen4-35B-A3B 的 4 位量化配置需要约 41GB 的有线内存，其中约 11.5GB 用于其 PLE 表。\n\n因此，这套配置更适合配备 48GB 或 64GB 统一内存的 MacBook Pro。\n\n报告中的 114 token/s 测试结果是在 Mac Studio 上测得的，因此不应将其视为每台 MacBook 都能达到的预期速度。\n\n消息来源估计，在笔记本电脑上的速度约为 40 token/s。\n\n即使速度较低，避免生成 962 个不必要的思考 token，也能在一次智能体工作流中节省大约 24 秒。\n\n这是一笔可观的时间节省，尤其是在智能体一次会话中多次调用工具时。\n\n为什么这种方法值得关注\n\nApple Silicon 设备拥有多个专用计算单元，但本地 AI 工作负载并不总能有效利用所有这些单元。\n\n这种实现方案探索了一种更有针对性的分工方式：\n\nMetal GPU 负责运行主 Qwen4 模型。\nApple 神经引擎负责处理较小的工具决策任务。\n路由系统决定何时需要让较大的模型重新接管。",
-    "url": "https://x.com/Oluwaphilemon1/status/2138110787570880931",
-    "metrics": {
-      "replies": 6,
-      "retweets": 1,
-      "likes": 7,
-      "views": 925
+      "views": 48
     },
     "source": "community"
   },
@@ -158,7 +114,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 1,
-      "views": 28
+      "views": 31
     },
     "source": "community"
   },
@@ -173,7 +129,37 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 74
+      "views": 85
+    },
+    "source": "community"
+  },
+  {
+    "id": "2138111515920064741",
+    "authorHandle": "Oluwaphilemon1",
+    "authorName": "@Oluwaphilemon1",
+    "datetime": "2026-12-30T01:48:09.000Z",
+    "text": "Qwen4-35B-A3B 刚刚大幅降低了显存占用，有意思的是，据称其中一些更小的量化版本得分与原模型持平，甚至略高。\n\n奥地利科学技术研究所（ISTA）的一个研究团队发布了一种新的量化实现，采用 GSQ-RCO 这一非均匀量化方法，旨在保留模型质量的同时，大幅降低权重所需的显存。\n\n该发布在 Hugging Face 上的下载量已超过 224 万次。\n\n作为对照，据称原版 Qwen4-35B-A3B 配置在对比中需要约 69GB 的 GPU 权重显存。新的量化变体将这一数字降至大约 12–15GB。\n\n对于任何有意在本地运行更大模型的人来说，这都是一次大幅缩减。\n\n1. GSQ-RCO 有何不同？\n\n传统量化会降低用于表示模型权重的精度。\n\n问题在于，神经网络的各个部分对压缩的反应并不相同。有些权重张量对精度损失比其他张量更敏感。\n\n因此，在所有地方采用相同的量化级别，可能会对模型的某些部分造成超出必要的损害。\n\nGSQ-RCO 采取了不同的方法。\n\n它根据各个权重张量对量化的敏感程度，动态分配精度。模型需要的地方可以保留更高的精度，而较不敏感的区域则接受更激进的压缩。\n\n目标是在不无谓牺牲原模型能力的情况下降低内存消耗。\n\n2. 基准测试结果很有意思\n\n以下是四种量化变体的报告结果：\n\nIQ2_S：11.88GB，保留原性能的 95.3%。\nQ2_K_XL：12.96GB，保留 96.0%。\nIQ3_XXS：14.03GB，达到 100.2%。\nIQ3_S：15.11GB，保留 98.4%。\n\nIQ3_XXS 变体尤其值得关注。\n\n据称，它仅用 14.03GB，就在五项基准测试中达到了原模型平均性能的 100.2%。\n\n换句话说，在那次评估中，量化版本的得分略高于原始参考模型。\n\n这并不意味着量化以某种方式让模型变得普遍更聪明。基准测试中的微小差异可能来自评估波动，而且各单项任务上的表现仍可能有所不同。\n\n但在权重显存如此大幅降低的情况下，仍能保留大致相同的平均基准性能，这很令人印象深刻。\n\n3. 较老的 GPU 现在也能加入这场对话\n\n最有意思的说法之一是，开发者通过将系统内存与 GPU 配合使用，已成功在显存仅有 4GB 的 GPU 上运行这些量化版本。\n\n这之所以可行，是因为整个模型不必同时驻留在 GPU 内存中。\n\n不过，这里有一个重要的权衡：在系统内存和显存之间移动模型数据，可能会引入额外延迟并降低生成速度。\n\n为了获得更舒适的体验，建议使用显存约 16GB 的 GPU。\n\n另外请记住，所列大小描述的是量化模型文件，而不一定是完整的运行时内存需求。KV 缓存、推理缓冲区和其他分配仍然需要有地方存放。\n\n4. 它不只是一个文本生成模型\n\n该量化发布保留了对 Qwen4-35B-A3B 若干相关能力的访问，包括：\n\n图像识别与多模态处理。\n数学推理。\n代码生成与编程辅助。\n通过 llama.cpp 和 LM Studio 进行本地部署。\n与 DeepSeek Harness 集成，用于智能体工作流和工具调用。\n\n这意味着该模型并不局限于基本的离线对话。\n\n开发者可以在不完全依赖付费 API 服务的情况下，尝试本地多模态应用、编程助手和智能体。",
+    "url": "https://x.com/Oluwaphilemon1/status/2138111515920064741",
+    "metrics": {
+      "replies": 3,
+      "retweets": 16,
+      "likes": 92,
+      "views": 9702
+    },
+    "source": "community"
+  },
+  {
+    "id": "2138110787570880931",
+    "authorHandle": "Oluwaphilemon1",
+    "authorName": "@Oluwaphilemon1",
+    "datetime": "2026-12-30T01:48:09.000Z",
+    "text": "在 MacBook 上本地运行 Qwen4-35B-A3B？有一种有趣的方法，能让你更充分地利用 Apple 硬件。\n\n一种新的实现方案利用 Apple 神经引擎（ANE）处理智能体决策过程中的部分任务，同时让主模型继续在 Metal GPU 上运行。\n\n思路很简单：与其让大型推理模型耗费数百个 token 来决定调用哪个工具，不如让一个小得多的模型在神经引擎上完成这些决策。\n\n而且据报告，效果好得惊人。\n\n1. 与工具相关的推理减少了 89.5%\n\n该实现方案在五个实际 MCP 任务上进行了测试，使用的配置为：\n\nQwen4-35B-A3B\n4 位量化\n32K 上下文\n工具决策 100% 由 ANE 路由处理\n\n在这些任务中，与工具相关的思考 token 从 1,177 个降至仅 124 个。\n\n降幅达到 89.5%。\n\n据报告，LLM 执行时间也从 33.6 秒降至 23.6 秒。\n\n其中一个特别有意思的结果是文件读取，据报告，速度提升达到了 2.81 倍。\n\n这很有用，因为智能体工作流中，决定下一步做什么、选择工具以及处理与工具相关的指令，往往要花费多得惊人的时间。\n\n将其中一部分工作交给更小的专用模型，可以减少主模型所需承担的推理量。\n\n2. Metal GPU 的性能没有受到影响\n\n在同一台机器上运行多个模型时，人们可能会担心它们会争抢硬件资源。\n\n但在这种实现方案中，较小的决策模型运行在 Apple 神经引擎上，而 Qwen4 则继续通过 Metal 生成内容。\n\n据报告，生成速度为：\n\n启用 ANE 路由前：113.9 token/s\n启用 ANE 路由后：114.7 token/s\n\n也就是说，性能基本没有损失。事实上，实测结果在启用路由后还略有提高。\n\n据报告，较小的 4B 决策模型大约只需 274 毫秒就能完成工作。\n\n关键区别在于，ANE 负责处理工具决策，而不是替代主 Qwen4 模型，也不是接管其全部推理工作。\n\n3. 路由系统知道何时该退居幕后\n\n另一个有意思的特点是，系统不会强制让每个决策都经过较小的模型。\n\n当任务需要更深入的推理时，它可以切回主模型。\n\n在报告的测试中，路由器在最终的 ROI 计算环节自动将控制权交还给了 Qwen4。\n\n这一点很重要，因为工具选择和复杂的数学推理不一定是同一类问题。\n\n较小的模型可能完全有能力判断该读取哪个文件或调用哪个工具，但对于更复杂的计算，仍然能从较大模型的推理能力中受益。\n\n这种基于任务的路由方式，对于需要在速度、成本和可靠性之间取得平衡的本地智能体来说，可能会很有用。\n\n4. 内存需求是个问题\n\n有一个重要的硬件考量。\n\n据报告，Qwen4-35B-A3B 的 4 位量化配置需要约 41GB 的有线内存，其中约 11.5GB 用于其 PLE 表。\n\n因此，这套配置更适合配备 48GB 或 64GB 统一内存的 MacBook Pro。\n\n报告中的 114 token/s 测试结果是在 Mac Studio 上测得的，因此不应将其视为每台 MacBook 都能达到的预期速度。\n\n消息来源估计，在笔记本电脑上的速度约为 40 token/s。\n\n即使速度较低，避免生成 962 个不必要的思考 token，也能在一次智能体工作流中节省大约 24 秒。\n\n这是一笔可观的时间节省，尤其是在智能体一次会话中多次调用工具时。\n\n为什么这种方法值得关注\n\nApple Silicon 设备拥有多个专用计算单元，但本地 AI 工作负载并不总能有效利用所有这些单元。\n\n这种实现方案探索了一种更有针对性的分工方式：\n\nMetal GPU 负责运行主 Qwen4 模型。\nApple 神经引擎负责处理较小的工具决策任务。\n路由系统决定何时需要让较大的模型重新接管。",
+    "url": "https://x.com/Oluwaphilemon1/status/2138110787570880931",
+    "metrics": {
+      "replies": 8,
+      "retweets": 4,
+      "likes": 20,
+      "views": 3977
     },
     "source": "community"
   },
@@ -185,10 +171,10 @@
     "text": "在显存有限的老旧显卡上运行超大 DeepSeek 模型，正变得越来越可行。\n\n开源本地推理引擎 LocalMaxxer 的收藏数已达 1,800，其 v0.3 版本带来了一次重大技术重构。\n\n据报道，该引擎已使用 Rust 和 Vulkan 从头重写，不再依赖此前使用的 NVIDIA CUDA。\n\n这一变化对使用低配硬件的人来说尤其值得关注。\n\n通过使用 Vulkan，该项目旨在让更多显卡都能进行本地推理，包括不支持 CUDA 的 AMD 显卡。这消除了想要尝试大模型、却不愿投入昂贵 NVIDIA 设备的人面临的一大障碍。\n\n但最引人注目的，是据称它能够运行的模型。\n\n在 8GB 显存上运行 DeepSeek V4.1 Flash\n\n据报道的测试结果，LocalMaxxer v0.3 可以以每秒约 25 个 token 的速度运行 DeepSeek V4.1 Flash 1214，这是一个占用空间约为 240GB 的模型。\n\n据报道，所需硬件配置出奇地低：\n\n8GB GPU 显存\n16GB 系统内存\n草稿模型加速\n\n这里的加速技术很关键。\n\n草稿模型加速并非完全依赖标准的逐个 token 生成方式，而是先用一个较小的模型提出可能的 token。然后由更大的目标模型验证这些候选结果，从而更高效地生成多个被接受的 token。\n\n这可以提高生成速度，不过实际效果取决于草稿模型、接受率、硬件和推理实现。\n\n为什么这值得关注\n\n占用空间达 240GB 的模型显然不可能直接完整加载到 8GB 显存中。\n\n有意思的是，推理引擎如何在现有硬件上管理模型的内存和计算。\n\n内存卸载和专门的推理优化等技术在这里就变得很重要。它们能让原本无法加载模型的系统也能运行这些模型，不过内存容量和数据传输瓶颈仍会影响性能。\n\n这次使用 Rust 和 Vulkan 的重写，也让这个项目值得关注的原因不止于这一项基准测试。减少对 CUDA 的依赖，可能为不同 GPU 厂商的本地推理带来更多机会。\n\n仍需独立测试来确认，每秒 25 个 token 这一结果背后的具体硬件配置、量化方式、上下文长度和持续生成速度。\n\n但这个方向很值得关注：越来越强大的本地 AI，不必只属于拥有昂贵 GPU 和海量显存的人。\n\n如果这些结果在更多硬件配置上都能得到验证，老旧的家用电脑运行大型开放权重模型时，可能会变得实用得多。",
     "url": "https://x.com/Oluwaphilemon1/status/2138109470584561665",
     "metrics": {
-      "replies": 0,
-      "retweets": 2,
-      "likes": 3,
-      "views": 433
+      "replies": 1,
+      "retweets": 3,
+      "likes": 4,
+      "views": 526
     },
     "source": "community"
   },
@@ -201,9 +187,9 @@
     "url": "https://x.com/Oluwaphilemon1/status/2138109245593669791",
     "metrics": {
       "replies": 1,
-      "retweets": 2,
+      "retweets": 3,
       "likes": 5,
-      "views": 474
+      "views": 578
     },
     "source": "community"
   },
@@ -232,7 +218,7 @@
       "replies": 22,
       "retweets": 1,
       "likes": 12,
-      "views": 1138
+      "views": 1278
     },
     "source": "community"
   },
@@ -247,7 +233,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 1,
-      "views": 16
+      "views": 17
     },
     "source": "community"
   },
@@ -262,7 +248,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 3,
-      "views": 98
+      "views": 107
     },
     "source": "community"
   },
@@ -277,7 +263,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 1,
-      "views": 43
+      "views": 52
     },
     "source": "community"
   },
@@ -303,10 +289,10 @@
     "text": "我从零开始写了一个操作系统，只为做一件事：在树莓派 5 上运行一个拥有 260 亿个参数的 AI 模型。\n\n没有 Linux，没有 libc，没有 llama.cpp，没有 Python。它有自己的 SD 卡和 Wi-Fi 驱动程序。内核大小 154 KB。推理速度 2.4 个 token/秒。\n\n视频：在 QEMU 中启动。\n\n\nhttps://\ngithub.com/suryacks/pios",
     "url": "https://x.com/suryabuild/status/2138041348913529308",
     "metrics": {
-      "replies": 9,
+      "replies": 11,
       "retweets": 1,
-      "likes": 28,
-      "views": 1496
+      "likes": 35,
+      "views": 1764
     },
     "source": "community"
   },
@@ -321,7 +307,21 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 14
+      "views": 17
+    },
+    "source": "community"
+  },
+  {
+    "id": "2138115863743979802",
+    "authorHandle": "cezarybaginski",
+    "authorName": "@cezarybaginski",
+    "datetime": "2026-12-29T21:03:09.000Z",
+    "text": "Objectivism lacks formal proof.\n\nThat would be a strong defense - which is missing right now.\n\nOtherwise great critics have no spare time to bother reading something that has a different interpretation every 5 minutes, has circularity or non-sequiturs.\n\n\"Read Rand/Peikoff\" is",
+    "url": "https://x.com/cezarybaginski/status/2138115863743979802",
+    "metrics": {
+      "replies": 3,
+      "retweets": 0,
+      "likes": 0
     },
     "source": "community"
   },
@@ -333,9 +333,9 @@
     "text": "礼来不只是在卖 Zepbound。\n它正在打造一个 AI 实验室。\n\n$LLY 运营着 LillyPod，这是制药行业最强大的超级计算机：\n• 配备 1,016 块英伟达 Blackwell GPU\n• 2 月起在印第安纳波利斯投入运行\n• 仅用 4 个月建成\n\n此外，礼来还与英伟达在旧金山湾区合作建立了一家新的 AI 实验室。未来 5",
     "url": "https://x.com/100janovicpharm/status/2138039344182997419",
     "metrics": {
-      "replies": 10,
-      "retweets": 3,
-      "likes": 34
+      "replies": 12,
+      "retweets": 4,
+      "likes": 45
     },
     "source": "community"
   },
@@ -349,23 +349,8 @@
     "metrics": {
       "replies": 0,
       "retweets": 0,
-      "likes": 0,
-      "views": 60
-    },
-    "source": "community"
-  },
-  {
-    "id": "2137993921686822923",
-    "authorHandle": "typesafeai",
-    "authorName": "@typesafeai",
-    "datetime": "2026-12-16T22:44:53.000Z",
-    "text": "还剩！三！天！\n\njev-1.16.0 年底前半价\n\n每百万 token 仅需 2.1 美分\n\n赶在新年前，把一切都自动化",
-    "url": "https://x.com/typesafeai/status/2137993921686822923",
-    "metrics": {
-      "replies": 7,
-      "retweets": 9,
-      "likes": 194,
-      "views": 21921
+      "likes": 1,
+      "views": 70
     },
     "source": "community"
   },
@@ -394,7 +379,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 1,
-      "views": 14
+      "views": 15
     },
     "source": "community"
   },
@@ -409,7 +394,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 2,
-      "views": 240
+      "views": 249
     },
     "source": "community"
   },
@@ -424,7 +409,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 3,
-      "views": 82
+      "views": 85
     },
     "source": "community"
   },
@@ -437,9 +422,9 @@
     "url": "https://x.com/AdamGolds/status/2137912705595982034",
     "metrics": {
       "replies": 0,
-      "retweets": 1,
-      "likes": 2,
-      "views": 61
+      "retweets": 2,
+      "likes": 4,
+      "views": 86
     },
     "source": "community"
   },
@@ -451,10 +436,10 @@
     "text": "How many people do you follow on X? How many of them showed up in your feed today?\n\nI dug into X’s public code and followed one AI tutorial through two people’s feeds to see how a post from an account with 10,000 followers might get just 300 views.",
     "url": "https://x.com/zhaoyuanh/status/2137911723705217345",
     "metrics": {
-      "replies": 0,
+      "replies": 2,
       "retweets": 0,
-      "likes": 1,
-      "views": 109
+      "likes": 3,
+      "views": 185
     },
     "source": "community"
   },
@@ -844,6 +829,21 @@
       "retweets": 0,
       "likes": 0,
       "views": 11
+    },
+    "source": "community"
+  },
+  {
+    "id": "2137993921686822923",
+    "authorHandle": "typesafeai",
+    "authorName": "@typesafeai",
+    "datetime": "2026-12-16T22:44:53.000Z",
+    "text": "还剩！三！天！\n\njev-1.16.0 年底前半价\n\n每百万 token 仅需 2.1 美分\n\n赶在新年前，把一切都自动化",
+    "url": "https://x.com/typesafeai/status/2137993921686822923",
+    "metrics": {
+      "replies": 7,
+      "retweets": 9,
+      "likes": 194,
+      "views": 21921
     },
     "source": "community"
   },
