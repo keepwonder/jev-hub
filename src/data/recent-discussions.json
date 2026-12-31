@@ -9,8 +9,8 @@
     "metrics": {
       "replies": 0,
       "retweets": 1,
-      "likes": 56,
-      "views": 584
+      "likes": 60,
+      "views": 1753
     },
     "source": "community"
   },
@@ -24,8 +24,8 @@
     "metrics": {
       "replies": 9,
       "retweets": 6,
-      "likes": 109,
-      "views": 9211
+      "likes": 111,
+      "views": 9397
     },
     "source": "community"
   },
@@ -54,7 +54,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 38
+      "views": 41
     },
     "source": "community"
   },
@@ -68,8 +68,8 @@
     "metrics": {
       "replies": 1,
       "retweets": 0,
-      "likes": 18,
-      "views": 108
+      "likes": 19,
+      "views": 113
     },
     "source": "community"
   },
@@ -84,7 +84,7 @@
       "replies": 1,
       "retweets": 1,
       "likes": 4,
-      "views": 233
+      "views": 239
     },
     "source": "community"
   },
@@ -99,7 +99,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 50
+      "views": 67
     },
     "source": "community"
   },
@@ -114,7 +114,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 1,
-      "views": 34
+      "views": 36
     },
     "source": "community"
   },
@@ -129,7 +129,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 87
+      "views": 89
     },
     "source": "community"
   },
@@ -141,10 +141,10 @@
     "text": "Qwen4-35B-A3B 刚刚大幅降低了显存占用，有意思的是，据称其中一些更小的量化版本得分与原模型持平，甚至略高。\n\n奥地利科学技术研究所（ISTA）的一个研究团队发布了一种新的量化实现，采用 GSQ-RCO 这一非均匀量化方法，旨在保留模型质量的同时，大幅降低权重所需的显存。\n\n该发布在 Hugging Face 上的下载量已超过 224 万次。\n\n作为对照，据称原版 Qwen4-35B-A3B 配置在对比中需要约 69GB 的 GPU 权重显存。新的量化变体将这一数字降至大约 12–15GB。\n\n对于任何有意在本地运行更大模型的人来说，这都是一次大幅缩减。\n\n1. GSQ-RCO 有何不同？\n\n传统量化会降低用于表示模型权重的精度。\n\n问题在于，神经网络的各个部分对压缩的反应并不相同。有些权重张量对精度损失比其他张量更敏感。\n\n因此，在所有地方采用相同的量化级别，可能会对模型的某些部分造成超出必要的损害。\n\nGSQ-RCO 采取了不同的方法。\n\n它根据各个权重张量对量化的敏感程度，动态分配精度。模型需要的地方可以保留更高的精度，而较不敏感的区域则接受更激进的压缩。\n\n目标是在不无谓牺牲原模型能力的情况下降低内存消耗。\n\n2. 基准测试结果很有意思\n\n以下是四种量化变体的报告结果：\n\nIQ2_S：11.88GB，保留原性能的 95.3%。\nQ2_K_XL：12.96GB，保留 96.0%。\nIQ3_XXS：14.03GB，达到 100.2%。\nIQ3_S：15.11GB，保留 98.4%。\n\nIQ3_XXS 变体尤其值得关注。\n\n据称，它仅用 14.03GB，就在五项基准测试中达到了原模型平均性能的 100.2%。\n\n换句话说，在那次评估中，量化版本的得分略高于原始参考模型。\n\n这并不意味着量化以某种方式让模型变得普遍更聪明。基准测试中的微小差异可能来自评估波动，而且各单项任务上的表现仍可能有所不同。\n\n但在权重显存如此大幅降低的情况下，仍能保留大致相同的平均基准性能，这很令人印象深刻。\n\n3. 较老的 GPU 现在也能加入这场对话\n\n最有意思的说法之一是，开发者通过将系统内存与 GPU 配合使用，已成功在显存仅有 4GB 的 GPU 上运行这些量化版本。\n\n这之所以可行，是因为整个模型不必同时驻留在 GPU 内存中。\n\n不过，这里有一个重要的权衡：在系统内存和显存之间移动模型数据，可能会引入额外延迟并降低生成速度。\n\n为了获得更舒适的体验，建议使用显存约 16GB 的 GPU。\n\n另外请记住，所列大小描述的是量化模型文件，而不一定是完整的运行时内存需求。KV 缓存、推理缓冲区和其他分配仍然需要有地方存放。\n\n4. 它不只是一个文本生成模型\n\n该量化发布保留了对 Qwen4-35B-A3B 若干相关能力的访问，包括：\n\n图像识别与多模态处理。\n数学推理。\n代码生成与编程辅助。\n通过 llama.cpp 和 LM Studio 进行本地部署。\n与 DeepSeek Harness 集成，用于智能体工作流和工具调用。\n\n这意味着该模型并不局限于基本的离线对话。\n\n开发者可以在不完全依赖付费 API 服务的情况下，尝试本地多模态应用、编程助手和智能体。",
     "url": "https://x.com/Oluwaphilemon1/status/2138111515920064741",
     "metrics": {
-      "replies": 3,
-      "retweets": 22,
-      "likes": 127,
-      "views": 13581
+      "replies": 4,
+      "retweets": 25,
+      "likes": 134,
+      "views": 14225
     },
     "source": "community"
   },
@@ -158,8 +158,8 @@
     "metrics": {
       "replies": 8,
       "retweets": 4,
-      "likes": 49,
-      "views": 8150
+      "likes": 51,
+      "views": 8604
     },
     "source": "community"
   },
@@ -174,7 +174,7 @@
       "replies": 1,
       "retweets": 3,
       "likes": 4,
-      "views": 573
+      "views": 591
     },
     "source": "community"
   },
@@ -189,7 +189,7 @@
       "replies": 1,
       "retweets": 3,
       "likes": 7,
-      "views": 883
+      "views": 935
     },
     "source": "community"
   },
@@ -215,10 +215,10 @@
     "text": "I wired Claude, Codex, and Antigravity in T3 Code into one local memory engine that stays on my Mac, wakes the GPU only when needed, and drops back to 27 MB of RAM 30 seconds later.",
     "url": "https://x.com/dimitaronline/status/2138044445425832389",
     "metrics": {
-      "replies": 22,
+      "replies": 23,
       "retweets": 1,
       "likes": 12,
-      "views": 1320
+      "views": 1378
     },
     "source": "community"
   },
@@ -233,7 +233,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 1,
-      "views": 18
+      "views": 19
     },
     "source": "community"
   },
@@ -248,7 +248,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 3,
-      "views": 110
+      "views": 113
     },
     "source": "community"
   },
@@ -263,7 +263,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 1,
-      "views": 54
+      "views": 57
     },
     "source": "community"
   },
@@ -292,7 +292,7 @@
       "replies": 11,
       "retweets": 1,
       "likes": 35,
-      "views": 1792
+      "views": 1820
     },
     "source": "community"
   },
@@ -307,7 +307,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 0,
-      "views": 19
+      "views": 20
     },
     "source": "community"
   },
@@ -350,7 +350,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 1,
-      "views": 76
+      "views": 98
     },
     "source": "community"
   },
@@ -379,7 +379,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 1,
-      "views": 16
+      "views": 17
     },
     "source": "community"
   },
@@ -394,7 +394,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 2,
-      "views": 253
+      "views": 274
     },
     "source": "community"
   },
@@ -409,7 +409,7 @@
       "replies": 0,
       "retweets": 0,
       "likes": 3,
-      "views": 88
+      "views": 89
     },
     "source": "community"
   },
@@ -424,7 +424,7 @@
       "replies": 0,
       "retweets": 2,
       "likes": 4,
-      "views": 88
+      "views": 94
     },
     "source": "community"
   },
@@ -439,7 +439,7 @@
       "replies": 2,
       "retweets": 0,
       "likes": 3,
-      "views": 194
+      "views": 200
     },
     "source": "community"
   },
